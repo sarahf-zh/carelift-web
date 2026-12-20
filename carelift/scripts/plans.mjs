@@ -4,6 +4,7 @@
  *
  *   node scripts/plans.mjs checklist   # (re)generate data/plan-checklist.csv from data/plans.json
  *   node scripts/plans.mjs import      # validate data/plan-checklist.csv -> data/plans.json
+ *                                      #      and data/county-contacts.csv -> data/contacts.json
  *
  * Checklist rules (import fails loudly on any violation):
  *  - One row per (county, plan). Leave plan_name empty on rows you haven't filled.
@@ -19,6 +20,11 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PLANS = join(ROOT, "data/plans.json");
 const COUNTIES = join(ROOT, "data/counties.json");
 const CSV = join(ROOT, "data/plan-checklist.csv");
+const CONTACTS_CSV = join(ROOT, "data/county-contacts.csv");
+const CONTACTS = join(ROOT, "data/contacts.json");
+const CONTACT_HEADER = ["county_id", "county_name", "contact_type", "label", "phone", "source_url", "verified_on", "verified_by", "notes"];
+const CONTACT_TYPES = new Set(["ihss", "social_services", "aaa"]);
+const PHONE_RE = /^(1-)?\d{3}-\d{3}-\d{4}( ext\. \d+)?$/;
 const HEADER = ["county_id", "county_name", "plan_id", "plan_name", "member_services_phone", "source_url", "verified_on", "verified_by", "notes"];
 
 const counties = JSON.parse(readFileSync(COUNTIES, "utf8")).counties;
@@ -66,6 +72,39 @@ function checklist() {
   console.log(`Wrote ${CSV} (${lines.length - 1} rows)`);
 }
 
+function importContacts() {
+  const [header, ...rows] = parseCsv(readFileSync(CONTACTS_CSV, "utf8"));
+  if (header.join(",") !== CONTACT_HEADER.join(",")) throw new Error(`Unexpected county-contacts header. Expected:\n${CONTACT_HEADER.join(",")}`);
+  const errors = [];
+  const contacts = [];
+  const seen = new Set();
+  rows.forEach((r, i) => {
+    const line = i + 2;
+    const [county, , type, label, phone, sourceUrl, verifiedOn] = r.map((x) => (x ?? "").trim());
+    if (!countyIds.has(county)) return errors.push(`county-contacts line ${line}: unknown county_id "${county}"`);
+    if (!CONTACT_TYPES.has(type)) return errors.push(`county-contacts line ${line}: contact_type must be ihss, social_services or aaa`);
+    const key = `${county}/${type}`;
+    if (seen.has(key)) errors.push(`county-contacts line ${line}: duplicate ${key}`);
+    seen.add(key);
+    if (!phone) return; // listed but no verified number yet
+    if (!PHONE_RE.test(phone)) errors.push(`county-contacts line ${line}: phone must look like 408-555-1234 or 1-800-555-1234 ext. 5`);
+    if (!/^https:\/\//.test(sourceUrl)) errors.push(`county-contacts line ${line}: source_url must start with https://`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(verifiedOn)) errors.push(`county-contacts line ${line}: verified_on must be YYYY-MM-DD`);
+    if (!label) errors.push(`county-contacts line ${line}: label is required`);
+    contacts.push({ county, type, label, phone, sourceUrl, verifiedOn });
+  });
+  if (errors.length) {
+    console.error(errors.join("\n"));
+    process.exit(1);
+  }
+  const out = {
+    note: "County phone contacts (IHSS, county social services, Area Agency on Aging). Generated from data/county-contacts.csv by `npm run plans:import`; edit the CSV, not this file.",
+    contacts,
+  };
+  writeFileSync(CONTACTS, JSON.stringify(out, null, 2) + "\n");
+  console.log(`Imported ${contacts.length} county contacts into ${CONTACTS}.`);
+}
+
 function importCsv() {
   const [header, ...rows] = parseCsv(readFileSync(CSV, "utf8"));
   if (header.join(",") !== HEADER.join(",")) throw new Error(`Unexpected header. Expected:\n${HEADER.join(",")}`);
@@ -110,7 +149,10 @@ function importCsv() {
 
 const cmd = process.argv[2];
 if (cmd === "checklist") checklist();
-else if (cmd === "import") importCsv();
+else if (cmd === "import") {
+  importCsv();
+  importContacts();
+}
 else {
   console.error("Usage: node scripts/plans.mjs <checklist|import>");
   process.exit(2);

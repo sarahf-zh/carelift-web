@@ -1,5 +1,6 @@
 import { usablePrograms, type CatalogMode } from "./catalog";
 import { countyName, countyRecord, IHSS_COUNTY_OFFICES_URL, isCaCounty } from "./counties";
+import { contactFor } from "./contacts";
 import { planEntry } from "./plans";
 import {
   NEED_LABELS,
@@ -99,10 +100,23 @@ function referral(catalog: Catalog, id: string): Referral | undefined {
 /** County IHSS contact: verified county link if available, else the official CDSS county list. */
 export function ihssAction(p: Profile): MatchAction {
   const c = countyRecord(p.county);
-  if (c && c.ihssLinkStatus === "verified" && c.ihssUrl) {
-    return { label: `Contact ${c.name} IHSS`, url: c.ihssUrl, phone: c.ihssPhone };
-  }
-  return { label: "Find your county IHSS office", url: IHSS_COUNTY_OFFICES_URL };
+  const base: MatchAction =
+    c && c.ihssLinkStatus === "verified" && c.ihssUrl
+      ? { label: `Contact ${c.name} IHSS`, url: c.ihssUrl }
+      : { label: "Find your county IHSS office", url: IHSS_COUNTY_OFFICES_URL };
+  // Prefer a verified IHSS line; otherwise the county social services office (which takes IHSS applications).
+  const ihss = contactFor(p.county, "ihss");
+  if (ihss) return { ...base, phone: ihss.phone, phoneLabel: `Call ${ihss.label}` };
+  const soc = contactFor(p.county, "social_services");
+  if (soc) return { ...base, phone: soc.phone, phoneLabel: `Call ${soc.label} (ask about IHSS)` };
+  return base;
+}
+
+/** County social services line for programs the county handles (CalFresh, Medicare Savings Programs). */
+function countyOfficeAction(program: Program, p: Profile): MatchAction {
+  const base: MatchAction = { label: program.actionLabel, url: program.actionUrl, phone: program.phone };
+  const soc = contactFor(p.county, "social_services");
+  return soc ? { ...base, phone: soc.phone, phoneLabel: `Call ${soc.label}` } : base;
 }
 
 /** Plan-assessment programs: add the plan's verified member services number when known. */
@@ -315,7 +329,9 @@ export function evaluate(profile: Profile, catalog: Catalog, mode: CatalogMode =
         ? ihssAction(profile)
         : program.pathType === "plan_assessment"
           ? planAction(program, profile)
-          : { label: program.actionLabel, url: program.actionUrl, phone: program.phone };
+          : program.id === "calfresh" || program.id === "msp"
+            ? countyOfficeAction(program, profile)
+            : { label: program.actionLabel, url: program.actionUrl, phone: program.phone };
     const notes: MatchNote[] = [...(s.notes ?? [])];
     if (program.pathType === "plan_assessment" && !action.phone) notes.push({ text: PLAN_CARD_HINT });
 
@@ -379,9 +395,19 @@ export function humanHelpFor(profile: Profile, catalog: Catalog): HumanHelp {
   if (!isCaCounty(profile.county)) return null;
   if (profile.ageGroup === "under50") return null;
   // County-specific partners first (e.g. Avenidas for Santa Clara), then statewide AAA line.
-  const referrals = catalog.referrals.filter(
-    (r) => r.id !== "avenidas_ecm" && (r.scope === profile.county || r.scope === "california"),
-  );
+  const aaa = contactFor(profile.county, "aaa");
+  const referrals = catalog.referrals
+    .filter((r) => r.id !== "avenidas_ecm" && (r.scope === profile.county || r.scope === "california"))
+    // Use the county's own Area Agency on Aging line when we have it.
+    .map((r) =>
+      r.id === "ca_aaa" && aaa
+        ? {
+            ...r,
+            phone: aaa.phone,
+            description: `${r.description.replace(/ Call 800-510-2020 or pick your county on the state's map\./, "")} Local line for ${countyName(profile.county)}: ${aaa.phone}. Statewide: 800-510-2020.`,
+          }
+        : r,
+    );
   return { referrals, confirmAge: profile.ageGroup === "unknown" };
 }
 

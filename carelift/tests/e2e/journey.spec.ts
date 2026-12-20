@@ -191,6 +191,7 @@ test("another California county: county-specific IHSS link and statewide human h
   await expect(first.getByRole("link", { name: /Contact San Diego County IHSS/ })).toHaveAttribute("href", /sandiegocounty\.gov/);
   await expect(page.getByRole("link", { name: /Area Agency on Aging/ })).toBeVisible();
   await expect(page.getByText(/Avenidas/)).toHaveCount(0);
+  await expect(first.getByRole("link", { name: /Call San Diego County IHSS/ })).toHaveAttribute("href", "tel:8003394661");
 });
 
 test("plan directory: verified plan adds a member services Call button", async ({ page }) => {
