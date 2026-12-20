@@ -25,10 +25,6 @@ The app uses **Google's Gemini API** only to *read* the description into a stric
 profile. Every recommendation comes from a **deterministic rule engine** over a curated catalog
 of official programs, so the AI never invents programs, links, or eligibility promises.
 
-<div align="center">
-  <img src="images/Main_UI1.png" alt="CareLift AI Main UI" width="280">
-</div>
-
 ### 💡 The Inspiration & The Problem
 Families caring for an aging parent often don't know which public programs exist, which ones
 might fit, or who to call first, especially when they can't afford to pay for care. The
