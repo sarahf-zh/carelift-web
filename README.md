@@ -70,6 +70,9 @@ county list. Users outside California get a clear notice plus the national Elder
 * **Accessible by design:** native form controls, keyboard focus, `aria-live` updates, 320px / 200% zoom support, and a print stylesheet.
 
 ### ⚙️ Technical Challenges & Architecture
+<div align="center">
+  <img src="carelift/images/TechStack.png" alt="CareLift AI architecture diagram" width="420">
+</div>
 
 #### The Challenge: Using AI Without Letting It Make Things Up
 Benefits guidance has to be trustworthy. A chatbot that invents a program, a phone number, or an
@@ -86,8 +89,8 @@ real-world descriptions.
 * **Styling:** **Tailwind CSS 4** with **Lucide** icons.
 * **AI Core:** **Google Gemini API** via `@google/genai` (structured JSON output, `v1beta`).
 * **Validation:** **Zod** schemas shared by browser and server.
-* **Data:** versioned JSON catalogs (`data/programs.json`, `data/counties.json`).
-* **Testing:** **Vitest** (76 unit tests) and **Playwright** (8 end-to-end journeys).
+* **Data:** versioned JSON catalogs (`data/programs.json`, `data/counties.json`, `data/plans.json`).
+* **Testing:** **Vitest** (92 unit tests) and **Playwright** (13 end-to-end journeys).
 
 ### 📺 Demo
 A video walkthrough link will go here. Meanwhile, try it locally with **"Try a fictional
