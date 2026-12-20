@@ -1,6 +1,6 @@
 ## CareLift AI
 <div align="center">
-  <img src="images/applogo.png" alt="CareLift AI Logo" width="120">
+  <img src="carelift/images/applogo.png" alt="CareLift AI Logo" width="120">
   <br>
   <h3><b>Unlock care. Lighten the burden.</b></h3>
   <p><b>Turn a family caregiver's everyday words into a clear, prioritized plan for affordable care.</b></p>
@@ -26,7 +26,7 @@ profile. Every recommendation comes from a **deterministic rule engine** over a 
 of official programs, so the AI never invents programs, links, or eligibility promises.
 
 <div align="center">
-  <img src="images/Main_UI1.png" alt="CareLift AI Main UI" width="280">
+  <img src="carelift/images/Main_UI1.png" alt="CareLift AI Main UI" width="280">
 </div>
 
 ### 💡 The Inspiration & The Problem
