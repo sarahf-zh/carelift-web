@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CareLift AI turns a family caregiver's everyday words into a clear, personalized plan for affordable care in California.">
+    <title>Welcome To CareLift AI!</title>
+
+    <style>
+        :root {
+            /* CareLift palette (matches the app) */
+            --new-gradient: linear-gradient(135deg, #145C58 0%, #2BA59B 100%);
+            --header-bg: linear-gradient(180deg, #E3F0EE 0%, #F7FAF9 100%);
+
+            /* Feature colors */
+            --color-intake-teal: #14b8a6;
+            --color-questions-blue: #3b82f6;
+            --color-plan-green: #22c55e;
+            --color-state-purple: #a855f7;
+            --color-voice-orange: #f97316;
+            --color-safety-red: #ef4444;
+            --color-phone-pink: #ec4899;
+
+            /* Base styles */
+            --bg-soft: #F7FAF9;
+            --accent: #145C58;
+            --accent-blue: #145C58;
+            --text-dark: #18312F;
+            --text-gray: #4a5f5d;
+            --border-light: #d5e2df;
+            --card-shadow: 0 8px 24px rgba(20, 92, 88, 0.12);
+            --card-radius: 12px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            font-size: 16px;
+            background-color: var(--bg-soft);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- HEADER & HERO --- */
+        header {
+            background: var(--header-bg);
+            padding: 60px 0;
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--text-dark);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        .header-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            padding: 0 20px;
+        }
+
+        .logo {
+            width: 90px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h1.site-title {
+            font-size: 3em;
+            margin: 15px 0 5px 0;
+            background: var(--new-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        p.tagline {
+            font-size: 1.3em;
+            color: #475569;
+            margin: 0 auto;
+            max-width: 640px;
+            font-weight: 500;
+        }
+
+        p.slogan {
+            font-size: 1.05em;
+            color: var(--accent);
+            font-weight: 700;
+            margin: 6px 0 0 0;
+            letter-spacing: 0.02em;
+        }
+
+        /* --- CARD STYLING --- */
+        .card {
+            background-color: #ffffff;
+            border-radius: var(--card-radius);
+            box-shadow: var(--card-shadow);
+            padding: 40px;
+            margin-bottom: 30px;
+        }
+
+        /* --- TYPOGRAPHY --- */
+        h2 {
+            font-size: 2em;
+            color: var(--text-dark);
+            margin-top: 0;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 60%;
+            height: 4px;
+            background: var(--new-gradient);
+            border-radius: 2px;
+            margin-top: 8px;
+        }
+
+        h3 {
+            font-size: 1.4em;
+            color: var(--accent);
+            margin-bottom: 15px;
+            margin-top: 25px;
+        }
+
+        p { color: var(--text-gray); margin-bottom: 15px; }
+        ul { color: var(--text-gray); padding-left: 20px; }
+        ol { color: var(--text-gray); padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        code { background: #eef4f3; padding: 1px 6px; border-radius: 4px; font-size: 0.92em; }
+
+        /* --- LINKS & BUTTONS --- */
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        a:hover {
+            color: #2BA59B;
+            text-decoration: underline;
+        }
+
+        .btn-demo {
+            display: inline-block;
+            background: var(--new-gradient);
+            color: white !important;
+            padding: 12px 28px;
+            border-radius: 30px;
+            text-decoration: none !important;
+            font-weight: bold;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(20, 92, 88, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .btn-demo:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(20, 92, 88, 0.5);
+            opacity: 0.95;
+        }
+
+        /* --- LAYOUTS --- */
+        .flex-row {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .flex-start { align-items: flex-start; }
+        .flex-col-text { flex: 1.4; }
+        .flex-col-img { flex: 1; text-align: center; }
+
+        .feature-img {
+            max-width: 100%;
+            width: 280px;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid var(--border-light);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* --- PROFILE PHOTO --- */
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--border-light);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* --- AT-A-GLANCE BOXES --- */
+        .stat-box {
+            background: #f8fafc;
+            border: 1px solid var(--border-light);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            flex: 1;
+            min-width: 160px;
+        }
+        .stat-box:hover { transform: translateY(-3px); }
+        .stat-number {
+            display: block;
+            font-size: 1.8em;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 5px;
+        }
+        .stat-label { font-size: 0.9em; color: #64748b; }
+
+        /* --- FEATURE GRID --- */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .feature-item {
+            background: #fafafa;
+            border: 1px solid #e2e8f0;
+            padding: 25px;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .icon-box {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            margin-right: 12px;
+            font-size: 1.2em;
+            color: white;
+            vertical-align: middle;
+            flex-shrink: 0;
+        }
+        .bg-teal { background-color: var(--color-intake-teal); }
+        .bg-blue { background-color: var(--color-questions-blue); }
+        .bg-green { background-color: var(--color-plan-green); }
+        .bg-purple { background-color: var(--color-state-purple); }
+        .bg-orange { background-color: var(--color-voice-orange); }
+        .bg-red { background-color: var(--color-safety-red); }
+        .bg-pink { background-color: var(--color-phone-pink); }
+
+        .feature-item h4 {
+            display: flex;
+            align-items: center;
+            margin: 0 0 15px 0;
+            color: var(--text-dark);
+            font-size: 1.1em;
+        }
+
+        .note {
+            background: #fff8e6;
+            border-left: 4px solid #c98a00;
+            padding: 12px 16px;
+            border-radius: 6px;
+            color: #6b4e00;
+            font-size: 0.95em;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .flex-row { flex-direction: column; }
+            .stats-container { flex-direction: column; }
+            .feature-grid { grid-template-columns: 1fr; }
+            .container { padding: 15px; }
+            .card { padding: 25px; }
+            h1.site-title { font-size: 2.2em; }
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #94a3b8;
+            font-size: 0.9em;
+            background: #fff;
+            border-top: 1px solid var(--border-light);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <img src="https://raw.githubusercontent.com/sarahf-zh/cl-webapp/main/carelift/images/applogo.png" alt="CareLift AI Logo" class="logo">
+
+            <div>
+                <h1 class="site-title">CareLift AI</h1>
+                <p class="tagline">Turn a family caregiver's everyday words into a clear, personalized plan for affordable care.</p>
+                <p class="slogan">Unlock care. Lighten the burden.</p>
+            </div>
+
+            <a href="#demo" class="btn-demo">▶ Watch Demo Video</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="welcome" class="card">
+            <h2>Welcome to CareLift AI!</h2>
+            <p><b>Affordable care exists. CareLift lifts the barrier to reach it.</b> CareLift AI is a mobile-first web app that helps unpaid family caregivers, and older adults navigating their own care, find affordable care programs in <b>California</b>. A caregiver describes the situation in plain language, answers <b>at most three</b> targeted questions, and gets <b>up to three</b> relevant programs. Each comes with a plain-language reason, the factors still to confirm, and one verified next step. The plan can be copied or printed for a social worker. No account is needed and nothing is saved.</p>
+        </section>
+
+        <section id="about" class="card" style="border-left: 5px solid var(--accent-blue);">
+            <div class="flex-row flex-start">
+                <div>
+                    <img src="https://raw.githubusercontent.com/sarahf-zh/cl-webapp/main/images/SarahZhou_profile.jpg" alt="Sarah Zhou" class="profile-pic">
+                </div>
+                <div class="flex-col-text">
+                    <h3>About the Author</h3>
+                    <p>CareLift was developed by <b>Sarah Zhou</b>, a student at Castilleja School who aims to help marginalized individuals navigate complex healthcare systems. She built CareLift to translate real-world caregiving challenges into a coordinated plan for addressing unmet needs.
+                    </p>
+                    <p>Contact: <a href="mailto:sarahf.zhou@gmail.com">sarahf.zhou@gmail.com</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="problem" class="card">
+            <h2>The Inspiration &amp; The Problem</h2>
+            <p>Families caring for an aging parent often don't know which public programs exist, which ones might fit, or who to call first, especially when they can't afford to pay for care. The information is spread across state, county, and health-plan websites, and much of it is written in program jargon.</p>
+
+            <h3>Four Gaps CareLift Closes</h3>
+            <ul>
+                <li><b>The Discovery Gap:</b> caregivers don't know programs like IHSS, CBAS, or Medicare Savings Programs exist.</li>
+                <li><b>The Jargon Gap:</b> eligibility pages are hard to read; CareLift explains each match in plain language.</li>
+                <li><b>The First-Step Gap:</b> each result ends with one concrete, official next action (who to contact and how).</li>
+                <li><b>The Trust Gap:</b> results never guarantee eligibility; every link and phone number comes from a reviewed catalog, not the AI.</li>
+            </ul>
+        </section>
+
+        <section id="solution" class="card">
+            <h2>The Solution</h2>
+            <div class="flex-row flex-start">
+                <div class="flex-col-text">
+                    <p>CareLift uses <b>Google's Gemini API</b> only to <i>read</i> the caregiver's description into a strict, validated profile. Every recommendation then comes from a <b>deterministic rule engine</b> over a curated catalog of official programs, so the AI never invents programs, links, or eligibility promises.</p>
+                    <p>Three short screens are designed to reach a useful plan in under two minutes: <b>Tell us</b> → <b>Confirm</b> → <b>Your care plan</b>.</p>
+                </div>
+                <div class="flex-col-img">
+                    <img src="https://raw.githubusercontent.com/sarahf-zh/cl-webapp/main/carelift/images/Main_UI1.png" alt="CareLift AI: Tell us what you need" class="feature-img">
+                </div>
+            </div>
+
+            <h3>At a Glance</h3>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 10px;" class="stats-container">
+                <div class="stat-box">
+                    <span class="stat-number">58</span>
+                    <span class="stat-label"><b>California counties covered</b></span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">7</span>
+                    <span class="stat-label"><b>Statewide care programs</b></span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">≤ 3</span>
+                    <span class="stat-label"><b>Questions to a plan</b></span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label"><b>Accounts or saved data</b></span>
+                </div>
+            </div>
+
+            <h3>Key Features</h3>
+            <div class="feature-grid">
+                <div class="feature-item" style="border-left: 4px solid var(--color-intake-teal);">
+                    <h4>
+                        <span class="icon-box bg-teal">💬</span>
+                        Tell Us What You Need
+                    </h4>
+                    <p>Describe the situation in your own words, and optionally tap concern chips (Help at home, Daytime care, Medical rides, Food costs, Care coordination, Health costs). A clear notice and explicit consent come before any AI call, and a <b>"Use quick questions instead"</b> path never calls the AI.</p>
+                </div>
+                <div class="feature-item" style="border-left: 4px solid var(--color-questions-blue);">
+                    <h4>
+                        <span class="icon-box bg-blue">✅</span>
+                        Confirm Your Situation
+                    </h4>
+                    <p>Review and correct what was understood: needs, age group, county, coverage, and living setting. <b>At most three questions</b> are chosen deterministically, only for unknown facts that a relevant program depends on. "Not sure" is always an option.</p>
+                </div>
+                <div class="feature-item" style="border-left: 4px solid var(--color-plan-green);">
+                    <h4>
+                        <span class="icon-box bg-green">📋</span>
+                        Your Personalized Care Plan
+                    </h4>
+                    <p>Up to three program cards, the first marked <b>"Start here"</b>. Each shows match status (e.g. <i>Assessment required</i>), why it may fit, what's still to confirm, one official next step, and the source link. "Copy care plan" and "Print / save PDF" leave out the original story.</p>
+                </div>
+                <div class="feature-item" style="border-left: 4px solid var(--color-state-purple);">
+                    <h4>
+                        <span class="icon-box bg-purple">🗺️</span>
+                        Statewide Coverage
+                    </h4>
+                    <p>Seven statewide programs: IHSS, CBAS, Medi-Cal ECM, Medi-Cal transportation, Community Supports, CalFresh, and Medicare Savings Programs. County IHSS links come from the official CDSS county list; users outside California get the national <b>Eldercare Locator</b>.</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 30px;">Accessibility &amp; Human Help</h3>
+            <p>CareLift is designed to be calm, trustworthy, and usable by everyone, and to connect families with real people when they need them.</p>
+            <div class="feature-grid">
+                <div class="feature-item" style="border-left: 4px solid var(--color-voice-orange);">
+                    <h4>
+                        <span class="icon-box bg-orange">🎤</span>
+                        Voice Input
+                    </h4>
+                    <p>A <b>"Speak instead"</b> button turns speech into text in the description box using the browser's speech service. CareLift never records or uploads audio, and the text stays editable before sending.</p>
+                </div>
+                <div class="feature-item" style="border-left: 4px solid var(--color-phone-pink);">
+                    <h4>
+                        <span class="icon-box bg-pink">📞</span>
+                        One-Tap Calls &amp; Local Help
+                    </h4>
+                    <p>Picking a Medi-Cal plan adds a <b>Call member services</b> button with the number listed by the state. Every California county also gets the Area Agency on Aging line (800-510-2020), with Avenidas in Santa Clara County.</p>
+                </div>
+                <div class="feature-item" style="border-left: 4px solid var(--color-safety-red);">
+                    <h4>
+                        <span class="icon-box bg-red">🛟</span>
+                        Safety First
+                    </h4>
+                    <p>CareLift is not an emergency service: explicit danger keywords interrupt the flow with a <b>"call 911"</b> notice. Every plan says it is preliminary guidance, and the program or agency decides eligibility.</p>
+                </div>
+                <div class="feature-item" style="border-left: 4px solid var(--color-intake-teal);">
+                    <h4>
+                        <span class="icon-box bg-teal">♿</span>
+                        Accessible by Design
+                    </h4>
+                    <p>Native form controls, keyboard focus, screen-reader announcements, support for 320px screens and 200% zoom, and a clean print layout for sharing with a social worker.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="technology" class="card">
+            <h2>Technical Architecture</h2>
+            <p>CareLift is a single Next.js app. Gemini is used only to <i>read</i> the description; everything the user sees comes from fixed rules and a reviewed catalog.</p>
+            <ol>
+                <li><b>Extraction:</b> one server route (<code>POST /api/extract</code>) sends the story, with consent, to <b>Gemini</b>, which returns a strict JSON profile (structured output from shared <b>Zod</b> schemas). The route validates input and output; anything invalid becomes a friendly fallback.</li>
+                <li><b>Matching:</b> a deterministic rule engine in the browser screens and ranks programs from versioned JSON catalogs, so no program, link, or phone number is ever invented by AI.</li>
+                <li><b>Plan:</b> results render from fixed templates with official links; nothing is stored.</li>
+            </ol>
+
+            <h3 id="tech-stack">Tech Stack</h3>
+            <ul>
+                <li><b>Frontend:</b> <b>Next.js 16 (App Router)</b>, <b>React 19</b>, and <b>TypeScript</b>.</li>
+                <li><b>Styling:</b> <b>Tailwind CSS 4</b> with <b>Lucide</b> icons.</li>
+                <li><b>AI Core:</b> <b>Google Gemini API</b> via <code>@google/genai</code>.</li>
+                <li><b>Validation:</b> <b>Zod</b> schemas shared by browser and server.</li>
+                <li><b>Data:</b> versioned JSON catalogs (programs, 58 counties, Medi-Cal plans).</li>
+                <li><b>Testing:</b> <b>Vitest</b> and <b>Playwright</b>.</li>
+            </ul>
+        </section>
+
+        <section id="demo" class="card">
+            <h2>Demo</h2>
+            <p class="note">A video walkthrough link will go here. Meanwhile, try it locally with <b>"Try a fictional example"</b>, which needs no API key.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CareLift AI Project. Created by Sarah Zhou.</p>
+    </footer>
+
+</body>
+</html>

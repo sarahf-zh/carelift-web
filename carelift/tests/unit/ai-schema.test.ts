@@ -1,0 +1,24 @@
+import { describe, expect, it } from "vitest";
+import { PROFILE_JSON_SCHEMA, isConfigured } from "@/lib/ai";
+
+describe("Gemini structured-output schema", () => {
+  it("is a strict object with every profile field required", () => {
+    expect(PROFILE_JSON_SCHEMA.type).toBe("object");
+    expect(PROFILE_JSON_SCHEMA.additionalProperties).toBe(false);
+    expect(PROFILE_JSON_SCHEMA.$schema).toBeUndefined();
+    expect((PROFILE_JSON_SCHEMA.required as string[]).sort()).toEqual(
+      ["ageGroup", "caregiverLimited", "county", "currentIHSS", "financialStrain", "living", "mediCal", "medicare", "needs", "ongoingConditions", "plan", "repeatedHospitalUse"],
+    );
+    const needs = (PROFILE_JSON_SCHEMA.properties as Record<string, { maxItems?: number }>).needs;
+    expect(needs.maxItems).toBe(8);
+  });
+
+  it("is unconfigured without GEMINI_API_KEY / GEMINI_MODEL", () => {
+    const { GEMINI_API_KEY, GEMINI_MODEL } = process.env;
+    delete process.env.GEMINI_API_KEY;
+    delete process.env.GEMINI_MODEL;
+    expect(isConfigured()).toBe(false);
+    if (GEMINI_API_KEY !== undefined) process.env.GEMINI_API_KEY = GEMINI_API_KEY;
+    if (GEMINI_MODEL !== undefined) process.env.GEMINI_MODEL = GEMINI_MODEL;
+  });
+});

@@ -1,0 +1,356 @@
+{
+  "source": "https://www.cdss.ca.gov/inforesources/county-ihss-offices",
+  "checkedOn": "2026-12-20",
+  "note": "ihssUrl is shown only when ihssLinkStatus is 'verified' (automated check returned HTTP 200 over HTTPS). 'needs_manual_check' = blocked automated check (e.g. 403); 'broken' = 404/unreachable. Unverified counties fall back to the CDSS county IHSS office list. Links that redirected to a generic county homepage were also downgraded to needs_manual_check.",
+  "counties": [
+    {
+      "id": "alameda",
+      "name": "Alameda County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://socialservices.alamedacountyca.gov/index.page"
+    },
+    {
+      "id": "alpine",
+      "name": "Alpine County",
+      "ihssUrl": "https://alpinecountyca.gov/375/Adult-Services",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "amador",
+      "name": "Amador County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.co.amador.ca.us/services/social-services/in-home-supportive-services"
+    },
+    {
+      "id": "butte",
+      "name": "Butte County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.buttecounty.net/424/In-Home-Support-Services-IHSS"
+    },
+    {
+      "id": "calaveras",
+      "name": "Calaveras County",
+      "ihssUrl": "https://www.calaverascounty.gov/publicauthority/In-Home-Supportive-Services",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "colusa",
+      "name": "Colusa County",
+      "ihssUrl": "https://www.countyofcolusaca.gov/618/In-Home-Supportive-Services",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "contra_costa",
+      "name": "Contra Costa County",
+      "ihssUrl": "https://ehsd.org/aging-and-adult-services/in-home-supportive-services-ihss/",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "del_norte",
+      "name": "Del Norte County",
+      "ihssUrl": "https://www.co.del-norte.ca.us/departments/health-human-services/social-services-branch/adult-and-family-services/in-home-supportive-services-ihss",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "el_dorado",
+      "name": "El Dorado County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.edcgov.us/Government/HumanServices/Protective%20Services/Pages/ihss.aspx"
+    },
+    {
+      "id": "fresno",
+      "name": "Fresno County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.co.fresno.ca.us/departments/social-services/adult-services/in-home-supportive-services"
+    },
+    {
+      "id": "glenn",
+      "name": "Glenn County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.countyofglenn.net/dept/health-human-services/public-authority-ihss"
+    },
+    {
+      "id": "humboldt",
+      "name": "Humboldt County",
+      "ihssUrl": "https://humboldtgov.org/502/In-Home-Supportive-Services",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "imperial",
+      "name": "Imperial County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.imperialcountysocialservices.org/#!adult-services/c1kqi"
+    },
+    {
+      "id": "inyo",
+      "name": "Inyo County",
+      "ihssUrl": "https://www.inyocounty.us/Public%20Assistance-Aging",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "kern",
+      "name": "Kern County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.kerncounty.com/government/aging-adult-services/services/in-home-supportive-services"
+    },
+    {
+      "id": "kings",
+      "name": "Kings County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.countyofkings.com/departments/human-services-agency/aps"
+    },
+    {
+      "id": "lake",
+      "name": "Lake County",
+      "ihssUrl": "https://www.lakecountyca.gov/783/In-Home-Supportive-Services-IHSS",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "lassen",
+      "name": "Lassen County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.lassencounty.org/dept/adult-services/home-supportive-services"
+    },
+    {
+      "id": "los_angeles",
+      "name": "Los Angeles County",
+      "ihssUrl": "https://dpss.lacounty.gov/en/senior-and-disabled.html",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "madera",
+      "name": "Madera County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.maderacounty.com/government/social-services/adult-services"
+    },
+    {
+      "id": "marin",
+      "name": "Marin County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.marinhhs.org/home-supportive-services-ihss"
+    },
+    {
+      "id": "mariposa",
+      "name": "Mariposa County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.mariposacounty.org/index.asp?NID=278"
+    },
+    {
+      "id": "mendocino",
+      "name": "Mendocino County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.mendocinocounty.org/government/health-human-services-agency/adult-aging-services"
+    },
+    {
+      "id": "merced",
+      "name": "Merced County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.co.merced.ca.us/index.asp?NID=1488"
+    },
+    {
+      "id": "modoc",
+      "name": "Modoc County",
+      "ihssLinkStatus": "broken",
+      "ihssListedUrl": "http://www.co.modoc.ca.us/departments/social_services.php"
+    },
+    {
+      "id": "mono",
+      "name": "Mono County",
+      "ihssLinkStatus": "broken",
+      "ihssListedUrl": "https://www.monocounty.ca.gov/social-services/page/home-supportive-services"
+    },
+    {
+      "id": "monterey",
+      "name": "Monterey County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://mcdss.co.monterey.ca.us/aging/"
+    },
+    {
+      "id": "napa",
+      "name": "Napa County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.countyofnapa.org/187/In-Home-Supportive-Services"
+    },
+    {
+      "id": "nevada",
+      "name": "Nevada County",
+      "ihssUrl": "https://www.nevadacountyca.gov/1311/Apply-for-In-Home-Supportive-Service",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "orange",
+      "name": "Orange County",
+      "ihssUrl": "https://ssa.ocgov.com/elderdisabled-home-services/home-supportive-services",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "placer",
+      "name": "Placer County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.placer.ca.gov/2339/In-Home-Supportive-Services-IHSS"
+    },
+    {
+      "id": "plumas",
+      "name": "Plumas County",
+      "ihssUrl": "https://www.plumascounty.us/238/Adult-Services",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://rivcodpss.org/dpss-office-locations-home-supportive-services"
+    },
+    {
+      "id": "sacramento",
+      "name": "Sacramento County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://dcfas.saccounty.gov/"
+    },
+    {
+      "id": "san_benito",
+      "name": "San Benito County",
+      "ihssLinkStatus": "broken",
+      "ihssListedUrl": "https://capaihss.org/contact-us/contact-ihss-in-your-county/san-benito-county/"
+    },
+    {
+      "id": "san_bernardino",
+      "name": "San Bernardino County",
+      "ihssLinkStatus": "broken",
+      "ihssListedUrl": "http://hss.sbcounty.gov/daas/IHSS/default.aspx"
+    },
+    {
+      "id": "san_diego",
+      "name": "San Diego County",
+      "ihssUrl": "https://www.sandiegocounty.gov/content/sdc/hhsa/programs/ais/Services/In-Home-Supportive-Services.html",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "san_francisco",
+      "name": "San Francisco County",
+      "ihssUrl": "https://www.sfhsa.org/services/disability-aging/home-care/home-supportive-services-ihss",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "san_joaquin",
+      "name": "San Joaquin County",
+      "ihssUrl": "https://www.sjchsa.org/Aging-Services",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "san_luis_obispo",
+      "name": "San Luis Obispo County",
+      "ihssUrl": "https://www.slocounty.ca.gov/departments/social-services/adult-services",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "san_mateo",
+      "name": "San Mateo County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.smchealth.org/home-supportive-services"
+    },
+    {
+      "id": "santa_barbara",
+      "name": "Santa Barbara County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.countyofsb.org/"
+    },
+    {
+      "id": "santa_clara",
+      "name": "Santa Clara County",
+      "ihssLinkStatus": "verified",
+      "ihssUrl": "https://pascc.org/services/ihss/",
+      "ihssPhone": "408-792-1600"
+    },
+    {
+      "id": "santa_cruz",
+      "name": "Santa Cruz County",
+      "ihssUrl": "https://santacruzhumanservices.org/AdultLongTermCare/In-HomeSupportiveServices-CountyofSantaCruz",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "shasta",
+      "name": "Shasta County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.co.shasta.ca.us/index/hhsa_index/Disability_resources/In_hm_supportive_serv.aspx"
+    },
+    {
+      "id": "sierra",
+      "name": "Sierra County",
+      "ihssUrl": "https://www.sierracounty.ca.gov/428/In-Home-Supportive-Services-IHSS-Program",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "siskiyou",
+      "name": "Siskiyou County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.co.siskiyou.ca.us/acs/page/home-supportive-services"
+    },
+    {
+      "id": "solano",
+      "name": "Solano County",
+      "ihssUrl": "https://www.solanocounty.gov/government/health-social-services-hss/older-disabled-adult-services/home-supportive-services",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "sonoma",
+      "name": "Sonoma County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://sonomacounty.gov/health-and-human-services/human-services-x117989"
+    },
+    {
+      "id": "stanislaus",
+      "name": "Stanislaus County",
+      "ihssUrl": "https://www.csa-stanislaus.com/adult-services/index.html#_ihss",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "sutter",
+      "name": "Sutter County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.co.sutter.ca.us/doc/government/depts/hs/ihss"
+    },
+    {
+      "id": "tehama",
+      "name": "Tehama County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.tcdss.org/index.php/adult-services#IHSS"
+    },
+    {
+      "id": "trinity",
+      "name": "Trinity County",
+      "ihssLinkStatus": "broken",
+      "ihssListedUrl": "https://www.trinitycounty.org/IHSS"
+    },
+    {
+      "id": "tulare",
+      "name": "Tulare County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://tchhsa.org/eng/human-services/in-home-supportive-services-ihss/"
+    },
+    {
+      "id": "tuolumne",
+      "name": "Tuolumne County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.tuolumnecounty.ca.gov/280/In-Home-Supportive-Services"
+    },
+    {
+      "id": "ventura",
+      "name": "Ventura County",
+      "ihssUrl": "https://www.ventura.org/human-services-agency/in-home-supportive-services-recipients/",
+      "ihssLinkStatus": "verified"
+    },
+    {
+      "id": "yolo",
+      "name": "Yolo County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "https://www.yolocounty.org/government/general-government-departments/health-human-services/adults/in-home-supportive-services"
+    },
+    {
+      "id": "yuba",
+      "name": "Yuba County",
+      "ihssLinkStatus": "needs_manual_check",
+      "ihssListedUrl": "http://www.co.yuba.ca.us/Departments/HHSD/APS/In-Home%20Supportive%20Services.aspx"
+    }
+  ]
+}

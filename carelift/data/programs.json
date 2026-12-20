@@ -1,0 +1,250 @@
+{
+  "version": "2.0.0",
+  "updatedOn": "2026-12-20",
+  "programs": [
+    {
+      "id": "ihss",
+      "name": "In-Home Supportive Services (IHSS)",
+      "title": "In-home caregiving",
+      "needs": [
+        "personal_care",
+        "meal_prep"
+      ],
+      "region": "california",
+      "benefitDescription": "IHSS is a Medi-Cal program that can pay for help at home with tasks like bathing, dressing and preparing meals.",
+      "actionLabel": "Find your county IHSS office",
+      "actionText": "Contact your county IHSS office and ask how to apply. A county social worker does an in-home assessment.",
+      "actionUrl": "https://www.cdss.ca.gov/inforesources/county-ihss-offices",
+      "sourceUrl": "https://www.cdss.ca.gov/in-home-supportive-services",
+      "verifiedOn": "2026-12-19",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "A county IHSS assessment decides eligibility and any authorized services."
+      ],
+      "pathType": "direct"
+    },
+    {
+      "id": "cbas",
+      "name": "Community-Based Adult Services (CBAS)",
+      "title": "Daytime health support",
+      "needs": [
+        "daytime_support"
+      ],
+      "region": "california",
+      "benefitDescription": "CBAS centers offer daytime health care, therapy and activities for adults with ongoing health needs.",
+      "actionLabel": "Learn about CBAS",
+      "actionText": "Call your Medi-Cal health plan's member services and ask about a CBAS assessment.",
+      "actionUrl": "https://www.dhcs.ca.gov/services/community-based-adult-services/",
+      "sourceUrl": "https://www.dhcs.ca.gov/services/community-based-adult-services/",
+      "verifiedOn": "2026-12-19",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "A professional CBAS assessment through the health plan is required."
+      ],
+      "pathType": "plan_assessment"
+    },
+    {
+      "id": "ecm",
+      "name": "Medi-Cal Enhanced Care Management (ECM)",
+      "title": "Care coordination",
+      "needs": [
+        "care_coordination"
+      ],
+      "region": "california",
+      "benefitDescription": "ECM gives some Medi-Cal members with complex needs a care manager who helps coordinate doctors, services and community support.",
+      "actionLabel": "Learn about ECM",
+      "actionText": "Call your Medi-Cal health plan and ask about an Enhanced Care Management referral.",
+      "actionUrl": "https://www.dhcs.ca.gov/calaim-transforming-medi-cal/enhanced-care-management-and-community-supports/",
+      "sourceUrl": "https://www.dhcs.ca.gov/calaim-transforming-medi-cal/enhanced-care-management-and-community-supports/",
+      "verifiedOn": "2026-12-19",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "The person must meet an applicable ECM population-of-focus definition; the health plan decides."
+      ],
+      "pathType": "plan_assessment"
+    },
+    {
+      "id": "rides",
+      "name": "Medi-Cal Transportation (NMT / NEMT)",
+      "title": "Rides to medical appointments",
+      "needs": [
+        "medical_rides"
+      ],
+      "region": "california",
+      "benefitDescription": "Medi-Cal can cover rides to covered medical services, including non-medical transportation (NMT) and non-emergency medical transportation (NEMT).",
+      "actionLabel": "Learn about Medi-Cal rides",
+      "actionText": "Call your Medi-Cal health plan's member services and ask about NMT or NEMT rides.",
+      "actionUrl": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/",
+      "sourceUrl": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/",
+      "verifiedOn": "2026-12-19",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "The trip must be for a covered service, and the plan confirms the type of transport."
+      ],
+      "pathType": "plan_assessment"
+    },
+    {
+      "id": "supports",
+      "name": "Medi-Cal Community Supports",
+      "title": "Home and housing support",
+      "needs": [
+        "housing_or_home_support"
+      ],
+      "region": "california",
+      "benefitDescription": "Some Medi-Cal plans offer Community Supports such as home modifications, respite or housing-related help. Availability varies by plan.",
+      "actionLabel": "Learn about Community Supports",
+      "actionText": "Call your Medi-Cal health plan and ask which Community Supports apply and how to be assessed.",
+      "actionUrl": "https://www.dhcs.ca.gov/calaim-transforming-medi-cal/enhanced-care-management-and-community-supports/",
+      "sourceUrl": "https://www.dhcs.ca.gov/calaim-transforming-medi-cal/enhanced-care-management-and-community-supports/",
+      "verifiedOn": "2026-12-19",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Each Community Support has its own eligibility rules, and availability depends on the health plan."
+      ],
+      "pathType": "plan_assessment"
+    },
+    {
+      "id": "calfresh",
+      "name": "CalFresh",
+      "title": "Help with food costs",
+      "needs": [
+        "food_cost"
+      ],
+      "region": "california",
+      "benefitDescription": "CalFresh helps eligible households with limited income buy groceries.",
+      "actionLabel": "Apply or screen on BenefitsCal",
+      "actionText": "Apply or screen on BenefitsCal, then confirm program details with the county.",
+      "actionUrl": "https://benefitscal.com/",
+      "sourceUrl": "https://benefitscal.com/",
+      "verifiedOn": "2026-12-19",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Household income and other rules are checked by the county; cost strain alone does not confirm eligibility."
+      ],
+      "pathType": "direct"
+    },
+    {
+      "id": "msp",
+      "name": "Medicare Savings Programs (MSP)",
+      "title": "Help with Medicare costs",
+      "needs": [
+        "health_cost"
+      ],
+      "region": "california",
+      "benefitDescription": "Medicare Savings Programs can help pay Medicare premiums and, for some people, other Medicare costs.",
+      "actionLabel": "See how to apply for MSP",
+      "actionText": "Ask the county about Medicare Savings Programs and follow the state application guidance.",
+      "actionUrl": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/",
+      "sourceUrl": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/",
+      "verifiedOn": "2026-12-19",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Income and resource rules are checked by the county."
+      ],
+      "pathType": "direct"
+    }
+  ],
+  "referrals": [
+    {
+      "id": "avenidas_social_work",
+      "name": "Avenidas Social Work Services",
+      "description": "Avenidas social workers can help older adults and families in the Santa Clara County area understand options and next steps. CareLift does not send your information; you contact them directly.",
+      "url": "https://www.avenidas.org/programs/social-work-services/",
+      "scope": "santa_clara",
+      "verifiedOn": "2026-12-19"
+    },
+    {
+      "id": "avenidas_case_management",
+      "name": "Avenidas Community-Based Case Management",
+      "description": "General case management for adults 50 and older.",
+      "url": "https://www.avenidas.org/services/community-based-case-management/",
+      "scope": "santa_clara",
+      "verifiedOn": "2026-12-19"
+    },
+    {
+      "id": "avenidas_ecm",
+      "name": "Avenidas Medi-Cal Enhanced Care Management",
+      "description": "An ECM provider for some SCFHP or HPSM members with complex needs. Confirm eligibility and service availability with the health plan.",
+      "url": "https://www.avenidas.org/services/medi-cal-enhanced-care-management/",
+      "scope": "santa_clara",
+      "verifiedOn": "2026-12-19"
+    },
+    {
+      "id": "ca_aaa",
+      "name": "Your local Area Agency on Aging (California Department of Aging)",
+      "description": "Area Agencies on Aging coordinate local services for older adults, adults with disabilities and caregivers. Call 800-510-2020 or pick your county on the state's map.",
+      "url": "https://aging.ca.gov/Find_Services_in_My_County/",
+      "phone": "800-510-2020",
+      "scope": "california",
+      "verifiedOn": "2026-12-20"
+    },
+    {
+      "id": "eldercare_locator",
+      "name": "Eldercare Locator (U.S. Administration for Community Living)",
+      "description": "A free national service that connects older adults and caregivers with local support in every state. Call 1-800-677-1116.",
+      "url": "https://eldercare.acl.gov/home",
+      "phone": "1-800-677-1116",
+      "scope": "national",
+      "verifiedOn": "2026-12-20"
+    }
+  ],
+  "stateResources": [
+    {
+      "id": "state_ihss",
+      "title": "In-Home Supportive Services (California Department of Social Services)",
+      "needs": [
+        "personal_care",
+        "meal_prep"
+      ],
+      "url": "https://www.cdss.ca.gov/in-home-supportive-services"
+    },
+    {
+      "id": "state_cbas",
+      "title": "Community-Based Adult Services (California DHCS)",
+      "needs": [
+        "daytime_support"
+      ],
+      "url": "https://www.dhcs.ca.gov/services/community-based-adult-services/"
+    },
+    {
+      "id": "state_ecm_cs",
+      "title": "Enhanced Care Management and Community Supports (California DHCS)",
+      "needs": [
+        "care_coordination",
+        "housing_or_home_support"
+      ],
+      "url": "https://www.dhcs.ca.gov/calaim-transforming-medi-cal/enhanced-care-management-and-community-supports/"
+    },
+    {
+      "id": "state_rides",
+      "title": "Medi-Cal transportation services (California DHCS)",
+      "needs": [
+        "medical_rides"
+      ],
+      "url": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
+    },
+    {
+      "id": "state_msp",
+      "title": "Medicare Savings Programs in California (California DHCS)",
+      "needs": [
+        "health_cost"
+      ],
+      "url": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/"
+    },
+    {
+      "id": "state_benefitscal",
+      "title": "BenefitsCal: apply for CalFresh, Medi-Cal and other benefits",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "medical_rides",
+        "food_cost",
+        "care_coordination",
+        "health_cost",
+        "housing_or_home_support"
+      ],
+      "url": "https://benefitscal.com/"
+    }
+  ]
+}
