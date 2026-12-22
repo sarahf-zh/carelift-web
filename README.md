@@ -14,9 +14,9 @@
 ---
 
 ### 📖 Overview
-**CareLift AI** is a mobile-first web app that helps unpaid family caregivers (and older adults
-navigating their own care) find affordable care programs in **5 states: California, Nevada, Iowa,
-New York and Pennsylvania** (the 20 most populous counties in each; all 17 in Nevada). A caregiver describes
+**CareLift AI** iis a mobile-first web app that helps family caregivers and older adults managing their own care, especially those who can't afford support, find care programs they can afford and build a plan to reach them. It currently supports**5 states: California, Nevada, Iowa, New York and Pennsylvania** (the 20 most populous counties in each; all 17 in Nevada), and is built to expand nationwide. 
+
+A caregiver describes
 the situation in plain language, answers **at most three** targeted questions, and gets **up to
 three** relevant programs, each with a plain-language reason, the factors still to confirm, and
 one verified next step. The plan can be copied or printed for a social worker. No account is
