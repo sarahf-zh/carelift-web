@@ -1,10 +1,10 @@
 import raw from "@/data/plans.json";
 import { z } from "zod";
-import { CA_COUNTY_IDS } from "./counties";
+import { COUNTY_IDS } from "./regions";
 
 const PlanEntrySchema = z
   .strictObject({
-    county: z.enum(CA_COUNTY_IDS),
+    county: z.enum(COUNTY_IDS),
     planId: z.string().regex(/^[a-z0-9_]+$/),
     planName: z.string().min(1),
     phone: z

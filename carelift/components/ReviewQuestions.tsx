@@ -1,9 +1,10 @@
 "use client";
 
-import { ArrowLeft, Pencil, Plus, X } from "lucide-react";
+import { ArrowLeft, LoaderCircle, Pencil, Plus, X } from "lucide-react";
 import { useEffect, useId, useRef } from "react";
 import { CATALOG } from "@/lib/catalog";
-import { choiceLabel, FIELD_META, fieldChoices } from "@/lib/questions";
+import { stateOfCounty } from "@/lib/regions";
+import { choiceLabel, FIELD_META, fieldChoices, fieldLabel, fieldSummaryLabel } from "@/lib/questions";
 import {
   NEED_SHORT_LABELS,
   NEED_VALUES,
@@ -24,10 +25,14 @@ type Props = {
   onNeed: (need: Need, on: boolean) => void;
   onBack: () => void;
   onContinue: () => void;
+  /** True while the second AI call is building the plan. */
+  planning?: boolean;
+  onCancelPlanning?: () => void;
 };
 
-const SUMMARY_FIELDS: ProfileField[] = ["ageGroup", "county", "mediCal", "medicare", "living"];
+const SUMMARY_FIELDS: ProfileField[] = ["ageGroup", "state", "county", "mediCal", "medicare", "living"];
 const EDIT_FIELDS: ProfileField[] = [
+  "state",
   "county",
   "ageGroup",
   "living",
@@ -128,7 +133,7 @@ export default function ReviewQuestions(p: Props) {
         <dl className="mt-2 grid grid-cols-1 gap-x-4 gap-y-1 sm:grid-cols-2">
           {SUMMARY_FIELDS.map((f) => (
             <div key={f} className="flex justify-between gap-2 border-b border-line py-1 sm:block sm:border-0">
-              <dt className="text-sm text-muted">{FIELD_META[f].summaryLabel}</dt>
+              <dt className="text-sm text-muted">{fieldSummaryLabel(f, p.profile)}</dt>
               <dd className="font-semibold">
                 {p.profile[f] === "unknown" ? "Not sure yet" : choiceLabel(f, p.profile[f])}
               </dd>
@@ -147,7 +152,7 @@ export default function ReviewQuestions(p: Props) {
               return (
                 <div key={f}>
                   <label htmlFor={id} className="block text-sm font-semibold">
-                    {FIELD_META[f].summaryLabel}
+                    {fieldSummaryLabel(f, p.profile)}
                   </label>
                   <select
                     id={id}
@@ -155,6 +160,11 @@ export default function ReviewQuestions(p: Props) {
                     onChange={(e) => p.onField(f, e.target.value, "override")}
                     className="mt-1 min-h-12 w-full rounded-lg border border-line bg-white px-3"
                   >
+                    {!fieldChoices(f, p.profile).some((c) => c.value === p.profile[f]) && (
+                      <option value={p.profile[f]} disabled>
+                        Choose…
+                      </option>
+                    )}
                     {fieldChoices(f, p.profile).map((c) => (
                       <option key={c.value} value={c.value}>
                         {c.label}
@@ -171,7 +181,7 @@ export default function ReviewQuestions(p: Props) {
       {p.questionIds.length > 0 ? (
         <div className="mt-6 space-y-4">
           {p.questionIds.map((qid, i) => {
-            const meta = { ...FIELD_META[qid], choices: fieldChoices(qid, p.profile) };
+            const meta = { ...FIELD_META[qid], label: fieldLabel(qid, p.profile), choices: fieldChoices(qid, p.profile) };
             const legend = (
               <>
                 <span className="text-muted">Question {i + 1}: </span>
@@ -210,7 +220,9 @@ export default function ReviewQuestions(p: Props) {
                 <div className="clear-both grid gap-2 pt-3">
                   {meta.choices.map((c) => {
                     const id = `${baseId}-${qid}-${c.value}`;
-                    const checked = p.answered.has(qid) && p.profile[qid] === c.value;
+                    // A chosen county implies its state, so show the state as answered too.
+                    const implied = qid === "state" && stateOfCounty(p.profile.county) !== undefined;
+                    const checked = (p.answered.has(qid) || implied) && p.profile[qid] === c.value;
                     return (
                       <label
                         key={c.value}
@@ -243,15 +255,27 @@ export default function ReviewQuestions(p: Props) {
         </p>
       )}
 
-      <div className="mt-8 flex flex-col-reverse gap-3 sm:flex-row sm:justify-between">
-        <button type="button" className={btnSecondary} onClick={p.onBack}>
-          <ArrowLeft aria-hidden="true" className="h-5 w-5" />
-          Back
-        </button>
-        <button type="button" className={btnPrimary} onClick={p.onContinue} disabled={!hasNeeds}>
-          See my care plan
-        </button>
-      </div>
+      {p.planning ? (
+        <div className="mt-8 flex flex-col gap-3 rounded-xl border border-line bg-white p-4 sm:flex-row sm:items-center">
+          <p className="flex items-center gap-2 font-semibold text-brand">
+            <LoaderCircle aria-hidden="true" className="h-5 w-5 animate-spin motion-reduce:animate-none" />
+            Building your personalized plan…
+          </p>
+          <button type="button" className={btnSecondary + " sm:ml-auto"} onClick={p.onCancelPlanning}>
+            Cancel
+          </button>
+        </div>
+      ) : (
+        <div className="mt-8 flex flex-col-reverse gap-3 sm:flex-row sm:justify-between">
+          <button type="button" className={btnSecondary} onClick={p.onBack}>
+            <ArrowLeft aria-hidden="true" className="h-5 w-5" />
+            Back
+          </button>
+          <button type="button" className={btnPrimary} onClick={p.onContinue} disabled={!hasNeeds}>
+            See my care plan
+          </button>
+        </div>
+      )}
     </section>
   );
 }

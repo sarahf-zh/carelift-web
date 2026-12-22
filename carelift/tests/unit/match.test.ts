@@ -5,7 +5,7 @@ import { buildPlan, evaluate, match } from "@/lib/match";
 import { mergeProfile } from "@/lib/profile";
 import { UNKNOWN_PROFILE, type Profile } from "@/lib/schema";
 
-const sc = (o: Partial<Profile>): Profile => ({ ...UNKNOWN_PROFILE, county: "santa_clara", ...o });
+const sc = (o: Partial<Profile>): Profile => ({ ...UNKNOWN_PROFILE, county: "ca_santa_clara", ...o });
 const demo = () =>
   mergeProfile({
     aiProfile: DEMO_PROFILE,
@@ -100,18 +100,31 @@ describe("spec section 12 scenarios", () => {
     expect(m.map((x) => x.programId)).toEqual(["calfresh", "ihss"]);
   });
 
-  it("other county: scope notice, no local claims", () => {
-    const plan = buildPlan({ ...UNKNOWN_PROFILE, county: "other", needs: ["personal_care"] }, CATALOG);
+  it("another state: scope notice, no local claims", () => {
+    const plan = buildPlan({ ...UNKNOWN_PROFILE, state: "other", needs: ["personal_care"] }, CATALOG);
     expect(plan.kind).toBe("out_of_scope");
-    expect(match({ ...UNKNOWN_PROFILE, county: "other", needs: ["personal_care"] }, CATALOG)).toEqual([]);
+    expect(match({ ...UNKNOWN_PROFILE, state: "other", needs: ["personal_care"] }, CATALOG)).toEqual([]);
   });
 
-  it("unknown county: state-only guidance, no local matches", () => {
-    const plan = buildPlan({ ...UNKNOWN_PROFILE, needs: ["personal_care"] }, CATALOG);
+  it("a county we don't cover: statewide guidance only", () => {
+    const plan = buildPlan({ ...UNKNOWN_PROFILE, state: "CA", county: "other", needs: ["personal_care"] }, CATALOG);
+    expect(plan).toMatchObject({ kind: "county_unknown", reason: "not_covered", state: "CA" });
+    expect(match({ ...UNKNOWN_PROFILE, state: "CA", county: "other", needs: ["personal_care"] }, CATALOG)).toEqual([]);
+  });
+
+  it("unknown county in a known state: state-only guidance, no local matches", () => {
+    const plan = buildPlan({ ...UNKNOWN_PROFILE, state: "CA", needs: ["personal_care"] }, CATALOG);
     expect(plan.kind).toBe("county_unknown");
     if (plan.kind === "county_unknown") {
+      expect(plan.reason).toBe("unknown");
       expect(plan.stateResources.map((r) => r.id)).toContain("state_ihss");
     }
+  });
+
+  it("unknown state and county: national help, no state claims", () => {
+    const plan = buildPlan({ ...UNKNOWN_PROFILE, needs: ["personal_care"] }, CATALOG);
+    expect(plan).toMatchObject({ kind: "county_unknown", reason: "unknown", stateResources: [] });
+    if (plan.kind === "county_unknown") expect(plan.national.map((r) => r.id)).toEqual(["eldercare_locator"]);
   });
 
   it("edit coverage after plan recomputes rankings", () => {

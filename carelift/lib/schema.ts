@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { CA_COUNTY_IDS } from "./counties";
+import { COUNTY_IDS, STATE_IDS } from "./regions";
 import { PLAN_IDS } from "./plans";
 
 /** Shared enums (browser + server). */
@@ -21,8 +21,10 @@ export const NeedSchema = z.enum(NEED_VALUES);
 export type Need = z.infer<typeof NeedSchema>;
 
 export const AGE_VALUES = ["under50", "50to64", "65plus", "unknown"] as const;
-/** A California county id, "other" (outside California) or "unknown". */
-export const COUNTY_VALUES = [...CA_COUNTY_IDS, "other", "unknown"] as const;
+/** A supported US state code, "other" (a state we don't cover yet) or "unknown". */
+export const STATE_VALUES: [string, ...string[]] = [...STATE_IDS, "other", "unknown"];
+/** A supported county id (e.g. "ca_santa_clara"), "other" (a county we don't cover) or "unknown". */
+export const COUNTY_VALUES: [string, ...string[]] = [...COUNTY_IDS, "other", "unknown"];
 export const LIVING_VALUES = ["home", "facility", "unknown"] as const;
 /** Medi-Cal plan ids from data/plans.json, plus "other" and "unknown". */
 export const PLAN_VALUES: [string, ...string[]] = [...PLAN_IDS, "other", "unknown"];
@@ -35,6 +37,7 @@ export const PLAN_VALUES: [string, ...string[]] = [...PLAN_IDS, "other", "unknow
  */
 export const ProfileSchema = z.strictObject({
   ageGroup: z.enum(AGE_VALUES),
+  state: z.enum(STATE_VALUES),
   county: z.enum(COUNTY_VALUES),
   living: z.enum(LIVING_VALUES),
   mediCal: TriSchema,
@@ -52,6 +55,7 @@ export type ProfileField = Exclude<keyof Profile, "needs">;
 
 export const UNKNOWN_PROFILE: Profile = {
   ageGroup: "unknown",
+  state: "unknown",
   county: "unknown",
   living: "unknown",
   mediCal: "unknown",
@@ -102,7 +106,11 @@ export const ProgramSchema = z.strictObject({
   name: z.string().min(1),
   title: z.string().min(1),
   needs: z.array(NeedSchema).min(1),
-  region: z.enum(["california"]),
+  /** State the program belongs to (e.g. "CA"). */
+  state: z.string().regex(/^[A-Z]{2}$/),
+  /** Screening rule family shared across states. */
+  kind: z.enum(["home_care", "adult_day", "care_coordination", "rides", "home_supports", "food", "medicare_savings"]),
+  requiresMedicaid: z.boolean(),
   benefitDescription: z.string().min(1),
   actionLabel: z.string().min(1),
   actionText: z.string().min(1),
@@ -123,7 +131,7 @@ export const ReferralSchema = z.strictObject({
   description: z.string(),
   url: z.url({ protocol: /^https$/ }),
   phone: z.string().optional(),
-  /** Where the referral applies: a county id, "california" or "national". */
+  /** Where the referral applies: a county id (e.g. "ca_santa_clara"), a state code (e.g. "CA") or "national". */
   scope: z.string(),
   verifiedOn: z.iso.date(),
 });
@@ -131,6 +139,7 @@ export type Referral = z.infer<typeof ReferralSchema>;
 
 export const StateResourceSchema = z.strictObject({
   id: z.string(),
+  state: z.string().regex(/^[A-Z]{2}$/),
   title: z.string(),
   needs: z.array(NeedSchema),
   url: z.url({ protocol: /^https$/ }),

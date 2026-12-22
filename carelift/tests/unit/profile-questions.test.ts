@@ -25,8 +25,8 @@ describe("ProfileSchema", () => {
 });
 
 describe("catalog", () => {
-  it("has exactly seven validated programs with official https URLs", () => {
-    expect(CATALOG.programs.map((p) => p.id).sort()).toEqual(
+  it("keeps California's seven programs and gives every program official https URLs", () => {
+    expect(CATALOG.programs.filter((p) => p.state === "CA").map((p) => p.id).sort()).toEqual(
       ["calfresh", "cbas", "ecm", "ihss", "msp", "rides", "supports"],
     );
     for (const p of CATALOG.programs) {
@@ -36,8 +36,8 @@ describe("catalog", () => {
   });
 
   it("flags records older than 30 days for review", () => {
-    expect(staleRecords(CATALOG, new Date("2026-12-20"))).toHaveLength(0);
-    expect(staleRecords(CATALOG, new Date("2027-02-01"))).toHaveLength(7);
+    expect(staleRecords(CATALOG, new Date("2026-12-22"))).toHaveLength(0);
+    expect(staleRecords(CATALOG, new Date("2027-03-01"))).toHaveLength(CATALOG.programs.length);
   });
 });
 
@@ -73,33 +73,71 @@ describe("getQuestions", () => {
     expect(qs.every((q) => q.choices.some((c) => c.label === "Not sure"))).toBe(true);
   });
 
-  it("asks county first when unknown, then by priority, capped at three", () => {
+  it("asks state, then county, when the location is unknown (capped at three)", () => {
     const qs = getQuestions({ ...UNKNOWN_PROFILE, needs: ["personal_care", "care_coordination"] }, CATALOG);
-    expect(qs.map((q) => q.id)).toEqual(["county", "mediCal", "living"]);
-    expect(qs.map((q) => q.priority)).toEqual([100, 90, 85]);
+    expect(qs.map((q) => q.id)).toEqual(["state", "county", "mediCal"]);
+    expect(qs.map((q) => q.priority)).toEqual([101, 100, 90]);
+  });
+
+  it("skips the state question when the county is known", () => {
+    const qs = getQuestions({ ...UNKNOWN_PROFILE, state: "CA", county: "ca_fresno", needs: ["personal_care"] }, CATALOG);
+    expect(qs.map((q) => q.id)).toEqual(["mediCal", "living", "ageGroup"]);
   });
 
   it("skips fields already asked this session", () => {
     const qs = getQuestions(
       { ...UNKNOWN_PROFILE, needs: ["personal_care"] },
       CATALOG,
-      new Set(["county", "mediCal"] as const),
+      new Set(["state", "county", "mediCal"] as const),
     );
     expect(qs.map((q) => q.id)).toEqual(["living", "ageGroup", "currentIHSS"]);
   });
 
   it("asks plan only when Medi-Cal is yes and coordination/home support is needed", () => {
-    const base = { ...UNKNOWN_PROFILE, county: "santa_clara" as const, living: "home" as const, ageGroup: "65plus" as const, ongoingConditions: "yes" as const, repeatedHospitalUse: "yes" as const };
+    const base = { ...UNKNOWN_PROFILE, county: "ca_santa_clara" as const, living: "home" as const, ageGroup: "65plus" as const, ongoingConditions: "yes" as const, repeatedHospitalUse: "yes" as const };
     expect(getQuestions({ ...base, needs: ["care_coordination"], mediCal: "yes" }, CATALOG).map((q) => q.id)).toEqual(["plan"]);
     expect(getQuestions({ ...base, needs: ["care_coordination"], mediCal: "no" }, CATALOG).map((q) => q.id)).toEqual([]);
   });
 
-  it("asks nothing beyond county for out-of-scope county", () => {
-    expect(getQuestions({ ...UNKNOWN_PROFILE, county: "other", needs: ["personal_care"] }, CATALOG)).toEqual([]);
+  it("asks nothing more for another state or a county we don't cover", () => {
+    expect(getQuestions({ ...UNKNOWN_PROFILE, state: "other", needs: ["personal_care"] }, CATALOG)).toEqual([]);
+    expect(getQuestions({ ...UNKNOWN_PROFILE, state: "CA", county: "other", needs: ["personal_care"] }, CATALOG)).toEqual([]);
   });
 
   it("asks financial strain and medicare for health costs", () => {
-    const qs = getQuestions({ ...UNKNOWN_PROFILE, county: "santa_clara", needs: ["health_cost"] }, CATALOG);
+    const qs = getQuestions({ ...UNKNOWN_PROFILE, county: "ca_santa_clara", needs: ["health_cost"] }, CATALOG);
     expect(qs.map((q) => q.id)).toEqual(["medicare", "financialStrain"]);
+  });
+});
+
+describe("state/county edits (most recent wins)", async () => {
+  const { applyFieldEdit } = await import("@/lib/profile");
+  const ai: Profile = { ...UNKNOWN_PROFILE, state: "CA", county: "ca_santa_clara", needs: ["personal_care"] };
+  const merge = (answers: Record<string, string>, overrides: Record<string, string>) =>
+    mergeProfile({ aiProfile: ai, chips: [], answers, overrides, needEdits: NO_EDITS });
+
+  it("changing the state in Edit details after a county was chosen sticks and clears the county", () => {
+    // County chosen explicitly first (Edit details), then the state is changed.
+    let e = applyFieldEdit({}, {}, "county", "ca_alameda", "override", merge({}, {}));
+    e = applyFieldEdit(e.answers, e.overrides, "state", "NY", "override", merge(e.answers, e.overrides));
+    const p = merge(e.answers, e.overrides);
+    expect(p.state).toBe("NY");
+    expect(p.county).toBe("unknown");
+  });
+
+  it("changing the state answer after answering a county also sticks", () => {
+    let e = applyFieldEdit({}, {}, "county", "ca_fresno", "answer", merge({}, {}));
+    e = applyFieldEdit(e.answers, e.overrides, "state", "PA", "answer", merge(e.answers, e.overrides));
+    expect(merge(e.answers, e.overrides)).toMatchObject({ state: "PA", county: "unknown" });
+  });
+
+  it("picking a county sets its state", () => {
+    const e = applyFieldEdit({}, { state: "NY" }, "county", "pa_allegheny", "override", merge({}, { state: "NY" }));
+    expect(merge(e.answers, e.overrides)).toMatchObject({ state: "PA", county: "pa_allegheny" });
+  });
+
+  it("re-picking the same state keeps the county", () => {
+    const e = applyFieldEdit({}, {}, "state", "CA", "override", merge({}, {}));
+    expect(merge(e.answers, e.overrides)).toMatchObject({ state: "CA", county: "ca_santa_clara" });
   });
 });

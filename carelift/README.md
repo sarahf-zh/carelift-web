@@ -22,9 +22,15 @@ three** relevant programs, each with a plain-language reason, the factors still 
 one verified next step. The plan can be copied or printed for a social worker. No account is
 needed and nothing is saved.
 
-The app uses AI only to *read* the description into a strict, validated
-profile. Every recommendation comes from a **deterministic rule engine** over a curated catalog
-of official programs, so the AI never invents programs, links, or eligibility promises.
+The app uses **Google's Gemini API** in two guarded steps: first to *read* the description into a
+strict, validated profile, then, after the family confirms the facts, to *choose, order and explain*
+up to three programs from candidates that a **deterministic rule engine** selects from a curated
+catalog of official programs. The AI never adds programs, links, phone numbers or eligibility
+promises, and if it isn't available the rule engine ranks the plan on its own.
+
+<div align="center">
+  <img src="images/Main_UI1.png" alt="CareLift AI Main UI" width="280">
+</div>
 
 ### 💡 The Inspiration & The Problem
 Families caring for an aging parent often don't know which public programs exist, which ones
@@ -69,25 +75,55 @@ Eldercare Locator.
 * **Not an emergency service:** explicit danger keywords interrupt the flow with a "call 911" notice.
 * **Accessible by design:** native form controls, keyboard focus, `aria-live` updates, 320px / 200% zoom support, and a print stylesheet.
 
+### 🗺️ Coverage & Path to Expansion
+CareLift covers **5 states and 97 counties**, the 20 most populous counties in each state (all 17
+in Nevada), ranked by U.S. Census 2025 population estimates.
+
+| State | Counties | Medicaid program |
+| --- | --- | --- |
+| California | 20 | Medi-Cal |
+| Nevada | 17 (all) | Nevada Medicaid |
+| Iowa | 20 | Iowa Medicaid |
+| New York | 20 | New York State Medicaid |
+| Pennsylvania | 20 | Medical Assistance (Medicaid) |
+
+**How expansion works today:** the matching engine is data-driven. Rules are written per
+*program kind* (home care, adult day, rides, food help, …), not per state, so adding a state or
+county means adding verified data (programs, county contacts, Medicaid plans), not new code.
+
+**Path to national coverage:**
+1. **Every county gets useful help:** a ZIP-to-county lookup plus a national baseline (state Medicaid
+   application, food assistance, Medicare cost help, and the local Area Agency on Aging), with
+   state and county detail layered on where verified.
+2. **A verified data pipeline:** official sources, then human review, then a structured store, plus
+   scheduled checks that flag stale links and phone numbers.
+3. **AI retrieval at scale:** a retrieval (RAG) index over approved program information. AI proposes
+   candidates only from verified records in the person's region, and the matching engine keeps its
+   guardrails (hard eligibility gates, phone and link lookup by id, rule fallback).
+
 ### ⚙️ Technical Challenges & Architecture
+<div align="center">
+  <img src="images/TechStack.png" alt="CareLift AI architecture diagram" width="420">
+</div>
 
 #### The Challenge: Using AI Without Letting It Make Things Up
 Benefits guidance has to be trustworthy. A chatbot that invents a program, a phone number, or an
 eligibility promise could do real harm. The AI also has to cope with messy, emotional,
 real-world descriptions.
 
-#### The Solution: Narrow AI + Deterministic Rules
-1. **Extraction only:** AI returns a strict JSON profile (age group, county, coverage, needs, …) using **structured output** with a JSON schema generated from shared **Zod** schemas. Missing facts stay `unknown`; the story is treated as untrusted data (prompt-injection resistant).
+#### The Solution: Two Guarded AI Steps + Deterministic Rules
+1. **AI step 1, extraction:** Gemini returns a strict JSON profile (age group, county, coverage, needs, …) using **structured output** with a JSON schema generated from shared **Zod** schemas. Missing facts stay `unknown`; the story is treated as untrusted data (prompt-injection resistant).
 2. **Server-side validation:** a single Next.js route enforces consent, JSON-only input, an 8 KB body limit, origin checks, SSN rejection, and `no-store`. It then re-validates the model output, and anything invalid becomes a friendly fallback.
-3. **Explainable rule engine:** matching, screening gates, and ranking run in the browser as pure TypeScript (`Score = 0.5·Needs + 0.3·Support + 0.2·Action`, never shown to users). Text comes from fixed templates and catalog strings only.
+3. **Rule engine (candidates + safety gates):** pure TypeScript picks candidate programs for the person's state and county from the reviewed catalog, by need overlap, and removes programs a known "no" rules out (e.g. no Medicaid, lives in a facility).
+4. **AI step 2, planning:** a second route (`POST /api/plan`) recomputes the candidates on the server and asks Gemini to choose up to three, order them, set each status and write a personal "why" and first-call tip. The server rejects any program outside the candidates, URLs, phone numbers, dollar amounts and eligibility promises, and won't call a program a "potential match" while a required fact is unknown. Links and phone numbers always come from the data files. If the call fails (or in quick-questions and demo mode), the rule engine's own ranking is used.
 
 #### Tech Stack
 * **Frontend:** **Next.js 16 (App Router)**, **React 19**, and **TypeScript**.
 * **Styling:** **Tailwind CSS 4** with **Lucide** icons.
-* **AI Core:** **An LLM with RAG** connected to specially curated datasets.
+* **AI Core:** **Google Gemini API** via `@google/genai` (structured JSON output, `v1beta`).
 * **Validation:** **Zod** schemas shared by browser and server.
-* **Data:** versioned JSON catalogs (`data/programs.json`, `data/counties.json`).
-* **Testing:** **Vitest** (76 unit tests) and **Playwright** (8 end-to-end journeys).
+* **Data:** versioned JSON catalogs (`data/regions.json`, `data/programs.json`, `data/plans.json`, `data/contacts.json`).
+* **Testing:** **Vitest** (130 unit tests) and **Playwright** (20 end-to-end journeys).
 
 ### 📺 Demo
 A video walkthrough link will go here. Meanwhile, try it locally with **"Try a fictional

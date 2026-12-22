@@ -3,8 +3,9 @@
 import { useCallback, useMemo, useRef, useState } from "react";
 import { CATALOG } from "@/lib/catalog";
 import { DEMO_CHIPS, DEMO_PROFILE, DEMO_STORY } from "@/lib/demo";
+import { applyAiPlan, planProfileKey, PlanResponseSchema, type AiPlanItem } from "@/lib/ai-plan";
 import { buildPlan } from "@/lib/match";
-import { mergeProfile, toggleNeed, type FieldValues, type NeedEdits } from "@/lib/profile";
+import { applyFieldEdit, mergeProfile, toggleNeed, type FieldValues, type NeedEdits } from "@/lib/profile";
 import { getQuestions } from "@/lib/questions";
 import { containsLikelySSN, mentionsImmediateDanger } from "@/lib/safety";
 import {
@@ -20,7 +21,7 @@ import CarePlan from "./CarePlan";
 import ReviewQuestions from "./ReviewQuestions";
 import StoryInput from "./StoryInput";
 
-export type Stage = "intake" | "extracting" | "review" | "plan";
+export type Stage = "intake" | "extracting" | "review" | "planning" | "plan";
 export type Mode = "ai" | "manual" | "demo";
 export type Role = "myself" | "loved_one" | null;
 export type IntakeError = { code: ErrorCode | "NETWORK" | "PII" };
@@ -30,8 +31,10 @@ const NO_EDITS: NeedEdits = { added: [], removed: [] };
 
 /**
  * State machine (React state only; no localStorage or URL profile):
- *   intake -> extracting -> review -> plan
- *   intake -> review (manual or fictional demo)
+ *   intake -> extracting -> review -> planning (2nd AI call) -> plan
+ *   intake -> review -> planning -> plan (fictional demo: prepared facts, live planning step)
+ *   intake -> review -> plan (quick questions: rules only, no AI)
+ *   planning failure/timeout -> plan (rule-engine fallback)
  *   review -> intake; plan -> review; reset -> intake
  */
 export default function CareWizard() {
@@ -51,6 +54,10 @@ export default function CareWizard() {
   const [retryUsed, setRetryUsed] = useState(false);
   const [emergency, setEmergency] = useState(false);
   const [announce, setAnnounce] = useState("");
+  /** Second AI call result, keyed to the profile it was computed for. */
+  const [aiPlan, setAiPlan] = useState<{ key: string; items: AiPlanItem[] } | null>(null);
+  /** True when the AI planning step failed and the plan shows rule-engine ranking instead. */
+  const [planFallback, setPlanFallback] = useState(false);
 
   const tokenRef = useRef(0);
   const abortRef = useRef<AbortController | null>(null);
@@ -59,10 +66,68 @@ export default function CareWizard() {
     () => mergeProfile({ aiProfile, chips, answers, overrides, needEdits }),
     [aiProfile, chips, answers, overrides, needEdits],
   );
-  const plan = useMemo(
+  const rulePlan = useMemo(
     () => buildPlan(profile, CATALOG, mode === "demo" ? "demo" : "live"),
     [profile, mode],
   );
+  // Use the AI plan only for the exact profile it was made for (plan choice excluded).
+  const plan = useMemo(
+    () =>
+      (mode === "ai" || mode === "demo") && aiPlan && aiPlan.key === planProfileKey(profile)
+        ? applyAiPlan(rulePlan, aiPlan.items, CATALOG, profile)
+        : rulePlan,
+    [mode, aiPlan, profile, rulePlan],
+  );
+
+  /** Review -> plan. In AI mode this makes the second AI call; otherwise rules only. */
+  const continueToPlan = async () => {
+    // The fictional demo also runs the planning step (its story is fictional, so no personal data is sent).
+    const needsAi =
+      (mode === "ai" || mode === "demo") && rulePlan.kind === "results" && rulePlan.matches.length > 0;
+    const key = planProfileKey(profile);
+    if (!needsAi || (aiPlan && aiPlan.key === key)) {
+      setStage("plan");
+      return;
+    }
+    abortRef.current?.abort();
+    const token = ++tokenRef.current;
+    const controller = new AbortController();
+    abortRef.current = controller;
+    const timer = setTimeout(() => controller.abort(), CLIENT_TIMEOUT_MS);
+    setStage("planning");
+    setAnnounce("Building your personalized plan…");
+    try {
+      const res = await fetch("/api/plan", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ profile, story: (extractedStory ?? story).trim() || undefined, consent: true }),
+        signal: controller.signal,
+        cache: "no-store",
+      });
+      const data: unknown = await res.json().catch(() => null);
+      if (token !== tokenRef.current) return;
+      const parsed = res.ok ? PlanResponseSchema.safeParse(data) : null;
+      if (!parsed?.success || parsed.data.items.length === 0) throw new Error("plan unavailable");
+      setAiPlan({ key, items: parsed.data.items });
+      setPlanFallback(false);
+      setAnnounce("Your plan is ready.");
+    } catch {
+      if (token !== tokenRef.current) return;
+      setAiPlan(null);
+      setPlanFallback(true);
+      setAnnounce("Your plan is ready, using our standard ranking.");
+    } finally {
+      clearTimeout(timer);
+    }
+    if (token === tokenRef.current) setStage("plan");
+  };
+
+  const cancelPlanning = () => {
+    tokenRef.current++;
+    abortRef.current?.abort();
+    setStage("review");
+    setAnnounce("Cancelled. Your answers are still here.");
+  };
 
   /** Enter review: select up to three questions once; never repeat asked fields. */
   const enterReview = useCallback(
@@ -88,6 +153,8 @@ export default function CareWizard() {
     setOverrides({});
     setNeedEdits(NO_EDITS);
     setQuestionIds([]);
+    setAiPlan(null);
+    setPlanFallback(false);
   };
 
   const onStoryChange = (value: string) => {
@@ -228,16 +295,14 @@ export default function CareWizard() {
     );
 
   const setField = (field: ProfileField, value: string, source: "answer" | "override") => {
-    let nextAnswers = answers;
-    let nextOverrides = overrides;
-    if (source === "answer") {
-      nextAnswers = { ...answers, [field]: value };
-      // A newer answer replaces an earlier correction of the same field.
-      nextOverrides = { ...overrides };
-      delete nextOverrides[field];
-    } else {
-      nextOverrides = { ...overrides, [field]: value };
-    }
+    const { answers: nextAnswers, overrides: nextOverrides } = applyFieldEdit(
+      answers,
+      overrides,
+      field,
+      value,
+      source,
+      profile,
+    );
     setAnswers(nextAnswers);
     setOverrides(nextOverrides);
     topUpQuestions(
@@ -279,7 +344,7 @@ export default function CareWizard() {
         />
       )}
 
-      {stage === "review" && (
+      {(stage === "review" || stage === "planning") && (
         <ReviewQuestions
           profile={profile}
           mode={mode}
@@ -288,7 +353,9 @@ export default function CareWizard() {
           onField={setField}
           onNeed={setNeed}
           onBack={() => setStage("intake")}
-          onContinue={() => setStage("plan")}
+          onContinue={continueToPlan}
+          planning={stage === "planning"}
+          onCancelPlanning={cancelPlanning}
         />
       )}
 
@@ -297,6 +364,7 @@ export default function CareWizard() {
           profile={profile}
           plan={plan}
           mode={mode}
+          planFallback={mode !== "manual" && planFallback && plan.kind === "results" && plan.rankedBy !== "ai"}
           onEdit={() => setStage("review")}
           onReset={reset}
           onPlanPick={(planId) => setField("plan", planId, "override")}

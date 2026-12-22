@@ -1,6 +1,7 @@
 import { formatVerifiedDate } from "./catalog";
 import { STATUS_LABELS, type Plan } from "./match";
 import { NEED_SHORT_LABELS, type Catalog, type Profile } from "./schema";
+import { supportedStatesText } from "./regions";
 import { DISCLAIMER } from "./safety";
 
 export type ReportOptions = {
@@ -27,9 +28,13 @@ export function buildPlanText(
   if (opts.fictional) lines.push("FICTIONAL EXAMPLE - not a real person");
   lines.push(
     opts.basis === "ai"
-      ? "Based on your description and answers (AI helped read the description; matching uses fixed rules)."
+      ? plan.kind === "results" && plan.rankedBy === "ai"
+        ? "Based on your description and answers. AI read the description and ranked these programs from a reviewed list; links and phone numbers come from official sources."
+        : "Based on your description and answers (AI helped read the description; matching uses fixed rules)."
       : opts.basis === "demo"
-        ? "Based on a prepared fictional example (not live AI) and your answers."
+        ? plan.kind === "results" && plan.rankedBy === "ai"
+          ? "Based on a prepared fictional example; AI ranked these programs from a reviewed list."
+          : "Based on a prepared fictional example and your answers."
         : "Based on your answers.",
   );
   lines.push("");
@@ -51,6 +56,7 @@ export function buildPlanText(
       lines.push("   Still to confirm:");
       m.unknownFactors.forEach((f) => lines.push(`   - ${f}`));
       lines.push(`   Next step: ${m.nextAction}`);
+      if (m.tip) lines.push(`   Tip: ${m.tip}`);
       if (m.action.phone) lines.push(`   Phone: ${m.action.phone}${m.action.phoneLabel ? ` (${m.action.phoneLabel})` : ""}`);
       lines.push(`   Action link: ${m.action.url}`);
       lines.push(`   Official source: ${program.sourceUrl} (checked ${formatVerifiedDate(program.verifiedOn)})`);
@@ -70,10 +76,12 @@ export function buildPlanText(
   } else if (plan.kind === "out_of_scope" || plan.kind === "county_unknown") {
     lines.push(
       plan.kind === "out_of_scope"
-        ? "This prototype covers California. National resources for finding local help:"
-        : "County not confirmed. Statewide official resources (confirm county for local matching):",
+        ? `This prototype covers ${supportedStatesText()}. National resources for finding local help:`
+        : plan.reason === "not_covered"
+          ? "This county isn't covered yet. Statewide official resources:"
+          : "County not confirmed. Official resources (confirm county for local matching):",
     );
-    if (plan.kind === "out_of_scope") {
+    if (plan.kind === "out_of_scope" || (plan.kind === "county_unknown" && !plan.state)) {
       plan.national.forEach((r) => lines.push(`- ${r.name}: ${r.url}${r.phone ? ` (${r.phone})` : ""}`));
     } else {
       plan.stateResources.forEach((r) => lines.push(`- ${r.title}: ${r.url}`));

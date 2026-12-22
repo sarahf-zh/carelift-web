@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "CareLift AI: find affordable care for someone you love",
   description:
-    "CareLift removes the barriers to finding affordable care: describe your family's situation and get a personalized plan to reach existing California programs.",
+    "CareLift removes the barriers to finding affordable care: describe your family's situation and get a personalized plan to reach existing programs in California, Nevada, Iowa and New York.",
   robots: { index: false },
 };
 

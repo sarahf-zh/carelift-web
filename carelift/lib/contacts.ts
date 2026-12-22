@@ -1,10 +1,10 @@
 import raw from "@/data/contacts.json";
 import { z } from "zod";
-import { CA_COUNTY_IDS } from "./counties";
+import { COUNTY_IDS } from "./regions";
 
 const ContactSchema = z.strictObject({
-  county: z.enum(CA_COUNTY_IDS),
-  type: z.enum(["ihss", "social_services", "aaa"]),
+  county: z.enum(COUNTY_IDS),
+  type: z.enum(["home_care", "social_services", "aaa"]),
   label: z.string().min(1),
   phone: z.string().regex(/^(1-)?\d{3}-\d{3}-\d{4}( ext\. \d+)?$/),
   sourceUrl: z.url({ protocol: /^https$/ }),

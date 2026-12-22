@@ -18,16 +18,16 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PLANS = join(ROOT, "data/plans.json");
-const COUNTIES = join(ROOT, "data/counties.json");
+const REGIONS = join(ROOT, "data/regions.json");
 const CSV = join(ROOT, "data/plan-checklist.csv");
 const CONTACTS_CSV = join(ROOT, "data/county-contacts.csv");
 const CONTACTS = join(ROOT, "data/contacts.json");
 const CONTACT_HEADER = ["county_id", "county_name", "contact_type", "label", "phone", "source_url", "verified_on", "verified_by", "notes"];
-const CONTACT_TYPES = new Set(["ihss", "social_services", "aaa"]);
+const CONTACT_TYPES = new Set(["home_care", "social_services", "aaa"]);
 const PHONE_RE = /^(1-)?\d{3}-\d{3}-\d{4}( ext\. \d+)?$/;
 const HEADER = ["county_id", "county_name", "plan_id", "plan_name", "member_services_phone", "source_url", "verified_on", "verified_by", "notes"];
 
-const counties = JSON.parse(readFileSync(COUNTIES, "utf8")).counties;
+const counties = JSON.parse(readFileSync(REGIONS, "utf8")).states.flatMap((s) => s.counties);
 const countyIds = new Set(counties.map((c) => c.id));
 
 function csvEscape(v = "") {
@@ -82,7 +82,7 @@ function importContacts() {
     const line = i + 2;
     const [county, , type, label, phone, sourceUrl, verifiedOn] = r.map((x) => (x ?? "").trim());
     if (!countyIds.has(county)) return errors.push(`county-contacts line ${line}: unknown county_id "${county}"`);
-    if (!CONTACT_TYPES.has(type)) return errors.push(`county-contacts line ${line}: contact_type must be ihss, social_services or aaa`);
+    if (!CONTACT_TYPES.has(type)) return errors.push(`county-contacts line ${line}: contact_type must be home_care, social_services or aaa`);
     const key = `${county}/${type}`;
     if (seen.has(key)) errors.push(`county-contacts line ${line}: duplicate ${key}`);
     seen.add(key);
@@ -98,7 +98,7 @@ function importContacts() {
     process.exit(1);
   }
   const out = {
-    note: "County phone contacts (IHSS, county social services, Area Agency on Aging). Generated from data/county-contacts.csv by `npm run plans:import`; edit the CSV, not this file.",
+    note: "County phone contacts (home care / IHSS, county social services, Area Agency on Aging). Generated from data/county-contacts.csv by `npm run plans:import`; edit the CSV, not this file.",
     contacts,
   };
   writeFileSync(CONTACTS, JSON.stringify(out, null, 2) + "\n");

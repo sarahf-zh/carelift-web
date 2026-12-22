@@ -1,10 +1,10 @@
 {
   "source": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials",
-  "updatedOn": "2026-12-20",
+  "updatedOn": "2026-12-22",
   "note": "Medi-Cal medical and specialty plans by county (dental plans excluded), with member phone numbers as listed by DHCS Health Care Options on 2026-12-20. SCFHP and HPSM numbers also confirmed on the plans' own contact pages. Edit data/plan-checklist.csv and run `npm run plans:import` to update; re-check monthly.",
   "entries": [
     {
-      "county": "alameda",
+      "county": "ca_alameda",
       "planId": "alameda_alliance_for_health",
       "planName": "Alameda Alliance for Health",
       "phone": "1-510-747-4500",
@@ -13,7 +13,7 @@
       "status": "verified"
     },
     {
-      "county": "alameda",
+      "county": "ca_alameda",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -22,88 +22,7 @@
       "status": "verified"
     },
     {
-      "county": "alpine",
-      "planId": "anthem_blue_cross",
-      "planName": "Anthem Blue Cross",
-      "phone": "1-800-407-4627",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Alpine",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "alpine",
-      "planId": "mountain_valley_health_plan",
-      "planName": "Mountain Valley Health Plan (MVHP)",
-      "phone": "1-888-936-7526",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Alpine",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "amador",
-      "planId": "anthem_blue_cross",
-      "planName": "Anthem Blue Cross",
-      "phone": "1-800-407-4627",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Amador",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "amador",
-      "planId": "health_net",
-      "planName": "Health Net Community Solutions",
-      "phone": "1-800-675-6110",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Amador",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "amador",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Amador",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "butte",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Butte",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "calaveras",
-      "planId": "anthem_blue_cross",
-      "planName": "Anthem Blue Cross",
-      "phone": "1-800-407-4627",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Calaveras",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "calaveras",
-      "planId": "health_net",
-      "planName": "Health Net Community Solutions",
-      "phone": "1-800-675-6110",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Calaveras",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "colusa",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Colusa",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "contra_costa",
+      "county": "ca_contra_costa",
       "planId": "contra_costa_health_plan",
       "planName": "Contra Costa Health Plan (CCHP)",
       "phone": "1-925-313-6000",
@@ -112,7 +31,7 @@
       "status": "verified"
     },
     {
-      "county": "contra_costa",
+      "county": "ca_contra_costa",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -121,43 +40,7 @@
       "status": "verified"
     },
     {
-      "county": "del_norte",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Del%20Norte",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "el_dorado",
-      "planId": "anthem_blue_cross",
-      "planName": "Anthem Blue Cross",
-      "phone": "1-800-407-4627",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=El%20Dorado",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "el_dorado",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=El%20Dorado",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "el_dorado",
-      "planId": "mountain_valley_health_plan",
-      "planName": "Mountain Valley Health Plan (MVHP)",
-      "phone": "1-888-936-7526",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=El%20Dorado",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "fresno",
+      "county": "ca_fresno",
       "planId": "anthem_blue_cross",
       "planName": "Anthem Blue Cross",
       "phone": "1-800-407-4627",
@@ -166,7 +49,7 @@
       "status": "verified"
     },
     {
-      "county": "fresno",
+      "county": "ca_fresno",
       "planId": "calviva_health",
       "planName": "CalViva Health",
       "phone": "1-888-893-1569",
@@ -175,7 +58,7 @@
       "status": "verified"
     },
     {
-      "county": "fresno",
+      "county": "ca_fresno",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -184,61 +67,7 @@
       "status": "verified"
     },
     {
-      "county": "glenn",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Glenn",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "humboldt",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Humboldt",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "imperial",
-      "planId": "community_health_plan_of_imperial_valley",
-      "planName": "Community Health Plan of Imperial Valley",
-      "phone": "1-833-236-4141",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Imperial",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "imperial",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Imperial",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "inyo",
-      "planId": "anthem_blue_cross",
-      "planName": "Anthem Blue Cross",
-      "phone": "1-800-407-4627",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Inyo",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "inyo",
-      "planId": "health_net",
-      "planName": "Health Net Community Solutions",
-      "phone": "1-800-675-6110",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Inyo",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "kern",
+      "county": "ca_kern",
       "planId": "anthem_blue_cross",
       "planName": "Anthem Blue Cross",
       "phone": "1-800-407-4627",
@@ -247,7 +76,7 @@
       "status": "verified"
     },
     {
-      "county": "kern",
+      "county": "ca_kern",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -256,7 +85,7 @@
       "status": "verified"
     },
     {
-      "county": "kern",
+      "county": "ca_kern",
       "planId": "kern_family_health_care",
       "planName": "Kern Family Health Care (KFHC)",
       "phone": "1-661-632-1590",
@@ -265,88 +94,7 @@
       "status": "verified"
     },
     {
-      "county": "kings",
-      "planId": "anthem_blue_cross",
-      "planName": "Anthem Blue Cross",
-      "phone": "1-800-407-4627",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Kings",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "kings",
-      "planId": "calviva_health",
-      "planName": "CalViva Health",
-      "phone": "1-888-893-1569",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Kings",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "kings",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Kings",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "lake",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Lake",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "lassen",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Lassen",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "los_angeles",
-      "planId": "health_net",
-      "planName": "Health Net Community Solutions",
-      "phone": "1-800-675-6110",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Los%20Angeles",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "los_angeles",
-      "planId": "molina_healthcare_of_california",
-      "planName": "Molina Healthcare of California",
-      "phone": "1-888-665-4621",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Los%20Angeles",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "los_angeles",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Los%20Angeles",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "los_angeles",
-      "planId": "l_a_care_health_plan",
-      "planName": "L.A. Care Health Plan",
-      "phone": "1-888-839-9909",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Los%20Angeles",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "los_angeles",
+      "county": "ca_los_angeles",
       "planId": "anthem_blue_cross_partnership",
       "planName": "Anthem Blue Cross Partnership",
       "phone": "1-888-285-7801",
@@ -355,7 +103,7 @@
       "status": "verified"
     },
     {
-      "county": "los_angeles",
+      "county": "ca_los_angeles",
       "planId": "blue_shield_promise",
       "planName": "Blue Shield Promise",
       "phone": "1-800-605-2556",
@@ -364,7 +112,43 @@
       "status": "verified"
     },
     {
-      "county": "los_angeles",
+      "county": "ca_los_angeles",
+      "planId": "health_net",
+      "planName": "Health Net Community Solutions",
+      "phone": "1-800-675-6110",
+      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Los%20Angeles",
+      "verifiedOn": "2026-12-20",
+      "status": "verified"
+    },
+    {
+      "county": "ca_los_angeles",
+      "planId": "kaiser_permanente",
+      "planName": "Kaiser Permanente",
+      "phone": "1-855-839-7613",
+      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Los%20Angeles",
+      "verifiedOn": "2026-12-20",
+      "status": "verified"
+    },
+    {
+      "county": "ca_los_angeles",
+      "planId": "l_a_care_health_plan",
+      "planName": "L.A. Care Health Plan",
+      "phone": "1-888-839-9909",
+      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Los%20Angeles",
+      "verifiedOn": "2026-12-20",
+      "status": "verified"
+    },
+    {
+      "county": "ca_los_angeles",
+      "planId": "molina_healthcare_of_california",
+      "planName": "Molina Healthcare of California",
+      "phone": "1-888-665-4621",
+      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Los%20Angeles",
+      "verifiedOn": "2026-12-20",
+      "status": "verified"
+    },
+    {
+      "county": "ca_los_angeles",
       "planId": "phc_california_hiv_aids_specialty_managed_care_plan",
       "planName": "PHC California, HIV/AIDS Specialty Managed Care Plan",
       "phone": "1-800-263-0067",
@@ -373,7 +157,7 @@
       "status": "verified"
     },
     {
-      "county": "los_angeles",
+      "county": "ca_los_angeles",
       "planId": "scan_health_plan",
       "planName": "SCAN Health Plan",
       "phone": "1-800-915-7226",
@@ -382,160 +166,7 @@
       "status": "verified"
     },
     {
-      "county": "madera",
-      "planId": "anthem_blue_cross",
-      "planName": "Anthem Blue Cross",
-      "phone": "1-800-407-4627",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Madera",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "madera",
-      "planId": "calviva_health",
-      "planName": "CalViva Health",
-      "phone": "1-888-893-1569",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Madera",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "madera",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Madera",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "marin",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Marin",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "marin",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Marin",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "mariposa",
-      "planId": "central_california_alliance_for_health",
-      "planName": "Central California Alliance for Health",
-      "phone": "1-800-700-3874 ext. 5505",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Mariposa",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "mariposa",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Mariposa",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "mendocino",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Mendocino",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "merced",
-      "planId": "central_california_alliance_for_health",
-      "planName": "Central California Alliance for Health",
-      "phone": "1-800-700-3874 ext. 5505",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Merced",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "modoc",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Modoc",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "mono",
-      "planId": "anthem_blue_cross",
-      "planName": "Anthem Blue Cross",
-      "phone": "1-800-407-4627",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Mono",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "mono",
-      "planId": "health_net",
-      "planName": "Health Net Community Solutions",
-      "phone": "1-800-675-6110",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Mono",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "monterey",
-      "planId": "central_california_alliance_for_health",
-      "planName": "Central California Alliance for Health",
-      "phone": "1-800-700-3874 ext. 5505",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Monterey",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "monterey",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Monterey",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "napa",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Napa",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "napa",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Napa",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "nevada",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Nevada",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "orange",
+      "county": "ca_orange",
       "planId": "caloptima",
       "planName": "CalOptima",
       "phone": "1-888-587-8088",
@@ -544,7 +175,7 @@
       "status": "verified"
     },
     {
-      "county": "orange",
+      "county": "ca_orange",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -553,7 +184,7 @@
       "status": "verified"
     },
     {
-      "county": "placer",
+      "county": "ca_placer",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -562,7 +193,7 @@
       "status": "verified"
     },
     {
-      "county": "placer",
+      "county": "ca_placer",
       "planId": "partnership_health_plan_of_california",
       "planName": "Partnership Health Plan of California",
       "phone": "1-800-863-4155",
@@ -571,16 +202,7 @@
       "status": "verified"
     },
     {
-      "county": "plumas",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Plumas",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "riverside",
+      "county": "ca_riverside",
       "planId": "inland_empire_health_plan",
       "planName": "Inland Empire Health Plan (IEHP)",
       "phone": "1-800-440-4347",
@@ -589,7 +211,7 @@
       "status": "verified"
     },
     {
-      "county": "riverside",
+      "county": "ca_riverside",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -598,7 +220,7 @@
       "status": "verified"
     },
     {
-      "county": "riverside",
+      "county": "ca_riverside",
       "planId": "molina_healthcare_of_california",
       "planName": "Molina Healthcare of California",
       "phone": "1-888-665-4621",
@@ -607,7 +229,7 @@
       "status": "verified"
     },
     {
-      "county": "riverside",
+      "county": "ca_riverside",
       "planId": "scan_health_plan",
       "planName": "SCAN Health Plan",
       "phone": "1-800-915-7226",
@@ -616,7 +238,7 @@
       "status": "verified"
     },
     {
-      "county": "sacramento",
+      "county": "ca_sacramento",
       "planId": "anthem_blue_cross",
       "planName": "Anthem Blue Cross",
       "phone": "1-800-407-4627",
@@ -625,7 +247,7 @@
       "status": "verified"
     },
     {
-      "county": "sacramento",
+      "county": "ca_sacramento",
       "planId": "health_net",
       "planName": "Health Net Community Solutions",
       "phone": "1-800-675-6110",
@@ -634,7 +256,7 @@
       "status": "verified"
     },
     {
-      "county": "sacramento",
+      "county": "ca_sacramento",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -643,7 +265,7 @@
       "status": "verified"
     },
     {
-      "county": "sacramento",
+      "county": "ca_sacramento",
       "planId": "molina_healthcare_of_california",
       "planName": "Molina Healthcare of California",
       "phone": "1-888-665-4621",
@@ -652,16 +274,7 @@
       "status": "verified"
     },
     {
-      "county": "san_benito",
-      "planId": "central_california_alliance_for_health",
-      "planName": "Central California Alliance for Health",
-      "phone": "1-800-700-3874 ext. 5505",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=San%20Benito",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "san_bernardino",
+      "county": "ca_san_bernardino",
       "planId": "inland_empire_health_plan",
       "planName": "Inland Empire Health Plan (IEHP)",
       "phone": "1-800-440-4347",
@@ -670,7 +283,7 @@
       "status": "verified"
     },
     {
-      "county": "san_bernardino",
+      "county": "ca_san_bernardino",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -679,7 +292,7 @@
       "status": "verified"
     },
     {
-      "county": "san_bernardino",
+      "county": "ca_san_bernardino",
       "planId": "molina_healthcare_of_california",
       "planName": "Molina Healthcare of California",
       "phone": "1-888-665-4621",
@@ -688,7 +301,7 @@
       "status": "verified"
     },
     {
-      "county": "san_bernardino",
+      "county": "ca_san_bernardino",
       "planId": "scan_health_plan",
       "planName": "SCAN Health Plan",
       "phone": "1-800-915-7226",
@@ -697,7 +310,7 @@
       "status": "verified"
     },
     {
-      "county": "san_diego",
+      "county": "ca_san_diego",
       "planId": "blue_shield_promise_health_plan",
       "planName": "Blue Shield Promise Health Plan",
       "phone": "1-855-699-5557",
@@ -706,7 +319,7 @@
       "status": "verified"
     },
     {
-      "county": "san_diego",
+      "county": "ca_san_diego",
       "planId": "community_health_group",
       "planName": "Community Health Group",
       "phone": "1-800-224-7766",
@@ -715,7 +328,7 @@
       "status": "verified"
     },
     {
-      "county": "san_diego",
+      "county": "ca_san_diego",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -724,7 +337,7 @@
       "status": "verified"
     },
     {
-      "county": "san_diego",
+      "county": "ca_san_diego",
       "planId": "molina_healthcare_of_california",
       "planName": "Molina Healthcare of California",
       "phone": "1-888-665-4621",
@@ -733,7 +346,7 @@
       "status": "verified"
     },
     {
-      "county": "san_diego",
+      "county": "ca_san_diego",
       "planId": "scan_health_plan",
       "planName": "SCAN Health Plan",
       "phone": "1-800-915-7226",
@@ -742,7 +355,7 @@
       "status": "verified"
     },
     {
-      "county": "san_francisco",
+      "county": "ca_san_francisco",
       "planId": "anthem_blue_cross",
       "planName": "Anthem Blue Cross",
       "phone": "1-800-407-4627",
@@ -751,7 +364,7 @@
       "status": "verified"
     },
     {
-      "county": "san_francisco",
+      "county": "ca_san_francisco",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -760,7 +373,7 @@
       "status": "verified"
     },
     {
-      "county": "san_francisco",
+      "county": "ca_san_francisco",
       "planId": "san_francisco_health_plan",
       "planName": "San Francisco Health Plan",
       "phone": "1-415-547-7800",
@@ -769,7 +382,7 @@
       "status": "verified"
     },
     {
-      "county": "san_joaquin",
+      "county": "ca_san_joaquin",
       "planId": "health_net",
       "planName": "Health Net Community Solutions",
       "phone": "1-800-675-6110",
@@ -778,7 +391,7 @@
       "status": "verified"
     },
     {
-      "county": "san_joaquin",
+      "county": "ca_san_joaquin",
       "planId": "health_plan_of_san_joaquin",
       "planName": "Health Plan of San Joaquin (HPSJ)",
       "phone": "1-888-936-7526",
@@ -787,7 +400,7 @@
       "status": "verified"
     },
     {
-      "county": "san_joaquin",
+      "county": "ca_san_joaquin",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -796,16 +409,7 @@
       "status": "verified"
     },
     {
-      "county": "san_luis_obispo",
-      "planId": "cencal_health",
-      "planName": "CenCal Health",
-      "phone": "1-877-814-1861",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=San%20Luis%20Obispo",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "san_mateo",
+      "county": "ca_san_mateo",
       "planId": "hpsm",
       "planName": "Health Plan of San Mateo",
       "phone": "1-800-750-4776",
@@ -814,7 +418,7 @@
       "status": "verified"
     },
     {
-      "county": "san_mateo",
+      "county": "ca_san_mateo",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -823,16 +427,7 @@
       "status": "verified"
     },
     {
-      "county": "santa_barbara",
-      "planId": "cencal_health",
-      "planName": "CenCal Health",
-      "phone": "1-877-814-1861",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Santa%20Barbara",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "santa_clara",
+      "county": "ca_santa_clara",
       "planId": "anthem_blue_cross",
       "planName": "Anthem Blue Cross",
       "phone": "1-800-407-4627",
@@ -841,7 +436,7 @@
       "status": "verified"
     },
     {
-      "county": "santa_clara",
+      "county": "ca_santa_clara",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -850,7 +445,7 @@
       "status": "verified"
     },
     {
-      "county": "santa_clara",
+      "county": "ca_santa_clara",
       "planId": "scfhp",
       "planName": "Santa Clara Family Health Plan",
       "phone": "1-800-260-2055",
@@ -859,52 +454,7 @@
       "status": "verified"
     },
     {
-      "county": "santa_cruz",
-      "planId": "central_california_alliance_for_health",
-      "planName": "Central California Alliance for Health",
-      "phone": "1-800-700-3874 ext. 5505",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Santa%20Cruz",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "santa_cruz",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Santa%20Cruz",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "shasta",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Shasta",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "sierra",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Sierra",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "siskiyou",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Siskiyou",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "solano",
+      "county": "ca_solano",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -913,7 +463,7 @@
       "status": "verified"
     },
     {
-      "county": "solano",
+      "county": "ca_solano",
       "planId": "partnership_health_plan_of_california",
       "planName": "Partnership Health Plan of California",
       "phone": "1-800-863-4155",
@@ -922,7 +472,7 @@
       "status": "verified"
     },
     {
-      "county": "sonoma",
+      "county": "ca_sonoma",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -931,7 +481,7 @@
       "status": "verified"
     },
     {
-      "county": "sonoma",
+      "county": "ca_sonoma",
       "planId": "partnership_health_plan_of_california",
       "planName": "Partnership Health Plan of California",
       "phone": "1-800-863-4155",
@@ -940,7 +490,7 @@
       "status": "verified"
     },
     {
-      "county": "stanislaus",
+      "county": "ca_stanislaus",
       "planId": "health_net",
       "planName": "Health Net Community Solutions",
       "phone": "1-800-675-6110",
@@ -949,7 +499,7 @@
       "status": "verified"
     },
     {
-      "county": "stanislaus",
+      "county": "ca_stanislaus",
       "planId": "health_plan_of_san_joaquin",
       "planName": "Health Plan of San Joaquin (HPSJ)",
       "phone": "1-888-936-7526",
@@ -958,7 +508,7 @@
       "status": "verified"
     },
     {
-      "county": "stanislaus",
+      "county": "ca_stanislaus",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -967,43 +517,7 @@
       "status": "verified"
     },
     {
-      "county": "sutter",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Sutter",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "sutter",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Sutter",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "tehama",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Tehama",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "trinity",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Trinity",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "tulare",
+      "county": "ca_tulare",
       "planId": "anthem_blue_cross",
       "planName": "Anthem Blue Cross",
       "phone": "1-800-407-4627",
@@ -1012,7 +526,7 @@
       "status": "verified"
     },
     {
-      "county": "tulare",
+      "county": "ca_tulare",
       "planId": "health_net",
       "planName": "Health Net Community Solutions",
       "phone": "1-800-675-6110",
@@ -1021,7 +535,7 @@
       "status": "verified"
     },
     {
-      "county": "tulare",
+      "county": "ca_tulare",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -1030,25 +544,7 @@
       "status": "verified"
     },
     {
-      "county": "tuolumne",
-      "planId": "anthem_blue_cross",
-      "planName": "Anthem Blue Cross",
-      "phone": "1-800-407-4627",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Tuolumne",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "tuolumne",
-      "planId": "health_net",
-      "planName": "Health Net Community Solutions",
-      "phone": "1-800-675-6110",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Tuolumne",
-      "verifiedOn": "2026-12-20",
-      "status": "verified"
-    },
-    {
-      "county": "ventura",
+      "county": "ca_ventura",
       "planId": "gold_coast_health_plan",
       "planName": "Gold Coast Health Plan",
       "phone": "1-888-301-1228",
@@ -1057,7 +553,7 @@
       "status": "verified"
     },
     {
-      "county": "ventura",
+      "county": "ca_ventura",
       "planId": "kaiser_permanente",
       "planName": "Kaiser Permanente",
       "phone": "1-855-839-7613",
@@ -1066,39 +562,3234 @@
       "status": "verified"
     },
     {
-      "county": "yolo",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Yolo",
-      "verifiedOn": "2026-12-20",
+      "county": "nv_carson_city",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
       "status": "verified"
     },
     {
-      "county": "yolo",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Yolo",
-      "verifiedOn": "2026-12-20",
+      "county": "nv_carson_city",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
       "status": "verified"
     },
     {
-      "county": "yuba",
-      "planId": "kaiser_permanente",
-      "planName": "Kaiser Permanente",
-      "phone": "1-855-839-7613",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Yuba",
-      "verifiedOn": "2026-12-20",
+      "county": "nv_churchill",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
       "status": "verified"
     },
     {
-      "county": "yuba",
-      "planId": "partnership_health_plan_of_california",
-      "planName": "Partnership Health Plan of California",
-      "phone": "1-800-863-4155",
-      "sourceUrl": "https://www.healthcareoptions.dhcs.ca.gov/en/health-plan-materials?counties=Yuba",
-      "verifiedOn": "2026-12-20",
+      "county": "nv_churchill",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_clark",
+      "planId": "anthem_blue_cross_and_blue_shield",
+      "planName": "Anthem Blue Cross and Blue Shield",
+      "phone": "844-396-2329",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_clark",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_clark",
+      "planId": "health_plan_of_nevada",
+      "planName": "Health Plan of Nevada",
+      "phone": "800-962-8074",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_clark",
+      "planId": "molina_healthcare_of_nevada",
+      "planName": "Molina Healthcare of Nevada",
+      "phone": "833-685-2102",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_clark",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_douglas",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_douglas",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_elko",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_elko",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_esmeralda",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_esmeralda",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_eureka",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_eureka",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_humboldt",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_humboldt",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_lander",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_lander",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_lincoln",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_lincoln",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_lyon",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_lyon",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_mineral",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_mineral",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_nye",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_nye",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_pershing",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_pershing",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_storey",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_storey",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_washoe",
+      "planId": "anthem_blue_cross_and_blue_shield",
+      "planName": "Anthem Blue Cross and Blue Shield",
+      "phone": "844-396-2329",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_washoe",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_washoe",
+      "planId": "molina_healthcare_of_nevada",
+      "planName": "Molina Healthcare of Nevada",
+      "phone": "833-685-2102",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_washoe",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_white_pine",
+      "planId": "caresource",
+      "planName": "CareSource",
+      "phone": "833-230-2058",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "nv_white_pine",
+      "planId": "silversummit_healthplan",
+      "planName": "SilverSummit Healthplan",
+      "phone": "844-366-2880",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/medicaid-members/health-plan-home/questions-and-answers/",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_black_hawk",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_black_hawk",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_black_hawk",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_cerro_gordo",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_cerro_gordo",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_cerro_gordo",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_clinton",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_clinton",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_clinton",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_dallas",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_dallas",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_dallas",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_des_moines",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_des_moines",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_des_moines",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_dubuque",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_dubuque",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_dubuque",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_jasper",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_jasper",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_jasper",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_johnson",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_johnson",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_johnson",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_linn",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_linn",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_linn",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_marshall",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_marshall",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_marshall",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_muscatine",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_muscatine",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_muscatine",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_polk",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_polk",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_polk",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_pottawattamie",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_pottawattamie",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_pottawattamie",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_scott",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_scott",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_scott",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_sioux",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_sioux",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_sioux",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_story",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_story",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_story",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_wapello",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_wapello",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_wapello",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_warren",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_warren",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_warren",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_webster",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_webster",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_webster",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_woodbury",
+      "planId": "iowa_total_care",
+      "planName": "Iowa Total Care",
+      "phone": "1-833-404-1061",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_woodbury",
+      "planId": "molina_healthcare_of_iowa",
+      "planName": "Molina Healthcare of Iowa",
+      "phone": "1-844-236-0894",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ia_woodbury",
+      "planId": "wellpoint_iowa",
+      "planName": "Wellpoint Iowa",
+      "phone": "1-833-731-2140",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_albany",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_albany",
+      "planId": "mvp_health_plan_inc",
+      "planName": "MVP Health Plan, Inc.",
+      "phone": "1-800-852-7826",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_albany",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_bronx",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_bronx",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_bronx",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_bronx",
+      "planId": "hip",
+      "planName": "HIP",
+      "phone": "1-800-447-8255",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_bronx",
+      "planId": "healthfirst_phsp",
+      "planName": "HealthFirst PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_bronx",
+      "planId": "metroplus_health_plan",
+      "planName": "MetroPlus Health Plan",
+      "phone": "1-800-303-9626",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_bronx",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_broome",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_broome",
+      "planId": "excellus_bluecross_blueshield",
+      "planName": "Excellus BlueCross BlueShield",
+      "phone": "1-800-650-4359",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_broome",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_broome",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_dutchess",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_dutchess",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_dutchess",
+      "planId": "mvp_health_plan_inc",
+      "planName": "MVP Health Plan, Inc",
+      "phone": "1-800-852-7826",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_dutchess",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_erie",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_erie",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_erie",
+      "planId": "highmark_blue_cross_blue_shield_of_western_ny",
+      "planName": "Highmark Blue Cross Blue Shield of Western NY",
+      "phone": "1-866-231-0847",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_erie",
+      "planId": "independent_health_association",
+      "planName": "Independent Health Association",
+      "phone": "1-800-501-3439",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_erie",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_erie",
+      "planId": "univera_healthcare_myhealth",
+      "planName": "Univera Healthcare MyHealth",
+      "phone": "1-800-650-4359",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_kings",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_kings",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_kings",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_kings",
+      "planId": "hip",
+      "planName": "HIP",
+      "phone": "1-800-447-8255",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_kings",
+      "planId": "healthfirst_phsp",
+      "planName": "HealthFirst PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_kings",
+      "planId": "metroplus_health_plan",
+      "planName": "MetroPlus Health Plan",
+      "phone": "1-800-303-9626",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_kings",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_monroe",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_monroe",
+      "planId": "excellus_bluecross_blueshield",
+      "planName": "Excellus BlueCross BlueShield",
+      "phone": "1-800-650-4359",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_monroe",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_monroe",
+      "planId": "mvp_health_plan_inc",
+      "planName": "MVP Health Plan, Inc.",
+      "phone": "1-800-852-7826",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_monroe",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_nassau",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_nassau",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_nassau",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_nassau",
+      "planId": "health_first_phsp",
+      "planName": "Health First PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_nassau",
+      "planId": "health_insurance_plan_of_greater_new_york",
+      "planName": "Health Insurance Plan of Greater New York (H.I.P)",
+      "phone": "1-800-447-8255",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_nassau",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_new_york",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_new_york",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_new_york",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_new_york",
+      "planId": "hip",
+      "planName": "HIP",
+      "phone": "1-800-447-8255",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_new_york",
+      "planId": "health_first_phsp",
+      "planName": "Health First PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_new_york",
+      "planId": "metroplus_health_plan",
+      "planName": "MetroPlus Health Plan",
+      "phone": "1-800-303-9626",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_new_york",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_niagara",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_niagara",
+      "planId": "highmark_blue_cross_blue_shield_of_western_ny",
+      "planName": "Highmark Blue Cross Blue Shield of Western NY",
+      "phone": "1-866-231-0847",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_niagara",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_oneida",
+      "planId": "excellus_bluecross_blueshield",
+      "planName": "Excellus BlueCross BlueShield",
+      "phone": "1-800-650-4359",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_oneida",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_oneida",
+      "planId": "mvp_health_plan_inc",
+      "planName": "MVP Health Plan, Inc",
+      "phone": "1-800-852-7826",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_oneida",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_onondaga",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_onondaga",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_onondaga",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_orange",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_orange",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_orange",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_orange",
+      "planId": "healthfirst_phsp",
+      "planName": "HealthFirst PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_orange",
+      "planId": "mvp_health_plan",
+      "planName": "MVP Health Plan",
+      "phone": "1-800-852-7826",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_orange",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_queens",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_queens",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_queens",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_queens",
+      "planId": "hip",
+      "planName": "HIP",
+      "phone": "1-800-447-8255",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_queens",
+      "planId": "health_first_phsp",
+      "planName": "Health First PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_queens",
+      "planId": "metroplus_health_plan",
+      "planName": "MetroPlus Health Plan",
+      "phone": "1-800-303-9626",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_queens",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_richmond",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_richmond",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_richmond",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_richmond",
+      "planId": "hip",
+      "planName": "HIP",
+      "phone": "1-800-447-8255",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_richmond",
+      "planId": "health_first_phsp",
+      "planName": "Health First PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_richmond",
+      "planId": "metroplus_health_plan",
+      "planName": "MetroPlus Health Plan",
+      "phone": "1-800-303-9626",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_richmond",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_rockland",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_rockland",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_rockland",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_rockland",
+      "planId": "healthfirst_phsp",
+      "planName": "HealthFirst PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_rockland",
+      "planId": "mvp_health_plan",
+      "planName": "MVP Health Plan",
+      "phone": "1-800-852-7826",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_rockland",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_saratoga",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_saratoga",
+      "planId": "mvp_health_plan",
+      "planName": "MVP Health Plan",
+      "phone": "1-800-852-7826",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_suffolk",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_suffolk",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_suffolk",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_suffolk",
+      "planId": "health_insurance_plan_of_greater_new_york",
+      "planName": "Health Insurance Plan of Greater New York (H.I.P)",
+      "phone": "1-800-447-8255",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_suffolk",
+      "planId": "healthfirst_phsp",
+      "planName": "HealthFirst PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_suffolk",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_ulster",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_ulster",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_ulster",
+      "planId": "mvp_health_plan",
+      "planName": "MVP Health Plan",
+      "phone": "1-800-852-7826",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_ulster",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_westchester",
+      "planId": "affinity_by_molina_healthcare",
+      "planName": "Affinity by Molina Healthcare",
+      "phone": "1-800-223-7242",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_westchester",
+      "planId": "anthem_blue_cross_and_blue_shield_hp",
+      "planName": "Anthem Blue Cross and Blue Shield HP",
+      "phone": "1-800-300-8181",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_westchester",
+      "planId": "fidelis_care",
+      "planName": "Fidelis Care",
+      "phone": "1-888-343-3547",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_westchester",
+      "planId": "health_insurance_plan_of_greater_new_york",
+      "planName": "Health Insurance Plan of Greater New York (H.I.P)",
+      "phone": "1-800-447-8255",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_westchester",
+      "planId": "healthfirst_phsp",
+      "planName": "HealthFirst PHSP",
+      "phone": "1-866-463-6743",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_westchester",
+      "planId": "mvp_health_plan",
+      "planName": "MVP Health Plan",
+      "phone": "1-800-852-7826",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "ny_westchester",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "1-800-493-4647",
+      "sourceUrl": "https://nymedicaidchoice.com/en/find-health-plan",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_allegheny",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_allegheny",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_allegheny",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_allegheny",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_allegheny",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_allegheny",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_allegheny",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_allegheny",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_berks",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_berks",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_berks",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_berks",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_berks",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_berks",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_berks",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_berks",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_bucks",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_bucks",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_bucks",
+      "planId": "keystone_first",
+      "planName": "Keystone First",
+      "phone": "800-521-6860",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_bucks",
+      "planId": "keystone_first_community_healthchoices",
+      "planName": "Keystone First Community HealthChoices",
+      "phone": "1-855-332-0729",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_bucks",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_bucks",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_bucks",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_bucks",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "800-414-9025",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_butler",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_butler",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_butler",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_butler",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_butler",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_butler",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_butler",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_butler",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_chester",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_chester",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_chester",
+      "planId": "keystone_first",
+      "planName": "Keystone First",
+      "phone": "800-521-6860",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_chester",
+      "planId": "keystone_first_community_healthchoices",
+      "planName": "Keystone First Community HealthChoices",
+      "phone": "1-855-332-0729",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_chester",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_chester",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_chester",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_chester",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "800-414-9025",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_cumberland",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_cumberland",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_cumberland",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_cumberland",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_cumberland",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_cumberland",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_cumberland",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_cumberland",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_dauphin",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_dauphin",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_dauphin",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_dauphin",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_dauphin",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_dauphin",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_dauphin",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_dauphin",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_delaware",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_delaware",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_delaware",
+      "planId": "keystone_first",
+      "planName": "Keystone First",
+      "phone": "800-521-6860",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_delaware",
+      "planId": "keystone_first_community_healthchoices",
+      "planName": "Keystone First Community HealthChoices",
+      "phone": "1-855-332-0729",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_delaware",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_delaware",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_delaware",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_delaware",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "800-414-9025",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_erie",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_erie",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_erie",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_erie",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_erie",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_erie",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_erie",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lackawanna",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lackawanna",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lackawanna",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lackawanna",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lackawanna",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lackawanna",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lackawanna",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lancaster",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lancaster",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lancaster",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lancaster",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lancaster",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lancaster",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lancaster",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lancaster",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lehigh",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lehigh",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lehigh",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lehigh",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lehigh",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lehigh",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lehigh",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_lehigh",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_luzerne",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_luzerne",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_luzerne",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_luzerne",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_luzerne",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_luzerne",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_luzerne",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_monroe",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_monroe",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_monroe",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_monroe",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_monroe",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_monroe",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_monroe",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_montgomery",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_montgomery",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_montgomery",
+      "planId": "keystone_first",
+      "planName": "Keystone First",
+      "phone": "800-521-6860",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_montgomery",
+      "planId": "keystone_first_community_healthchoices",
+      "planName": "Keystone First Community HealthChoices",
+      "phone": "1-855-332-0729",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_montgomery",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_montgomery",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_montgomery",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_montgomery",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "800-414-9025",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_northampton",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_northampton",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_northampton",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_northampton",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_northampton",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_northampton",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_northampton",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_northampton",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_philadelphia",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_philadelphia",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_philadelphia",
+      "planId": "keystone_first",
+      "planName": "Keystone First",
+      "phone": "800-521-6860",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_philadelphia",
+      "planId": "keystone_first_community_healthchoices",
+      "planName": "Keystone First Community HealthChoices",
+      "phone": "1-855-332-0729",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_philadelphia",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_philadelphia",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_philadelphia",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_philadelphia",
+      "planId": "unitedhealthcare_community_plan",
+      "planName": "UnitedHealthcare Community Plan",
+      "phone": "800-414-9025",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_washington",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_washington",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_washington",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_washington",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_washington",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_washington",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_washington",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_washington",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_westmoreland",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_westmoreland",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_westmoreland",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_westmoreland",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_westmoreland",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_westmoreland",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_westmoreland",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_westmoreland",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_york",
+      "planId": "amerihealth_caritas_pennsylvania",
+      "planName": "AmeriHealth Caritas Pennsylvania",
+      "phone": "888-991-7200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_york",
+      "planId": "amerihealth_caritas_pennsylvania_community_healthchoices",
+      "planName": "AmeriHealth Caritas Pennsylvania Community HealthChoices",
+      "phone": "1-855-235-5115",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_york",
+      "planId": "geisinger_health_plan",
+      "planName": "Geisinger Health Plan",
+      "phone": "855-227-1302",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_york",
+      "planId": "highmark_wholecare",
+      "planName": "Highmark Wholecare",
+      "phone": "800-392-1147",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_york",
+      "planId": "jefferson_health_plans_everwell",
+      "planName": "Jefferson Health Plans EverWell",
+      "phone": "800-553-0784",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_york",
+      "planId": "pa_health_wellness",
+      "planName": "PA Health & Wellness (Community HealthChoices)",
+      "phone": "1-844-626-6813",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_york",
+      "planId": "upmc_community_healthchoices",
+      "planName": "UPMC Community HealthChoices",
+      "phone": "1-844-833-0523",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "verifiedOn": "2026-12-22",
+      "status": "verified"
+    },
+    {
+      "county": "pa_york",
+      "planId": "upmc_for_you_inc",
+      "planName": "UPMC for You, Inc.",
+      "phone": "800-286-4242",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/statewide-mco-map",
+      "verifiedOn": "2026-12-22",
       "status": "verified"
     }
   ]

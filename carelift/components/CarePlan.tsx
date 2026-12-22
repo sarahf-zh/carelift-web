@@ -17,6 +17,8 @@ import { useEffect, useId, useRef, useState } from "react";
 import { CATALOG, formatVerifiedDate } from "@/lib/catalog";
 import { STATUS_LABELS, type HumanHelp, type Match, type MatchStatus, type Plan } from "@/lib/match";
 import { plansForCounty, telHref } from "@/lib/plans";
+import { fieldLabel } from "@/lib/questions";
+import { stateRecord, supportedStatesText } from "@/lib/regions";
 import { buildPlanText } from "@/lib/report";
 import { DISCLAIMER } from "@/lib/safety";
 import { NEED_SHORT_LABELS, type Profile, type Referral, type StateResource } from "@/lib/schema";
@@ -29,7 +31,9 @@ type Props = {
   mode: Mode;
   onEdit: () => void;
   onReset: () => void;
-  /** Set the Medi-Cal plan inline (recomputes the plan; no API call). */
+  /** True when the AI planning step failed and these results come from the rule engine. */
+  planFallback?: boolean;
+  /** Set the Medicaid plan inline (recomputes the plan; no API call). */
   onPlanPick: (planId: string) => void;
 };
 
@@ -150,7 +154,7 @@ function MatchCard({
         {showPlanPicker && (
           <div className="no-print rounded-xl border border-line p-3">
             <label htmlFor={pickerId} className="block text-[15px] font-semibold">
-              Which Medi-Cal plan do they have? Pick it to see the member services number.
+              {fieldLabel("plan", profile)} Pick it to see the member services number.
             </label>
             <select
               id={pickerId}
@@ -169,6 +173,11 @@ function MatchCard({
               <option value="other">Another plan</option>
             </select>
           </div>
+        )}
+        {match.tip && (
+          <p className="text-[15px]">
+            <strong>Tip for your first call:</strong> {match.tip}
+          </p>
         )}
         {match.notes.map((n) => (
           <p key={n.text} className="text-[15px]">
@@ -235,7 +244,7 @@ function StateResourceList({ items }: { items: StateResource[] }) {
   );
 }
 
-export default function CarePlan({ profile, plan, mode, onEdit, onReset, onPlanPick }: Props) {
+export default function CarePlan({ profile, plan, mode, onEdit, onReset, onPlanPick, planFallback }: Props) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   const fallbackRef = useRef<HTMLTextAreaElement>(null);
   const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
@@ -276,11 +285,21 @@ export default function CarePlan({ profile, plan, mode, onEdit, onReset, onPlanP
       </h1>
       <p className="mt-2 text-muted">
         {mode === "ai"
-          ? "Based on your description and answers. AI helped read your description; programs are matched with fixed rules."
+          ? plan.kind === "results" && plan.rankedBy === "ai"
+            ? "Based on your description and answers. AI read your description and ranked these programs from our reviewed list. Links and phone numbers come from official sources."
+            : "Based on your description and answers. AI helped read your description; programs are matched with fixed rules."
           : mode === "demo"
-            ? "Based on a fictional example. Programs are matched with fixed rules."
+            ? plan.kind === "results" && plan.rankedBy === "ai"
+              ? "Based on a fictional example. AI ranked these programs from our reviewed list. Links and phone numbers come from official sources."
+              : "Based on a fictional example. Programs are matched with fixed rules."
             : "Based on your answers."}
       </p>
+      {planFallback && (
+        <p className="mt-2 rounded-lg border border-line bg-white px-3 py-2 text-sm text-muted" role="note">
+          Our AI planning step wasn&apos;t available, so these results use our standard ranking. You can
+          try again later with Edit answers → See my care plan.
+        </p>
+      )}
       <p className="mt-1 text-sm text-muted">
         Needs: {profile.needs.map((n) => NEED_SHORT_LABELS[n]).join(", ") || "none selected"}
       </p>
@@ -336,9 +355,9 @@ export default function CarePlan({ profile, plan, mode, onEdit, onReset, onPlanP
 
       {plan.kind === "out_of_scope" && (
         <div className={`${card} mt-6`}>
-          <h2 className="text-xl font-bold">This prototype covers California</h2>
+          <h2 className="text-xl font-bold">This prototype covers {supportedStatesText()}</h2>
           <p className="mt-2">
-            We can&apos;t match programs outside California yet. This free national service can
+            We can&apos;t match programs in other states yet. This free national service can
             connect you with local help in every state:
           </p>
           <ReferralList items={plan.national} />
@@ -347,14 +366,20 @@ export default function CarePlan({ profile, plan, mode, onEdit, onReset, onPlanP
 
       {plan.kind === "county_unknown" && (
         <div className={`${card} mt-6`}>
-          <h2 className="text-xl font-bold">Please confirm the county</h2>
+          <h2 className="text-xl font-bold">
+            {plan.reason === "not_covered" ? "We don't cover this county yet" : "Please confirm the county"}
+          </h2>
           <p className="mt-2">
-            Matching needs a California county. Until the county is confirmed, here are official
-            statewide California resources for the needs you selected:
+            {plan.reason === "not_covered"
+              ? `CareLift covers 10 counties in each of ${supportedStatesText()}. Your county isn't one of them yet.`
+              : "Local matching needs a supported county."}{" "}
+            {plan.state
+              ? `Here are official statewide ${stateRecord(plan.state)?.name ?? ""} resources for the needs you selected:`
+              : "Tell us the state and county, or use this free national service to find local help:"}
           </p>
-          <StateResourceList items={plan.stateResources} />
+          {plan.state ? <StateResourceList items={plan.stateResources} /> : <ReferralList items={plan.national} />}
           <button type="button" className={`${btnPrimary} no-print mt-4`} onClick={onEdit}>
-            Confirm county
+            {plan.reason === "not_covered" ? "Edit answers" : "Confirm county"}
           </button>
         </div>
       )}

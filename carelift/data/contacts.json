@@ -1,16 +1,8 @@
 {
-  "note": "County phone contacts (IHSS, county social services, Area Agency on Aging). Generated from data/county-contacts.csv by `npm run plans:import`; edit the CSV, not this file.",
+  "note": "County phone contacts (home care / IHSS, county social services, Area Agency on Aging). Generated from data/county-contacts.csv by `npm run plans:import`; edit the CSV, not this file.",
   "contacts": [
     {
-      "county": "alameda",
-      "type": "social_services",
-      "label": "Alameda County social services",
-      "phone": "888-999-4772",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "alameda",
+      "county": "ca_alameda",
       "type": "aaa",
       "label": "Alameda County Area Agency on Aging (information & assistance)",
       "phone": "510-577-1900",
@@ -18,111 +10,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "alpine",
-      "type": "ihss",
-      "label": "Alpine County IHSS",
-      "phone": "530-694-2235",
-      "sourceUrl": "https://alpinecountyca.gov/375/Adult-Services",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "alpine",
+      "county": "ca_alameda",
       "type": "social_services",
-      "label": "Alpine County social services",
-      "phone": "530-694-2235 ext. 231",
+      "label": "Alameda County social services",
+      "phone": "888-999-4772",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "alpine",
-      "type": "aaa",
-      "label": "Alpine County Area Agency on Aging (information & assistance)",
-      "phone": "209-532-6272",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "amador",
-      "type": "social_services",
-      "label": "Amador County social services",
-      "phone": "209-223-6550",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "amador",
-      "type": "aaa",
-      "label": "Amador County Area Agency on Aging (information & assistance)",
-      "phone": "209-532-6272",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "butte",
-      "type": "social_services",
-      "label": "Butte County social services",
-      "phone": "877-410-8803",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "butte",
-      "type": "aaa",
-      "label": "Butte County Area Agency on Aging (information & assistance)",
-      "phone": "530-898-5923",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "calaveras",
-      "type": "ihss",
-      "label": "Calaveras County IHSS",
-      "phone": "209-754-6448",
-      "sourceUrl": "https://www.calaverascounty.gov/publicauthority/In-Home-Supportive-Services",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "calaveras",
-      "type": "social_services",
-      "label": "Calaveras County social services",
-      "phone": "209-754-6448",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "calaveras",
-      "type": "aaa",
-      "label": "Calaveras County Area Agency on Aging (information & assistance)",
-      "phone": "209-532-6272",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "colusa",
-      "type": "ihss",
-      "label": "Colusa County IHSS",
-      "phone": "530-458-0280",
-      "sourceUrl": "https://www.countyofcolusaca.gov/618/In-Home-Supportive-Services",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "colusa",
-      "type": "social_services",
-      "label": "Colusa County social services",
-      "phone": "530-458-0250",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "colusa",
-      "type": "aaa",
-      "label": "Colusa County Area Agency on Aging (information & assistance)",
-      "phone": "530-898-5923",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "contra_costa",
+      "county": "ca_contra_costa",
       "type": "aaa",
       "label": "Contra Costa County Area Agency on Aging (information & assistance)",
       "phone": "925-229-8434",
@@ -130,47 +26,7 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "del_norte",
-      "type": "social_services",
-      "label": "Del Norte County social services",
-      "phone": "707-464-3191",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "del_norte",
-      "type": "aaa",
-      "label": "Del Norte County Area Agency on Aging (information & assistance)",
-      "phone": "707-442-3763",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "el_dorado",
-      "type": "social_services",
-      "label": "El Dorado County social services",
-      "phone": "530-642-7300",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "el_dorado",
-      "type": "aaa",
-      "label": "El Dorado County Area Agency on Aging (information & assistance)",
-      "phone": "530-621-6369",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "fresno",
-      "type": "social_services",
-      "label": "Fresno County social services",
-      "phone": "855-832-8082",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "fresno",
+      "county": "ca_fresno",
       "type": "aaa",
       "label": "Fresno County Area Agency on Aging (information & assistance)",
       "phone": "559-214-0299",
@@ -178,87 +34,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "glenn",
+      "county": "ca_fresno",
       "type": "social_services",
-      "label": "Glenn County social services",
-      "phone": "530-934-6514",
+      "label": "Fresno County social services",
+      "phone": "855-832-8082",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "glenn",
-      "type": "aaa",
-      "label": "Glenn County Area Agency on Aging (information & assistance)",
-      "phone": "530-898-5923",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "humboldt",
-      "type": "ihss",
-      "label": "Humboldt County IHSS",
-      "phone": "707-476-2100",
-      "sourceUrl": "https://humboldtgov.org/502/In-Home-Supportive-Services",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "humboldt",
-      "type": "social_services",
-      "label": "Humboldt County social services",
-      "phone": "877-410-8809",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "humboldt",
-      "type": "aaa",
-      "label": "Humboldt County Area Agency on Aging (information & assistance)",
-      "phone": "707-442-3763",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "imperial",
-      "type": "social_services",
-      "label": "Imperial County social services",
-      "phone": "760-337-6800",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "imperial",
-      "type": "aaa",
-      "label": "Imperial County Area Agency on Aging (information & assistance)",
-      "phone": "442-265-7033",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "inyo",
-      "type": "social_services",
-      "label": "Inyo County social services",
-      "phone": "760-872-1394",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "inyo",
-      "type": "aaa",
-      "label": "Inyo County Area Agency on Aging (information & assistance)",
-      "phone": "760-873-3305",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "kern",
-      "type": "social_services",
-      "label": "Kern County social services",
-      "phone": "661-631-6807",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "kern",
+      "county": "ca_kern",
       "type": "aaa",
       "label": "Kern County Area Agency on Aging (information & assistance)",
       "phone": "661-868-1000",
@@ -266,71 +50,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "kings",
+      "county": "ca_kern",
       "type": "social_services",
-      "label": "Kings County social services",
-      "phone": "877-410-8813",
+      "label": "Kern County social services",
+      "phone": "661-631-6807",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "kings",
-      "type": "aaa",
-      "label": "Kings County Area Agency on Aging (information & assistance)",
-      "phone": "559-624-8000",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "lake",
-      "type": "ihss",
-      "label": "Lake County IHSS",
-      "phone": "707-995-4680",
-      "sourceUrl": "https://www.lakecountyca.gov/783/In-Home-Supportive-Services-IHSS",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "lake",
-      "type": "social_services",
-      "label": "Lake County social services",
-      "phone": "707-995-4200",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "lake",
-      "type": "aaa",
-      "label": "Lake County Area Agency on Aging (information & assistance)",
-      "phone": "707-468-5132",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "lassen",
-      "type": "social_services",
-      "label": "Lassen County social services",
-      "phone": "530-251-8152",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "lassen",
-      "type": "aaa",
-      "label": "Lassen County Area Agency on Aging (information & assistance)",
-      "phone": "530-842-1687",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "los_angeles",
-      "type": "social_services",
-      "label": "Los Angeles County social services",
-      "phone": "866-613-3777",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "los_angeles",
+      "county": "ca_los_angeles",
       "type": "aaa",
       "label": "Los Angeles County Area Agency on Aging (information & assistance)",
       "phone": "626-414-6439",
@@ -338,191 +66,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "madera",
+      "county": "ca_los_angeles",
       "type": "social_services",
-      "label": "Madera County social services",
-      "phone": "559-675-2300",
+      "label": "Los Angeles County social services",
+      "phone": "866-613-3777",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "madera",
-      "type": "aaa",
-      "label": "Madera County Area Agency on Aging (information & assistance)",
-      "phone": "559-214-0299",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "marin",
-      "type": "social_services",
-      "label": "Marin County social services",
-      "phone": "877-410-8817",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "marin",
-      "type": "aaa",
-      "label": "Marin County Area Agency on Aging (information & assistance)",
-      "phone": "415-473-4636",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "mariposa",
-      "type": "social_services",
-      "label": "Mariposa County social services",
-      "phone": "800-549-6741",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "mariposa",
-      "type": "aaa",
-      "label": "Mariposa County Area Agency on Aging (information & assistance)",
-      "phone": "209-532-6272",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "mendocino",
-      "type": "social_services",
-      "label": "Mendocino County social services",
-      "phone": "707-962-1000",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "mendocino",
-      "type": "aaa",
-      "label": "Mendocino County Area Agency on Aging (information & assistance)",
-      "phone": "707-468-5132",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "merced",
-      "type": "social_services",
-      "label": "Merced County social services",
-      "phone": "209-385-3000",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "merced",
-      "type": "aaa",
-      "label": "Merced County Area Agency on Aging (information & assistance)",
-      "phone": "209-385-7550",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "modoc",
-      "type": "social_services",
-      "label": "Modoc County social services",
-      "phone": "530-233-6501",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "modoc",
-      "type": "aaa",
-      "label": "Modoc County Area Agency on Aging (information & assistance)",
-      "phone": "530-842-1687",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "mono",
-      "type": "social_services",
-      "label": "Mono County social services",
-      "phone": "760-924-1770",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "mono",
-      "type": "aaa",
-      "label": "Mono County Area Agency on Aging (information & assistance)",
-      "phone": "760-873-3305",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "monterey",
-      "type": "social_services",
-      "label": "Monterey County social services",
-      "phone": "831-755-4448",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "monterey",
-      "type": "aaa",
-      "label": "Monterey County Area Agency on Aging (information & assistance)",
-      "phone": "831-755-4466",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "napa",
-      "type": "social_services",
-      "label": "Napa County social services",
-      "phone": "800-464-4214",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "napa",
-      "type": "aaa",
-      "label": "Napa County Area Agency on Aging (information & assistance)",
-      "phone": "707-784-8960",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "nevada",
-      "type": "ihss",
-      "label": "Nevada County IHSS",
-      "phone": "530-265-1639",
-      "sourceUrl": "https://www.nevadacountyca.gov/1311/Apply-for-In-Home-Supportive-Service",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "nevada",
-      "type": "social_services",
-      "label": "Nevada County social services",
-      "phone": "888-809-1340",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "nevada",
-      "type": "aaa",
-      "label": "Nevada County Area Agency on Aging (information & assistance)",
-      "phone": "833-342-5211",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "orange",
-      "type": "ihss",
-      "label": "Orange County IHSS",
-      "phone": "714-825-3000",
-      "sourceUrl": "https://ssa.ocgov.com/elderdisabled-home-services/home-supportive-services",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "orange",
-      "type": "social_services",
-      "label": "Orange County social services",
-      "phone": "800-281-9799",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "orange",
+      "county": "ca_orange",
       "type": "aaa",
       "label": "Orange County Area Agency on Aging (information & assistance)",
       "phone": "714-480-6450",
@@ -530,15 +82,23 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "placer",
+      "county": "ca_orange",
+      "type": "home_care",
+      "label": "Orange County IHSS",
+      "phone": "714-825-3000",
+      "sourceUrl": "https://ssa.ocgov.com/elderdisabled-home-services/home-supportive-services",
+      "verifiedOn": "2026-12-20"
+    },
+    {
+      "county": "ca_orange",
       "type": "social_services",
-      "label": "Placer County social services",
-      "phone": "888-385-5160",
+      "label": "Orange County social services",
+      "phone": "800-281-9799",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "placer",
+      "county": "ca_placer",
       "type": "aaa",
       "label": "Placer County Area Agency on Aging (information & assistance)",
       "phone": "530-889-9500",
@@ -546,31 +106,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "plumas",
+      "county": "ca_placer",
       "type": "social_services",
-      "label": "Plumas County social services",
-      "phone": "530-283-6350",
+      "label": "Placer County social services",
+      "phone": "888-385-5160",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "plumas",
-      "type": "aaa",
-      "label": "Plumas County Area Agency on Aging (information & assistance)",
-      "phone": "530-898-5923",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "riverside",
-      "type": "social_services",
-      "label": "Riverside County social services",
-      "phone": "877-410-8827",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "riverside",
+      "county": "ca_riverside",
       "type": "aaa",
       "label": "Riverside County Area Agency on Aging (information & assistance)",
       "phone": "951-867-3800",
@@ -578,15 +122,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "sacramento",
+      "county": "ca_riverside",
       "type": "social_services",
-      "label": "Sacramento County social services",
-      "phone": "916-874-3100",
+      "label": "Riverside County social services",
+      "phone": "877-410-8827",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "sacramento",
+      "county": "ca_sacramento",
       "type": "aaa",
       "label": "Sacramento County Area Agency on Aging (information & assistance)",
       "phone": "916-498-1000",
@@ -594,31 +138,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_benito",
+      "county": "ca_sacramento",
       "type": "social_services",
-      "label": "San Benito County social services",
-      "phone": "831-636-4180",
+      "label": "Sacramento County social services",
+      "phone": "916-874-3100",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_benito",
-      "type": "aaa",
-      "label": "San Benito County Area Agency on Aging (information & assistance)",
-      "phone": "831-688-0400",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "san_bernardino",
-      "type": "social_services",
-      "label": "San Bernardino County social services",
-      "phone": "877-410-8829",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "san_bernardino",
+      "county": "ca_san_bernardino",
       "type": "aaa",
       "label": "San Bernardino County Area Agency on Aging (information & assistance)",
       "phone": "909-891-3900",
@@ -626,23 +154,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_diego",
-      "type": "ihss",
-      "label": "San Diego County IHSS",
-      "phone": "800-339-4661",
-      "sourceUrl": "https://www.sandiegocounty.gov/content/sdc/hhsa/programs/ais/Services/In-Home-Supportive-Services.html",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "san_diego",
+      "county": "ca_san_bernardino",
       "type": "social_services",
-      "label": "San Diego County social services",
-      "phone": "866-262-9881",
+      "label": "San Bernardino County social services",
+      "phone": "877-410-8829",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_diego",
+      "county": "ca_san_diego",
       "type": "aaa",
       "label": "San Diego County Area Agency on Aging (information & assistance)",
       "phone": "858-495-5885",
@@ -650,23 +170,23 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_francisco",
-      "type": "ihss",
-      "label": "San Francisco County IHSS",
-      "phone": "415-355-6700",
-      "sourceUrl": "https://www.sfhsa.org/services/disability-aging/home-care/home-supportive-services-ihss",
+      "county": "ca_san_diego",
+      "type": "home_care",
+      "label": "San Diego County IHSS",
+      "phone": "800-339-4661",
+      "sourceUrl": "https://www.sandiegocounty.gov/content/sdc/hhsa/programs/ais/Services/In-Home-Supportive-Services.html",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_francisco",
+      "county": "ca_san_diego",
       "type": "social_services",
-      "label": "San Francisco County social services",
-      "phone": "855-355-5757",
+      "label": "San Diego County social services",
+      "phone": "866-262-9881",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_francisco",
+      "county": "ca_san_francisco",
       "type": "aaa",
       "label": "San Francisco County Area Agency on Aging (information & assistance)",
       "phone": "415-355-3555",
@@ -674,15 +194,23 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_joaquin",
+      "county": "ca_san_francisco",
+      "type": "home_care",
+      "label": "San Francisco County IHSS",
+      "phone": "415-355-6700",
+      "sourceUrl": "https://www.sfhsa.org/services/disability-aging/home-care/home-supportive-services-ihss",
+      "verifiedOn": "2026-12-20"
+    },
+    {
+      "county": "ca_san_francisco",
       "type": "social_services",
-      "label": "San Joaquin County social services",
-      "phone": "209-468-1000",
+      "label": "San Francisco County social services",
+      "phone": "855-355-5757",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_joaquin",
+      "county": "ca_san_joaquin",
       "type": "aaa",
       "label": "San Joaquin County Area Agency on Aging (information & assistance)",
       "phone": "209-468-1104",
@@ -690,31 +218,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_luis_obispo",
+      "county": "ca_san_joaquin",
       "type": "social_services",
-      "label": "San Luis Obispo County social services",
-      "phone": "805-781-1600",
+      "label": "San Joaquin County social services",
+      "phone": "209-468-1000",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "san_luis_obispo",
-      "type": "aaa",
-      "label": "San Luis Obispo County Area Agency on Aging (information & assistance)",
-      "phone": "805-842-5148",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "san_mateo",
-      "type": "social_services",
-      "label": "San Mateo County social services",
-      "phone": "800-223-8383",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "san_mateo",
+      "county": "ca_san_mateo",
       "type": "aaa",
       "label": "San Mateo County Area Agency on Aging (information & assistance)",
       "phone": "844-868-0938",
@@ -722,39 +234,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "santa_barbara",
+      "county": "ca_san_mateo",
       "type": "social_services",
-      "label": "Santa Barbara County social services",
-      "phone": "866-404-4007",
+      "label": "San Mateo County social services",
+      "phone": "800-223-8383",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "santa_barbara",
-      "type": "aaa",
-      "label": "Santa Barbara County Area Agency on Aging (information & assistance)",
-      "phone": "805-842-5148",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "santa_clara",
-      "type": "ihss",
-      "label": "Santa Clara County IHSS (Public Authority)",
-      "phone": "408-792-1600",
-      "sourceUrl": "https://pascc.org/services/ihss/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "santa_clara",
-      "type": "social_services",
-      "label": "Santa Clara County social services",
-      "phone": "408-758-3800",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "santa_clara",
+      "county": "ca_santa_clara",
       "type": "aaa",
       "label": "Santa Clara County Area Agency on Aging (information & assistance)",
       "phone": "408-350-3200",
@@ -762,95 +250,23 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "santa_cruz",
+      "county": "ca_santa_clara",
+      "type": "home_care",
+      "label": "Santa Clara County IHSS (Public Authority)",
+      "phone": "408-792-1600",
+      "sourceUrl": "https://pascc.org/services/ihss/",
+      "verifiedOn": "2026-12-20"
+    },
+    {
+      "county": "ca_santa_clara",
       "type": "social_services",
-      "label": "Santa Cruz County social services",
-      "phone": "888-421-8080",
+      "label": "Santa Clara County social services",
+      "phone": "408-758-3800",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "santa_cruz",
-      "type": "aaa",
-      "label": "Santa Cruz County Area Agency on Aging (information & assistance)",
-      "phone": "831-688-0400",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "shasta",
-      "type": "social_services",
-      "label": "Shasta County social services",
-      "phone": "877-652-0731",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "shasta",
-      "type": "aaa",
-      "label": "Shasta County Area Agency on Aging (information & assistance)",
-      "phone": "530-842-1687",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "sierra",
-      "type": "ihss",
-      "label": "Sierra County IHSS",
-      "phone": "530-993-6720",
-      "sourceUrl": "https://www.sierracounty.ca.gov/428/In-Home-Supportive-Services-IHSS-Program",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "sierra",
-      "type": "social_services",
-      "label": "Sierra County social services",
-      "phone": "530-993-6700",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "sierra",
-      "type": "aaa",
-      "label": "Sierra County Area Agency on Aging (information & assistance)",
-      "phone": "530-993-4770",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "siskiyou",
-      "type": "social_services",
-      "label": "Siskiyou County social services",
-      "phone": "530-841-2700",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "siskiyou",
-      "type": "aaa",
-      "label": "Siskiyou County Area Agency on Aging (information & assistance)",
-      "phone": "530-842-1687",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "solano",
-      "type": "ihss",
-      "label": "Solano County IHSS",
-      "phone": "707-784-8259 ext. 1",
-      "sourceUrl": "https://www.solanocounty.gov/government/health-social-services-hss/older-disabled-adult-services/home-supportive-services",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "solano",
-      "type": "social_services",
-      "label": "Solano County social services",
-      "phone": "800-400-6001",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "solano",
+      "county": "ca_solano",
       "type": "aaa",
       "label": "Solano County Area Agency on Aging (information & assistance)",
       "phone": "707-784-8960",
@@ -858,15 +274,23 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "sonoma",
+      "county": "ca_solano",
+      "type": "home_care",
+      "label": "Solano County IHSS",
+      "phone": "707-784-8259 ext. 1",
+      "sourceUrl": "https://www.solanocounty.gov/government/health-social-services-hss/older-disabled-adult-services/home-supportive-services",
+      "verifiedOn": "2026-12-20"
+    },
+    {
+      "county": "ca_solano",
       "type": "social_services",
-      "label": "Sonoma County social services",
-      "phone": "707-565-5800",
+      "label": "Solano County social services",
+      "phone": "800-400-6001",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "sonoma",
+      "county": "ca_sonoma",
       "type": "aaa",
       "label": "Sonoma County Area Agency on Aging (information & assistance)",
       "phone": "707-565-4636",
@@ -874,23 +298,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "stanislaus",
-      "type": "ihss",
-      "label": "Stanislaus County IHSS",
-      "phone": "209-558-2637",
-      "sourceUrl": "https://www.csa-stanislaus.com/adult-services/index.html#_ihss",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "stanislaus",
+      "county": "ca_sonoma",
       "type": "social_services",
-      "label": "Stanislaus County social services",
-      "phone": "209-558-2500",
+      "label": "Sonoma County social services",
+      "phone": "707-565-5800",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "stanislaus",
+      "county": "ca_stanislaus",
       "type": "aaa",
       "label": "Stanislaus County Area Agency on Aging (information & assistance)",
       "phone": "209-558-8698",
@@ -898,63 +314,23 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "sutter",
+      "county": "ca_stanislaus",
+      "type": "home_care",
+      "label": "Stanislaus County IHSS",
+      "phone": "209-558-2637",
+      "sourceUrl": "https://www.csa-stanislaus.com/adult-services/index.html#_ihss",
+      "verifiedOn": "2026-12-20"
+    },
+    {
+      "county": "ca_stanislaus",
       "type": "social_services",
-      "label": "Sutter County social services",
-      "phone": "877-652-0735",
+      "label": "Stanislaus County social services",
+      "phone": "209-558-2500",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "sutter",
-      "type": "aaa",
-      "label": "Sutter County Area Agency on Aging (information & assistance)",
-      "phone": "833-342-5211",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "tehama",
-      "type": "social_services",
-      "label": "Tehama County social services",
-      "phone": "530-527-1911",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "tehama",
-      "type": "aaa",
-      "label": "Tehama County Area Agency on Aging (information & assistance)",
-      "phone": "530-898-5923",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "trinity",
-      "type": "social_services",
-      "label": "Trinity County social services",
-      "phone": "800-851-5658",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "trinity",
-      "type": "aaa",
-      "label": "Trinity County Area Agency on Aging (information & assistance)",
-      "phone": "530-842-1687",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "tulare",
-      "type": "social_services",
-      "label": "Tulare County social services",
-      "phone": "800-540-6880",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "tulare",
+      "county": "ca_tulare",
       "type": "aaa",
       "label": "Tulare County Area Agency on Aging (information & assistance)",
       "phone": "559-624-8000",
@@ -962,39 +338,15 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "tuolumne",
+      "county": "ca_tulare",
       "type": "social_services",
-      "label": "Tuolumne County social services",
-      "phone": "209-533-5711",
+      "label": "Tulare County social services",
+      "phone": "800-540-6880",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "tuolumne",
-      "type": "aaa",
-      "label": "Tuolumne County Area Agency on Aging (information & assistance)",
-      "phone": "209-532-6272",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "ventura",
-      "type": "ihss",
-      "label": "Ventura County IHSS",
-      "phone": "805-654-3260",
-      "sourceUrl": "https://www.ventura.org/human-services-agency/in-home-supportive-services-recipients/",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "ventura",
-      "type": "social_services",
-      "label": "Ventura County social services",
-      "phone": "888-472-4463",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
-    },
-    {
-      "county": "ventura",
+      "county": "ca_ventura",
       "type": "aaa",
       "label": "Ventura County Area Agency on Aging (information & assistance)",
       "phone": "805-477-7300",
@@ -1002,36 +354,1292 @@
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "yolo",
+      "county": "ca_ventura",
+      "type": "home_care",
+      "label": "Ventura County IHSS",
+      "phone": "805-654-3260",
+      "sourceUrl": "https://www.ventura.org/human-services-agency/in-home-supportive-services-recipients/",
+      "verifiedOn": "2026-12-20"
+    },
+    {
+      "county": "ca_ventura",
       "type": "social_services",
-      "label": "Yolo County social services",
-      "phone": "855-278-1594",
+      "label": "Ventura County social services",
+      "phone": "888-472-4463",
       "sourceUrl": "https://www.cdss.ca.gov/county-offices",
       "verifiedOn": "2026-12-20"
     },
     {
-      "county": "yolo",
+      "county": "nv_carson_city",
       "type": "aaa",
-      "label": "Yolo County Area Agency on Aging (information & assistance)",
-      "phone": "916-498-1000",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
     },
     {
-      "county": "yuba",
+      "county": "nv_carson_city",
       "type": "social_services",
-      "label": "Yuba County social services",
-      "phone": "877-652-0739",
-      "sourceUrl": "https://www.cdss.ca.gov/county-offices",
-      "verifiedOn": "2026-12-20"
+      "label": "Division of Social Services Carson City District Office",
+      "phone": "775-684-0800",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
     },
     {
-      "county": "yuba",
+      "county": "nv_churchill",
       "type": "aaa",
-      "label": "Yuba County Area Agency on Aging (information & assistance)",
-      "phone": "833-342-5211",
-      "sourceUrl": "https://aging.ca.gov/Find_Services_in_My_County/",
-      "verifiedOn": "2026-12-20"
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_churchill",
+      "type": "social_services",
+      "label": "Division of Social Services Fallon District Office",
+      "phone": "775-423-3161",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_clark",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Jewish Family Service Agency",
+      "phone": "702-933-1191",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_clark",
+      "type": "social_services",
+      "label": "Division of Social Services district offices (Las Vegas area, e.g. Belrose District Office)",
+      "phone": "702-486-1646",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-south/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_douglas",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_douglas",
+      "type": "social_services",
+      "label": "Division of Social Services Carson City District Office (nearest office)",
+      "phone": "775-684-0800",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_elko",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_elko",
+      "type": "social_services",
+      "label": "Division of Social Services Elko / Winnemucca District Office",
+      "phone": "775-753-1233",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_esmeralda",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Jewish Family Service Agency",
+      "phone": "702-933-1191",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_esmeralda",
+      "type": "social_services",
+      "label": "Division of Social Services Hawthorne District Office (nearest listed office)",
+      "phone": "775-945-3602",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_eureka",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_eureka",
+      "type": "social_services",
+      "label": "Division of Social Services Ely District Office (nearest listed office)",
+      "phone": "775-289-1650",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_humboldt",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_humboldt",
+      "type": "social_services",
+      "label": "Division of Social Services Elko / Winnemucca District Office",
+      "phone": "775-753-1233",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_lander",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_lander",
+      "type": "social_services",
+      "label": "Division of Social Services Elko / Winnemucca District Office (nearest listed office)",
+      "phone": "775-753-1233",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_lincoln",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Jewish Family Service Agency",
+      "phone": "702-933-1191",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_lincoln",
+      "type": "social_services",
+      "label": "Division of Social Services Ely District Office (nearest listed office)",
+      "phone": "775-289-1650",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_lyon",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Lyon County Human Services",
+      "phone": "775-577-5009",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_lyon",
+      "type": "social_services",
+      "label": "Division of Social Services Yerington District Office",
+      "phone": "775-684-0800",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_mineral",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_mineral",
+      "type": "social_services",
+      "label": "Division of Social Services Hawthorne District Office",
+      "phone": "775-945-3602",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_nye",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Jewish Family Service Agency",
+      "phone": "702-933-1191",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_nye",
+      "type": "social_services",
+      "label": "Division of Social Services Pahrump District Office",
+      "phone": "775-751-7400",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-south/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_pershing",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_pershing",
+      "type": "social_services",
+      "label": "Division of Social Services Fallon District Office (nearest listed office)",
+      "phone": "775-423-3161",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_storey",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_storey",
+      "type": "social_services",
+      "label": "Division of Social Services Carson City District Office (nearest listed office)",
+      "phone": "775-684-0800",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_washoe",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_washoe",
+      "type": "social_services",
+      "label": "Division of Social Services Reno District Office",
+      "phone": "775-684-7200",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_white_pine",
+      "type": "aaa",
+      "label": "Nevada Care Connection Resource Center - Access to Healthcare Network",
+      "phone": "877-861-1893",
+      "sourceUrl": "https://www.nevadacareconnection.org/contact-us/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "nv_white_pine",
+      "type": "social_services",
+      "label": "Division of Social Services Ely District Office",
+      "phone": "775-289-1650",
+      "sourceUrl": "https://www.dss.nv.gov/contact/welfare-district-offices-north/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_black_hawk",
+      "type": "aaa",
+      "label": "Northeast Iowa Area Agency on Aging - Waterloo office",
+      "phone": "319-874-6840",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging?page=1",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_black_hawk",
+      "type": "social_services",
+      "label": "Black Hawk County HHS office (Waterloo)",
+      "phone": "319-291-2441",
+      "sourceUrl": "https://hhs.iowa.gov/locations/black-hawk-county-hhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_cerro_gordo",
+      "type": "aaa",
+      "label": "Elderbridge Area Agency on Aging (Mason City)",
+      "phone": "1-800-243-0678",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_cerro_gordo",
+      "type": "social_services",
+      "label": "Cerro Gordo County HHS office (Mason City)",
+      "phone": "641-424-8641",
+      "sourceUrl": "https://hhs.iowa.gov/locations/cerro-gordo-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_clinton",
+      "type": "aaa",
+      "label": "Milestones Area Agency on Aging",
+      "phone": "1-855-410-6222",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging?page=1",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_clinton",
+      "type": "social_services",
+      "label": "Clinton County HHS office (Clinton)",
+      "phone": "563-242-0573",
+      "sourceUrl": "https://hhs.iowa.gov/locations/clinton-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_dallas",
+      "type": "aaa",
+      "label": "Aging Resources of Central Iowa",
+      "phone": "515-255-1310",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_dallas",
+      "type": "social_services",
+      "label": "Dallas County HHS office (Adel)",
+      "phone": "515-993-5817",
+      "sourceUrl": "https://hhs.iowa.gov/locations/dallas-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_des_moines",
+      "type": "aaa",
+      "label": "Milestones Area Agency on Aging - Burlington office",
+      "phone": "319-752-5433",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging?page=1",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_des_moines",
+      "type": "social_services",
+      "label": "Des Moines County Human Services office (Burlington)",
+      "phone": "319-754-4622",
+      "sourceUrl": "https://hhs.iowa.gov/locations/des-moines-county-human-services",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_dubuque",
+      "type": "aaa",
+      "label": "Northeast Iowa Area Agency on Aging - Dubuque office",
+      "phone": "563-588-3970",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging?page=1",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_dubuque",
+      "type": "social_services",
+      "label": "Dubuque County HHS office (Dubuque)",
+      "phone": "563-557-8251",
+      "sourceUrl": "https://hhs.iowa.gov/locations/dubuque-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_jasper",
+      "type": "aaa",
+      "label": "Aging Resources of Central Iowa",
+      "phone": "515-255-1310",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_jasper",
+      "type": "social_services",
+      "label": "Jasper County HHS office (Newton)",
+      "phone": "641-792-1955",
+      "sourceUrl": "https://hhs.iowa.gov/locations/jasper-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_johnson",
+      "type": "aaa",
+      "label": "Heritage Area Agency on Aging (Cedar Rapids)",
+      "phone": "319-398-5559",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging?page=1",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_johnson",
+      "type": "social_services",
+      "label": "Johnson County HHS office (Iowa City)",
+      "phone": "319-356-6050",
+      "sourceUrl": "https://hhs.iowa.gov/locations/johnson-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_linn",
+      "type": "aaa",
+      "label": "Heritage Area Agency on Aging (Cedar Rapids)",
+      "phone": "319-398-5559",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging?page=1",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_linn",
+      "type": "social_services",
+      "label": "Linn County HHS office (Cedar Rapids)",
+      "phone": "319-451-1640",
+      "sourceUrl": "https://hhs.iowa.gov/locations/linn-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_marshall",
+      "type": "aaa",
+      "label": "Northeast Iowa Area Agency on Aging",
+      "phone": "1-800-779-8707",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging?page=1",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_marshall",
+      "type": "social_services",
+      "label": "Marshall County HHS office (Marshalltown)",
+      "phone": "641-752-6741",
+      "sourceUrl": "https://hhs.iowa.gov/locations/marshall-county-hhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_muscatine",
+      "type": "aaa",
+      "label": "Milestones Area Agency on Aging",
+      "phone": "1-855-410-6222",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging?page=1",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_muscatine",
+      "type": "social_services",
+      "label": "Muscatine County HHS office (Muscatine)",
+      "phone": "563-263-9302",
+      "sourceUrl": "https://hhs.iowa.gov/locations/muscatine-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_polk",
+      "type": "aaa",
+      "label": "Aging Resources of Central Iowa",
+      "phone": "515-255-1310",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_polk",
+      "type": "social_services",
+      "label": "Polk County HHS office (River Place, Des Moines)",
+      "phone": "515-725-2600",
+      "sourceUrl": "https://hhs.iowa.gov/locations/polk-county-hhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_pottawattamie",
+      "type": "aaa",
+      "label": "Connections Area Agency on Aging - Council Bluffs",
+      "phone": "712-328-2540",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_pottawattamie",
+      "type": "social_services",
+      "label": "Pottawattamie County HHS office (Council Bluffs)",
+      "phone": "712-328-5661",
+      "sourceUrl": "https://hhs.iowa.gov/locations/pottawattamie-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_scott",
+      "type": "aaa",
+      "label": "Milestones Area Agency on Aging - Davenport office",
+      "phone": "563-324-9085",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging?page=1",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_scott",
+      "type": "social_services",
+      "label": "Scott County HHS office, 2nd floor (Davenport)",
+      "phone": "563-326-8680",
+      "sourceUrl": "https://hhs.iowa.gov/locations/scott-county-2nd-floor",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_sioux",
+      "type": "aaa",
+      "label": "Elderbridge Agency on Aging",
+      "phone": "1-800-243-0678",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_sioux",
+      "type": "social_services",
+      "label": "Sioux County HHS office (Orange City)",
+      "phone": "712-737-2943",
+      "sourceUrl": "https://hhs.iowa.gov/locations/sioux-county-hhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_story",
+      "type": "aaa",
+      "label": "Aging Resources of Central Iowa",
+      "phone": "515-255-1310",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_story",
+      "type": "social_services",
+      "label": "Story County HHS office (Ames)",
+      "phone": "515-292-2035",
+      "sourceUrl": "https://hhs.iowa.gov/locations/story-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_wapello",
+      "type": "aaa",
+      "label": "Milestones Area Agency on Aging - Ottumwa office",
+      "phone": "1-855-410-6222",
+      "sourceUrl": "https://www.milestonesaaa.org/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_wapello",
+      "type": "social_services",
+      "label": "Wapello County HHS office (Ottumwa)",
+      "phone": "641-684-3900",
+      "sourceUrl": "https://hhs.iowa.gov/locations/wapello-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_warren",
+      "type": "aaa",
+      "label": "Aging Resources of Central Iowa",
+      "phone": "515-255-1310",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_warren",
+      "type": "social_services",
+      "label": "Warren County HHS office (Indianola)",
+      "phone": "515-690-9310",
+      "sourceUrl": "https://hhs.iowa.gov/locations/warren-county-hhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_webster",
+      "type": "aaa",
+      "label": "Elderbridge Agency on Aging - Fort Dodge office",
+      "phone": "515-955-5244",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_webster",
+      "type": "social_services",
+      "label": "Webster County HHS office (Fort Dodge)",
+      "phone": "515-955-6353",
+      "sourceUrl": "https://hhs.iowa.gov/locations/webster-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_woodbury",
+      "type": "aaa",
+      "label": "Connections Area Agency on Aging - Sioux City office",
+      "phone": "712-279-6900",
+      "sourceUrl": "https://hhs.iowa.gov/family-community/aging-services/iowa-area-agencies-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ia_woodbury",
+      "type": "social_services",
+      "label": "Woodbury County HHS office (Sioux City)",
+      "phone": "712-255-0833",
+      "sourceUrl": "https://hhs.iowa.gov/locations/woodbury-county-dhs",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_albany",
+      "type": "aaa",
+      "label": "Albany County Department for Aging",
+      "phone": "518-447-7198",
+      "sourceUrl": "https://aging.ny.gov/location/albany-county-department-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_albany",
+      "type": "home_care",
+      "label": "Albany County NY Connects (home care)",
+      "phone": "518-447-7177",
+      "sourceUrl": "https://www.albanycountyny.gov/dss-adultservices?contentId=c8a0830f-b5aa-4321-b95f-f31d7a58ab34",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_albany",
+      "type": "social_services",
+      "label": "Albany County Department of Social Services, Medicaid",
+      "phone": "518-447-7587",
+      "sourceUrl": "https://www.albanycountyny.gov/medicaid",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_bronx",
+      "type": "aaa",
+      "label": "NYC Aging (Aging Connect)",
+      "phone": "212-244-6469",
+      "sourceUrl": "https://www.nyc.gov/site/dfta/index.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_bronx",
+      "type": "home_care",
+      "label": "HRA Home Care Services Program (DSS OneNumber)",
+      "phone": "718-557-1399",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/long-term-care.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_bronx",
+      "type": "social_services",
+      "label": "NYC Human Resources Administration (HRA) Medicaid Helpline",
+      "phone": "1-888-692-6116",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/health-assistance.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_broome",
+      "type": "aaa",
+      "label": "Broome County Office for the Aging",
+      "phone": "607-778-2411",
+      "sourceUrl": "https://aging.ny.gov/location/broome-county-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_dutchess",
+      "type": "aaa",
+      "label": "Dutchess County Office for the Aging",
+      "phone": "845-486-2555",
+      "sourceUrl": "https://aging.ny.gov/location/dutchess-county-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_dutchess",
+      "type": "social_services",
+      "label": "Dutchess County Department of Community and Family Services (DCFS), Medicaid",
+      "phone": "845-486-3340",
+      "sourceUrl": "https://www.dutchessny.gov/Departments/Community-Family-Services/Community-and-Family-Services.htm",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_erie",
+      "type": "aaa",
+      "label": "Erie County Department of Senior Services",
+      "phone": "716-858-8526",
+      "sourceUrl": "https://aging.ny.gov/location/erie-county-dept-senior-services",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_erie",
+      "type": "social_services",
+      "label": "Erie County Department of Social Services - Medicaid Call Center",
+      "phone": "716-858-6244",
+      "sourceUrl": "https://www3.erie.gov/socialservices/most-frequently-requested-telephone-numbers",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_kings",
+      "type": "aaa",
+      "label": "NYC Aging (Aging Connect)",
+      "phone": "212-244-6469",
+      "sourceUrl": "https://www.nyc.gov/site/dfta/index.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_kings",
+      "type": "home_care",
+      "label": "HRA Home Care Services Program (DSS OneNumber)",
+      "phone": "718-557-1399",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/long-term-care.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_kings",
+      "type": "social_services",
+      "label": "NYC Human Resources Administration (HRA) Medicaid Helpline",
+      "phone": "1-888-692-6116",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/health-assistance.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_monroe",
+      "type": "aaa",
+      "label": "Monroe County Office for the Aging",
+      "phone": "585-753-6280",
+      "sourceUrl": "https://aging.ny.gov/location/monroe-county-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_monroe",
+      "type": "home_care",
+      "label": "Monroe County DHS Home Care Services Unit",
+      "phone": "585-753-6445",
+      "sourceUrl": "https://www.monroecounty.gov/hs-assistance",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_monroe",
+      "type": "social_services",
+      "label": "Monroe County Department of Human Services (Medicaid/SNAP applications)",
+      "phone": "585-753-6960",
+      "sourceUrl": "https://www.monroecounty.gov/hs-assistance",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_nassau",
+      "type": "aaa",
+      "label": "Nassau County Department of Human Services Office for the Aging",
+      "phone": "516-227-8900",
+      "sourceUrl": "https://aging.ny.gov/location/nassau-county-department-human-services-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_nassau",
+      "type": "social_services",
+      "label": "Nassau County Department of Social Services",
+      "phone": "516-227-8519",
+      "sourceUrl": "https://www.nassaucountyny.gov/agencies/DSS/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_new_york",
+      "type": "aaa",
+      "label": "NYC Aging (Aging Connect)",
+      "phone": "212-244-6469",
+      "sourceUrl": "https://www.nyc.gov/site/dfta/index.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_new_york",
+      "type": "home_care",
+      "label": "HRA Home Care Services Program (DSS OneNumber)",
+      "phone": "718-557-1399",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/long-term-care.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_new_york",
+      "type": "social_services",
+      "label": "NYC Human Resources Administration (HRA) Medicaid Helpline",
+      "phone": "1-888-692-6116",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/health-assistance.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_niagara",
+      "type": "aaa",
+      "label": "Niagara County Office for the Aging",
+      "phone": "716-438-4020",
+      "sourceUrl": "https://aging.ny.gov/location/niagara-county-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_niagara",
+      "type": "home_care",
+      "label": "Niagara County DSS Home Care Unit",
+      "phone": "716-278-8620",
+      "sourceUrl": "https://www.niagaracounty.gov/departments/s-z/social_services/home_care.php",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_niagara",
+      "type": "social_services",
+      "label": "Niagara County Department of Social Services, Medical Assistance",
+      "phone": "716-278-8400",
+      "sourceUrl": "https://www.niagaracounty.gov/departments/s-z/social_services/medical_assistance.php",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_oneida",
+      "type": "aaa",
+      "label": "Oneida County Office for the Aging/Continuing Care",
+      "phone": "315-798-5456",
+      "sourceUrl": "https://aging.ny.gov/location/oneida-county-office-agingcontinuing-care",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_oneida",
+      "type": "home_care",
+      "label": "Oneida County Office for the Aging and Continuing Care (Medicaid home care)",
+      "phone": "315-798-5456",
+      "sourceUrl": "https://oneidacountyny.gov/departments/department-of-family-and-community-services/department-of-social-services/medicaid/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_oneida",
+      "type": "social_services",
+      "label": "Oneida County Department of Social Services, Medicaid",
+      "phone": "315-798-5511",
+      "sourceUrl": "https://oneidacountyny.gov/departments/department-of-family-and-community-services/department-of-social-services/medicaid/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_onondaga",
+      "type": "aaa",
+      "label": "Onondaga County Department of Adult & Long Term Care Services (Office for Aging)",
+      "phone": "315-435-2362",
+      "sourceUrl": "https://aging.ny.gov/location/onondaga-department-adult-long-term-care-services",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_onondaga",
+      "type": "social_services",
+      "label": "Onondaga County Department of Social Services, Medicaid Community Unit",
+      "phone": "315-435-2928",
+      "sourceUrl": "https://onondaga.gov/dss/medicalassistance/apply/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_orange",
+      "type": "aaa",
+      "label": "Orange County Office for the Aging",
+      "phone": "845-615-3700",
+      "sourceUrl": "https://aging.ny.gov/location/orange-county-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_queens",
+      "type": "aaa",
+      "label": "NYC Aging (Aging Connect)",
+      "phone": "212-244-6469",
+      "sourceUrl": "https://www.nyc.gov/site/dfta/index.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_queens",
+      "type": "home_care",
+      "label": "HRA Home Care Services Program (DSS OneNumber)",
+      "phone": "718-557-1399",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/long-term-care.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_queens",
+      "type": "social_services",
+      "label": "NYC Human Resources Administration (HRA) Medicaid Helpline",
+      "phone": "1-888-692-6116",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/health-assistance.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_richmond",
+      "type": "aaa",
+      "label": "NYC Aging (Aging Connect)",
+      "phone": "212-244-6469",
+      "sourceUrl": "https://www.nyc.gov/site/dfta/index.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_richmond",
+      "type": "home_care",
+      "label": "HRA Home Care Services Program (DSS OneNumber)",
+      "phone": "718-557-1399",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/long-term-care.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_richmond",
+      "type": "social_services",
+      "label": "NYC Human Resources Administration (HRA) Medicaid Helpline",
+      "phone": "1-888-692-6116",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/health-assistance.page",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_rockland",
+      "type": "aaa",
+      "label": "Rockland County Office for the Aging",
+      "phone": "845-364-2110",
+      "sourceUrl": "https://aging.ny.gov/location/rockland-county-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_saratoga",
+      "type": "aaa",
+      "label": "Saratoga County Office for the Aging",
+      "phone": "518-884-4100",
+      "sourceUrl": "https://aging.ny.gov/location/saratoga-county-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_saratoga",
+      "type": "social_services",
+      "label": "Saratoga County Department of Social Services, Medicaid office",
+      "phone": "518-884-4148",
+      "sourceUrl": "https://www.saratogacountyny.gov/departments/social-services/medicaid-services/",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_suffolk",
+      "type": "aaa",
+      "label": "Suffolk County Office for the Aging",
+      "phone": "631-853-8200",
+      "sourceUrl": "https://aging.ny.gov/location/suffolk-county-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_ulster",
+      "type": "aaa",
+      "label": "Ulster County Office for the Aging",
+      "phone": "845-340-3456",
+      "sourceUrl": "https://aging.ny.gov/location/ulster-county-office-aging",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_westchester",
+      "type": "aaa",
+      "label": "Westchester County Department of Senior Programs & Services",
+      "phone": "914-813-6400",
+      "sourceUrl": "https://aging.ny.gov/location/westchester-county-dept-senior-programs-services",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_westchester",
+      "type": "home_care",
+      "label": "Westchester DSS Home Care Unit",
+      "phone": "914-813-6612",
+      "sourceUrl": "https://socialservices.westchestercountyny.gov/medical-assistance/medical-and-home-care-services",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "ny_westchester",
+      "type": "social_services",
+      "label": "Westchester County Department of Social Services (Medicaid/SNAP assistance)",
+      "phone": "914-995-3333",
+      "sourceUrl": "https://socialservices.westchestercountyny.gov/medical-assistance/apply-for-medical-assistance",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_allegheny",
+      "type": "aaa",
+      "label": "Allegheny County AAA",
+      "phone": "412-350-4234",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_allegheny",
+      "type": "social_services",
+      "label": "Allegheny County Assistance Office (Headquarters, Piatt Place)",
+      "phone": "412-565-2146",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_berks",
+      "type": "aaa",
+      "label": "Berks County AAA",
+      "phone": "610-478-6500",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_berks",
+      "type": "social_services",
+      "label": "Berks County Assistance Office",
+      "phone": "610-736-4211",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_bucks",
+      "type": "aaa",
+      "label": "Bucks County AAA",
+      "phone": "267-880-5700",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_bucks",
+      "type": "social_services",
+      "label": "Bucks County Assistance Office",
+      "phone": "215-781-3300",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_butler",
+      "type": "aaa",
+      "label": "Butler County AAA",
+      "phone": "724-282-3008",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_butler",
+      "type": "social_services",
+      "label": "Butler County Assistance Office",
+      "phone": "724-284-8844",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_chester",
+      "type": "aaa",
+      "label": "Chester County AAA",
+      "phone": "610-344-6350",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_chester",
+      "type": "social_services",
+      "label": "Chester County Assistance Office",
+      "phone": "610-466-1000",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_cumberland",
+      "type": "aaa",
+      "label": "Cumberland County AAA",
+      "phone": "717-240-6110",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_cumberland",
+      "type": "social_services",
+      "label": "Cumberland County Assistance Office",
+      "phone": "717-240-2700",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_dauphin",
+      "type": "aaa",
+      "label": "Dauphin County AAA",
+      "phone": "717-780-6130",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_dauphin",
+      "type": "social_services",
+      "label": "Dauphin County Assistance Office",
+      "phone": "717-787-2324",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_delaware",
+      "type": "aaa",
+      "label": "Delaware County AAA",
+      "phone": "610-490-1300",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_delaware",
+      "type": "social_services",
+      "label": "Delaware County Assistance Office (Headquarters / Crosby District, Chester)",
+      "phone": "610-447-5500",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_erie",
+      "type": "aaa",
+      "label": "Erie County AAA",
+      "phone": "814-459-4581",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_erie",
+      "type": "social_services",
+      "label": "Erie County Assistance Office",
+      "phone": "814-461-2000",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_lackawanna",
+      "type": "aaa",
+      "label": "Lackawanna County AAA",
+      "phone": "570-963-6740",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_lackawanna",
+      "type": "social_services",
+      "label": "Lackawanna County Assistance Office",
+      "phone": "570-963-4525",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_lancaster",
+      "type": "aaa",
+      "label": "Lancaster County AAA",
+      "phone": "717-299-7979",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_lancaster",
+      "type": "social_services",
+      "label": "Lancaster County Assistance Office",
+      "phone": "717-299-7411",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_lehigh",
+      "type": "aaa",
+      "label": "Lehigh County AAA",
+      "phone": "610-782-3034",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_lehigh",
+      "type": "social_services",
+      "label": "Lehigh County Assistance Office",
+      "phone": "610-821-6509",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_luzerne",
+      "type": "aaa",
+      "label": "Luzerne-Wyoming County AAA",
+      "phone": "570-822-1158",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_luzerne",
+      "type": "social_services",
+      "label": "Luzerne County Assistance Office (Wilkes-Barre District)",
+      "phone": "570-826-2100",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_monroe",
+      "type": "aaa",
+      "label": "Monroe County AAA",
+      "phone": "570-420-3735",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_monroe",
+      "type": "social_services",
+      "label": "Monroe County Assistance Office",
+      "phone": "570-424-3030",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_montgomery",
+      "type": "aaa",
+      "label": "Montgomery County AAA",
+      "phone": "610-278-3601",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_montgomery",
+      "type": "social_services",
+      "label": "Montgomery County Assistance Office (Norristown District)",
+      "phone": "610-270-3500",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_northampton",
+      "type": "aaa",
+      "label": "Northampton County AAA",
+      "phone": "610-829-4540",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_northampton",
+      "type": "social_services",
+      "label": "Northampton County Assistance Office",
+      "phone": "610-250-1700",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_philadelphia",
+      "type": "aaa",
+      "label": "Philadelphia County AAA (Philadelphia Corporation for Aging)",
+      "phone": "215-765-9000",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_philadelphia",
+      "type": "social_services",
+      "label": "Philadelphia County Assistance Office (Headquarters, 801 Market St)",
+      "phone": "215-560-7226",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_washington",
+      "type": "aaa",
+      "label": "Fayette-Greene-Washington County AAA",
+      "phone": "724-489-8080",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_washington",
+      "type": "social_services",
+      "label": "Washington County Assistance Office",
+      "phone": "724-223-4300",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_westmoreland",
+      "type": "aaa",
+      "label": "Westmoreland County AAA",
+      "phone": "724-830-4444",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_westmoreland",
+      "type": "social_services",
+      "label": "Westmoreland County Assistance Office (Main Office, Greensburg)",
+      "phone": "724-832-5200",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_york",
+      "type": "aaa",
+      "label": "York County AAA",
+      "phone": "717-771-9610",
+      "sourceUrl": "https://www.pa.gov/agencies/aging/local-resources/area-agencies-on-aging-",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "county": "pa_york",
+      "type": "social_services",
+      "label": "York County Assistance Office",
+      "phone": "717-771-1100",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/contact/cao-information",
+      "verifiedOn": "2026-12-22"
     }
   ]
 }

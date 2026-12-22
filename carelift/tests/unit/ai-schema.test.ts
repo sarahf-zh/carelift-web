@@ -7,7 +7,7 @@ describe("Gemini structured-output schema", () => {
     expect(PROFILE_JSON_SCHEMA.additionalProperties).toBe(false);
     expect(PROFILE_JSON_SCHEMA.$schema).toBeUndefined();
     expect((PROFILE_JSON_SCHEMA.required as string[]).sort()).toEqual(
-      ["ageGroup", "caregiverLimited", "county", "currentIHSS", "financialStrain", "living", "mediCal", "medicare", "needs", "ongoingConditions", "plan", "repeatedHospitalUse"],
+      ["ageGroup", "caregiverLimited", "county", "currentIHSS", "financialStrain", "living", "mediCal", "medicare", "needs", "ongoingConditions", "plan", "repeatedHospitalUse", "state"],
     );
     const needs = (PROFILE_JSON_SCHEMA.properties as Record<string, { maxItems?: number }>).needs;
     expect(needs.maxItems).toBe(8);

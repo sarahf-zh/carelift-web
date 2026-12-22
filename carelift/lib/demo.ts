@@ -7,7 +7,8 @@ export const DEMO_STORY =
 /** Facts matching the extraction acceptance criteria; all unstated facts unknown. */
 export const DEMO_PROFILE: Profile = {
   ageGroup: "65plus",
-  county: "santa_clara",
+  state: "CA",
+  county: "ca_santa_clara",
   living: "home",
   mediCal: "yes",
   medicare: "unknown",

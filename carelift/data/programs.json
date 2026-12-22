@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "updatedOn": "2026-12-20",
+  "version": "3.0.0",
+  "updatedOn": "2026-12-22",
   "programs": [
     {
       "id": "ihss",
@@ -10,7 +10,6 @@
         "personal_care",
         "meal_prep"
       ],
-      "region": "california",
       "benefitDescription": "IHSS is a Medi-Cal program that can pay for help at home with tasks like bathing, dressing and preparing meals.",
       "actionLabel": "Find your county IHSS office",
       "actionText": "Contact your county IHSS office and ask how to apply. A county social worker does an in-home assessment.",
@@ -21,7 +20,10 @@
       "remainingFactors": [
         "A county IHSS assessment decides eligibility and any authorized services."
       ],
-      "pathType": "direct"
+      "pathType": "direct",
+      "state": "CA",
+      "kind": "home_care",
+      "requiresMedicaid": true
     },
     {
       "id": "cbas",
@@ -30,7 +32,6 @@
       "needs": [
         "daytime_support"
       ],
-      "region": "california",
       "benefitDescription": "CBAS centers offer daytime health care, therapy and activities for adults with ongoing health needs.",
       "actionLabel": "Learn about CBAS",
       "actionText": "Call your Medi-Cal health plan's member services and ask about a CBAS assessment.",
@@ -41,7 +42,10 @@
       "remainingFactors": [
         "A professional CBAS assessment through the health plan is required."
       ],
-      "pathType": "plan_assessment"
+      "pathType": "plan_assessment",
+      "state": "CA",
+      "kind": "adult_day",
+      "requiresMedicaid": true
     },
     {
       "id": "ecm",
@@ -50,7 +54,6 @@
       "needs": [
         "care_coordination"
       ],
-      "region": "california",
       "benefitDescription": "ECM gives some Medi-Cal members with complex needs a care manager who helps coordinate doctors, services and community support.",
       "actionLabel": "Learn about ECM",
       "actionText": "Call your Medi-Cal health plan and ask about an Enhanced Care Management referral.",
@@ -61,7 +64,10 @@
       "remainingFactors": [
         "The person must meet an applicable ECM population-of-focus definition; the health plan decides."
       ],
-      "pathType": "plan_assessment"
+      "pathType": "plan_assessment",
+      "state": "CA",
+      "kind": "care_coordination",
+      "requiresMedicaid": true
     },
     {
       "id": "rides",
@@ -70,7 +76,6 @@
       "needs": [
         "medical_rides"
       ],
-      "region": "california",
       "benefitDescription": "Medi-Cal can cover rides to covered medical services, including non-medical transportation (NMT) and non-emergency medical transportation (NEMT).",
       "actionLabel": "Learn about Medi-Cal rides",
       "actionText": "Call your Medi-Cal health plan's member services and ask about NMT or NEMT rides.",
@@ -81,7 +86,10 @@
       "remainingFactors": [
         "The trip must be for a covered service, and the plan confirms the type of transport."
       ],
-      "pathType": "plan_assessment"
+      "pathType": "plan_assessment",
+      "state": "CA",
+      "kind": "rides",
+      "requiresMedicaid": true
     },
     {
       "id": "supports",
@@ -90,7 +98,6 @@
       "needs": [
         "housing_or_home_support"
       ],
-      "region": "california",
       "benefitDescription": "Some Medi-Cal plans offer Community Supports such as home modifications, respite or housing-related help. Availability varies by plan.",
       "actionLabel": "Learn about Community Supports",
       "actionText": "Call your Medi-Cal health plan and ask which Community Supports apply and how to be assessed.",
@@ -101,7 +108,10 @@
       "remainingFactors": [
         "Each Community Support has its own eligibility rules, and availability depends on the health plan."
       ],
-      "pathType": "plan_assessment"
+      "pathType": "plan_assessment",
+      "state": "CA",
+      "kind": "home_supports",
+      "requiresMedicaid": true
     },
     {
       "id": "calfresh",
@@ -110,7 +120,6 @@
       "needs": [
         "food_cost"
       ],
-      "region": "california",
       "benefitDescription": "CalFresh helps eligible households with limited income buy groceries.",
       "actionLabel": "Apply or screen on BenefitsCal",
       "actionText": "Apply or screen on BenefitsCal, then confirm program details with the county.",
@@ -121,7 +130,10 @@
       "remainingFactors": [
         "Household income and other rules are checked by the county; cost strain alone does not confirm eligibility."
       ],
-      "pathType": "direct"
+      "pathType": "direct",
+      "state": "CA",
+      "kind": "food",
+      "requiresMedicaid": false
     },
     {
       "id": "msp",
@@ -130,7 +142,6 @@
       "needs": [
         "health_cost"
       ],
-      "region": "california",
       "benefitDescription": "Medicare Savings Programs can help pay Medicare premiums and, for some people, other Medicare costs.",
       "actionLabel": "See how to apply for MSP",
       "actionText": "Ask the county about Medicare Savings Programs and follow the state application guidance.",
@@ -141,7 +152,602 @@
       "remainingFactors": [
         "Income and resource rules are checked by the county."
       ],
-      "pathType": "direct"
+      "pathType": "direct",
+      "state": "CA",
+      "kind": "medicare_savings",
+      "requiresMedicaid": false
+    },
+    {
+      "id": "nv_home_care",
+      "name": "Personal Care Services (PCS)",
+      "title": "In-home care help",
+      "needs": [
+        "personal_care",
+        "meal_prep"
+      ],
+      "benefitDescription": "Nevada Medicaid's Personal Care Services program can help with daily tasks at home such as bathing, dressing, eating, light housekeeping, shopping, and meal preparation.",
+      "actionLabel": "Request personal care",
+      "actionText": "Call Nevada Medicaid's fiscal agent at 800-525-2395 (option 1, then option 4) to make a first request for personal care services.",
+      "actionUrl": "https://www.nevadamedicaid.nv.gov/programs/long-term-services-support/personal-care-services/",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/programs/long-term-services-support/personal-care-services/",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "A physical or occupational therapist assesses how much help is needed",
+        "Services require prior authorization from Nevada Medicaid"
+      ],
+      "pathType": "direct",
+      "state": "NV",
+      "kind": "home_care",
+      "requiresMedicaid": true,
+      "phone": "800-525-2395"
+    },
+    {
+      "id": "nv_adult_day",
+      "name": "Adult Day Health Care (1915(i) HCBS State Plan Option)",
+      "title": "Adult day health care",
+      "needs": [
+        "daytime_support"
+      ],
+      "benefitDescription": "Adult day health care offers daytime care in a center, including help with daily activities, nursing services, medication help, social activities, and meals for adults 18 and older.",
+      "actionLabel": "Start a referral",
+      "actionText": "Fill out the 1915(i) referral form on the Nevada Medicaid Adult Day Health Care page, or email 1915i@nvha.nv.gov with questions.",
+      "actionUrl": "https://www.nevadamedicaid.nv.gov/programs/long-term-services-support/adult-day-health-care-services/",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/programs/long-term-services-support/adult-day-health-care-services/",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Nevada Medicaid decides if the person meets needs-based eligibility criteria",
+        "Available to Medicaid members 18 and older"
+      ],
+      "pathType": "direct",
+      "state": "NV",
+      "kind": "adult_day",
+      "requiresMedicaid": true
+    },
+    {
+      "id": "nv_care_coordination",
+      "name": "Home and Community Based Services Waiver for the Frail Elderly (HCBS FE Waiver)",
+      "title": "Care management to stay at home",
+      "needs": [
+        "care_coordination"
+      ],
+      "benefitDescription": "For adults 65 and older who would otherwise need a nursing home, this waiver provides a case manager who arranges and monitors services such as homemaker help, adult day care, respite, and emergency response devices.",
+      "actionLabel": "Apply through ADSD",
+      "actionText": "Fill out the Office of Community Living application and send it to the nearest Aging and Disability Services Division office, or call ADSD intake at 725-281-3123 with questions.",
+      "actionUrl": "https://www.adsd.nv.gov/program-policy/#office-of-community-living---home-and-community-based-services",
+      "sourceUrl": "https://www.adsd.nv.gov/programs/programs-for-seniors/home-and-community-based-services-waiver-for-the-frail-elderly/",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Must be 65 or older and meet nursing facility level of care, as determined by Nevada Medicaid and ADSD",
+        "Must be financially eligible; services depend on identified needs and available funding"
+      ],
+      "pathType": "direct",
+      "state": "NV",
+      "kind": "care_coordination",
+      "requiresMedicaid": true,
+      "phone": "725-281-3123"
+    },
+    {
+      "id": "nv_rides",
+      "name": "Non-Emergency Medical Transportation (NEMT)",
+      "title": "Rides to medical appointments",
+      "needs": [
+        "medical_rides"
+      ],
+      "benefitDescription": "Nevada Medicaid covers rides to medically necessary appointments, such as door-to-door or curb-to-curb service, rideshare, or gas mileage reimbursement.",
+      "actionLabel": "Schedule a ride",
+      "actionText": "If you live in an urban county, call MTM at 1-844-879-7341; if you are in a rural county with a health plan, call your health plan first. Ask at least three business days before the appointment.",
+      "actionUrl": "https://www.nevadamedicaid.nv.gov/programs/transportation-services/",
+      "sourceUrl": "https://www.nevadamedicaid.nv.gov/programs/transportation-services/",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Every ride needs prior authorization",
+        "Who to call depends on your zip code and whether you have a health plan"
+      ],
+      "pathType": "direct",
+      "state": "NV",
+      "kind": "rides",
+      "requiresMedicaid": true
+    },
+    {
+      "id": "nv_food",
+      "name": "Supplemental Nutrition Assistance Program (SNAP)",
+      "title": "Help buying food",
+      "needs": [
+        "food_cost"
+      ],
+      "benefitDescription": "SNAP gives eligible households monthly benefits on an EBT card to help buy groceries.",
+      "actionLabel": "Apply on Access Nevada",
+      "actionText": "Apply online through Access Nevada, or mail, fax, or drop off a paper application at your local Social Services office.",
+      "actionUrl": "https://accessnevada.nv.gov/public/landing-page",
+      "sourceUrl": "https://www.dss.nv.gov/programs/snap/",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "The Division of Social Services decides eligibility after an interview",
+        "You may be asked to show proof of income and other information"
+      ],
+      "pathType": "direct",
+      "state": "NV",
+      "kind": "food",
+      "requiresMedicaid": false
+    },
+    {
+      "id": "nv_medicare_savings",
+      "name": "Medicare Savings Programs (MSP)",
+      "title": "Help paying Medicare costs",
+      "needs": [
+        "health_cost"
+      ],
+      "benefitDescription": "Medicare Savings Programs, available through the state Medicaid agency, can help people with low incomes pay Medicare costs; Nevada's free Medicare Assistance Program can screen you and help you apply.",
+      "actionLabel": "Get free Medicare help",
+      "actionText": "Call the Nevada Medicare Assistance Program (MAP) at 800-307-4444 for free screening and help applying for Medicare cost savings programs.",
+      "actionUrl": "https://www.adsd.nv.gov/programs/aging-services-medicare-assistance-program/",
+      "sourceUrl": "https://www.adsd.nv.gov/programs/aging-services-medicare-assistance-program/",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "The state Medicaid agency decides eligibility based on income and resources",
+        "Must have Medicare"
+      ],
+      "pathType": "direct",
+      "state": "NV",
+      "kind": "medicare_savings",
+      "requiresMedicaid": false,
+      "phone": "800-307-4444"
+    },
+    {
+      "id": "ia_home_care",
+      "name": "HCBS Elderly Waiver",
+      "title": "In-home care help",
+      "needs": [
+        "personal_care",
+        "meal_prep"
+      ],
+      "benefitDescription": "An Iowa Medicaid waiver for people 65 and older that can pay for help at home, such as attendant care, homemaker services, home health aides, and home-delivered meals.",
+      "actionLabel": "Learn about the Elderly Waiver",
+      "actionText": "Contact your local Iowa HHS office to apply for Iowa Medicaid and the Elderly Waiver; you will then be contacted to schedule an assessment.",
+      "actionUrl": "https://hhs.iowa.gov/medicaid/services-care/home-and-community-based-services-hcbs",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/services-care/home-and-community-based-services-hcbs",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Iowa HHS decides Medicaid financial eligibility; a level-of-care assessment is required.",
+        "Waiver slots are limited, so there may be a waiting list."
+      ],
+      "pathType": "direct",
+      "state": "IA",
+      "kind": "home_care",
+      "requiresMedicaid": true
+    },
+    {
+      "id": "ia_adult_day",
+      "name": "Adult Day Care (HCBS Elderly Waiver service)",
+      "title": "Daytime adult day program",
+      "needs": [
+        "daytime_support"
+      ],
+      "benefitDescription": "The Iowa Medicaid Elderly Waiver can cover adult day care, a supervised group program in the community during the day.",
+      "actionLabel": "See HCBS waiver services",
+      "actionText": "Ask your local Iowa HHS office (or your case manager, if you have one) about adult day care through the Elderly Waiver.",
+      "actionUrl": "https://hhs.iowa.gov/medicaid/services-care/home-and-community-based-services-hcbs",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/services-care/home-and-community-based-services-hcbs",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Requires Iowa Medicaid and Elderly Waiver enrollment, including a level-of-care assessment.",
+        "Services are set in a person-centered service plan with a case manager."
+      ],
+      "pathType": "direct",
+      "state": "IA",
+      "kind": "adult_day",
+      "requiresMedicaid": true
+    },
+    {
+      "id": "ia_care_coordination",
+      "name": "Iowa Health Link managed care (MCO care coordination and case management)",
+      "title": "Help coordinating care",
+      "needs": [
+        "care_coordination"
+      ],
+      "benefitDescription": "Most Iowa Medicaid members get coverage through an Iowa Health Link health plan (MCO) that coordinates physical, behavioral, and long-term care, with case management for people on HCBS waivers.",
+      "actionLabel": "Contact your health plan",
+      "actionText": "Call the Member Services number on your Iowa Health Link plan card and ask about care coordination or case management.",
+      "actionUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link/frequently-asked-questions",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Requires Iowa Medicaid; the health plan decides what support fits your needs.",
+        "Waiver case management requires HCBS waiver enrollment."
+      ],
+      "pathType": "plan_assessment",
+      "state": "IA",
+      "kind": "care_coordination",
+      "requiresMedicaid": true,
+      "phone": "1-800-338-8366"
+    },
+    {
+      "id": "ia_rides",
+      "name": "Non-Emergency Medical Transportation (NEMT)",
+      "title": "Rides to medical appointments",
+      "needs": [
+        "medical_rides"
+      ],
+      "benefitDescription": "Iowa Medicaid members with full benefits may be able to get no-cost rides to routine medical appointments, or mileage reimbursement when a friend or family member drives.",
+      "actionLabel": "See how to schedule a ride",
+      "actionText": "Call the MTM transportation number for your health plan (listed on the Iowa HHS page) at least two working days before the appointment.",
+      "actionUrl": "https://hhs.iowa.gov/medicaid/services-care/medical-transportation",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/services-care/medical-transportation",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Requires full Iowa Medicaid or Iowa Health and Wellness Plan coverage.",
+        "The transportation broker arranges the type of ride based on your needs."
+      ],
+      "pathType": "direct",
+      "state": "IA",
+      "kind": "rides",
+      "requiresMedicaid": true
+    },
+    {
+      "id": "ia_food",
+      "name": "Supplemental Nutrition Assistance Program (SNAP)",
+      "title": "Help paying for food",
+      "needs": [
+        "food_cost"
+      ],
+      "benefitDescription": "SNAP (formerly food stamps) gives monthly benefits on an EBT card to help eligible households buy groceries.",
+      "actionLabel": "Apply for SNAP",
+      "actionText": "Apply online through Iowa's Self-Service Portal, or apply at your local Iowa HHS office, then complete the interview.",
+      "actionUrl": "https://hhsservices.iowa.gov/apspssp/ssp.portal",
+      "sourceUrl": "https://hhs.iowa.gov/assistance-programs/food-assistance/snap/apply-snap",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Iowa HHS decides eligibility based on income, household size, and expenses.",
+        "An interview, usually by phone, is required."
+      ],
+      "pathType": "direct",
+      "state": "IA",
+      "kind": "food",
+      "requiresMedicaid": false,
+      "phone": "1-877-347-5678"
+    },
+    {
+      "id": "ia_medicare_savings",
+      "name": "Medicare Savings Program (MSP)",
+      "title": "Help with Medicare costs",
+      "needs": [
+        "health_cost"
+      ],
+      "benefitDescription": "Iowa's Medicare Savings Programs (QMB, SLMB, E-SLMB, QDWP) can help pay Medicare premiums, deductibles, and coinsurance for people with limited income and resources.",
+      "actionLabel": "Apply for Medicare Savings",
+      "actionText": "Apply through the Iowa HHS Benefits Portal or ask your local Iowa HHS office for help applying.",
+      "actionUrl": "https://hhsservices.iowa.gov/apspssp/ssp.portal",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/plans-programs/fee-service/medicare-savings-program",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Iowa HHS decides eligibility based on income and resources.",
+        "Requires Medicare Part A and/or Part B."
+      ],
+      "pathType": "direct",
+      "state": "IA",
+      "kind": "medicare_savings",
+      "requiresMedicaid": false
+    },
+    {
+      "id": "ny_home_care",
+      "name": "Medicaid Personal Care Services and Consumer Directed Personal Assistance Program (CDPAP)",
+      "title": "In-home care help",
+      "needs": [
+        "personal_care",
+        "meal_prep"
+      ],
+      "benefitDescription": "Medicaid can pay for an aide at home to help with things like bathing, dressing, toileting and meals, including a program where the person can hire their own caregiver.",
+      "actionLabel": "Schedule a home care assessment",
+      "actionText": "Call the New York Independent Assessor helpline to explain the process and schedule the required home care assessment.",
+      "actionUrl": "https://nyindependentassessor.com/en/home",
+      "sourceUrl": "https://aging.ny.gov/hiicap-notebook-medicaid",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Must have or apply for Medicaid; the New York Independent Assessor does the required assessment",
+        "Your Medicaid plan, MLTC plan, or local DSS/HRA decides on the services"
+      ],
+      "pathType": "plan_assessment",
+      "state": "NY",
+      "kind": "home_care",
+      "requiresMedicaid": true,
+      "phone": "1-855-222-8350"
+    },
+    {
+      "id": "ny_adult_day",
+      "name": "Adult Day Health Care (through Managed Long Term Care)",
+      "title": "Daytime care program",
+      "needs": [
+        "daytime_support"
+      ],
+      "benefitDescription": "Medicaid Managed Long Term Care plans cover adult day health care and social adult day care for people who need long-term care.",
+      "actionLabel": "Ask about adult day care",
+      "actionText": "If already in an MLTC plan, ask the plan about adult day care; otherwise call the New York Independent Assessor to start the assessment needed to join a plan.",
+      "actionUrl": "https://nyindependentassessor.com/en/home",
+      "sourceUrl": "https://aging.ny.gov/hiicap-notebook-medicaid",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Requires Medicaid and an NYIAP assessment showing a need for long-term care",
+        "The MLTC plan decides which services are approved"
+      ],
+      "pathType": "plan_assessment",
+      "state": "NY",
+      "kind": "adult_day",
+      "requiresMedicaid": true,
+      "phone": "1-855-222-8350"
+    },
+    {
+      "id": "ny_care_coordination",
+      "name": "Managed Long Term Care (MLTC)",
+      "title": "Care management for long-term needs",
+      "needs": [
+        "care_coordination"
+      ],
+      "benefitDescription": "MLTC plans arrange and coordinate long-term care services, including case management, nursing, and home care, for people with Medicaid who need long-term care.",
+      "actionLabel": "Learn about MLTC plans",
+      "actionText": "Call New York Medicaid Choice's long term care line to learn about MLTC plans in your county.",
+      "actionUrl": "https://nymedicaidchoice.com/en/find-long-term-care-plan",
+      "sourceUrl": "https://www.nyc.gov/site/hra/help/long-term-care.page",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Requires Medicaid (often with Medicare) and an NYIAP assessment",
+        "Enrollment is through New York Medicaid Choice"
+      ],
+      "pathType": "plan_assessment",
+      "state": "NY",
+      "kind": "care_coordination",
+      "requiresMedicaid": true,
+      "phone": "1-888-401-6582"
+    },
+    {
+      "id": "ny_rides",
+      "name": "Medicaid Non-Emergency Medical Transportation (Medical Answering Services)",
+      "title": "Rides to medical appointments",
+      "needs": [
+        "medical_rides"
+      ],
+      "benefitDescription": "Medicaid can arrange approved rides to medical appointments at no cost to the enrollee.",
+      "actionLabel": "Schedule a ride",
+      "actionText": "Call the Medical Answering Services contact center for your region (Downstate 844-666-6270 or Upstate 866-932-7740) or schedule online.",
+      "actionUrl": "https://wp2.medanswering.com/contact-center/",
+      "sourceUrl": "https://wp2.medanswering.com/",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Must be enrolled in Medicaid",
+        "The ride type is approved based on mobility and medical needs under NYS DOH guidelines"
+      ],
+      "pathType": "direct",
+      "state": "NY",
+      "kind": "rides",
+      "requiresMedicaid": true
+    },
+    {
+      "id": "ny_food",
+      "name": "Supplemental Nutrition Assistance Program (SNAP)",
+      "title": "Help buying food",
+      "needs": [
+        "food_cost"
+      ],
+      "benefitDescription": "SNAP gives monthly electronic benefits that can be used like cash to buy food.",
+      "actionLabel": "Apply for SNAP",
+      "actionText": "Apply online through myBenefits, or print an application and send it to your local department of social services.",
+      "actionUrl": "https://www.ny.gov/services/apply-snap",
+      "sourceUrl": "https://www.ny.gov/services/apply-snap",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Your local department of social services (HRA in NYC) decides eligibility",
+        "Based on household income and size"
+      ],
+      "pathType": "direct",
+      "state": "NY",
+      "kind": "food",
+      "requiresMedicaid": false,
+      "phone": "1-800-342-3009"
+    },
+    {
+      "id": "ny_medicare_savings",
+      "name": "Medicare Savings Program (MSP)",
+      "title": "Help paying Medicare costs",
+      "needs": [
+        "health_cost"
+      ],
+      "benefitDescription": "The Medicare Savings Program helps pay out-of-pocket Medicare costs such as the Part B premium.",
+      "actionLabel": "Get free help applying",
+      "actionText": "Call the HIICAP helpline for free help applying for the Medicare Savings Program.",
+      "actionUrl": "https://aging.ny.gov/medicare-savings-program",
+      "sourceUrl": "https://aging.ny.gov/medicare-savings-program",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Must already have Medicare and meet the income limits",
+        "You must apply (state application form DOH-4328); HIICAP counselors can help"
+      ],
+      "pathType": "direct",
+      "state": "NY",
+      "kind": "medicare_savings",
+      "requiresMedicaid": false,
+      "phone": "1-800-701-0501"
+    },
+    {
+      "id": "pa_home_care",
+      "name": "Community HealthChoices (CHC) Home and Community-Based Services",
+      "title": "In-home care help",
+      "needs": [
+        "personal_care",
+        "meal_prep"
+      ],
+      "benefitDescription": "Pennsylvania's Medicaid long-term services program can pay for help at home, such as personal assistance services, a home health aide, and home-delivered meals, for people who need a nursing-facility level of care.",
+      "actionLabel": "Start a home care application",
+      "actionText": "Call the Consumer Service Center to apply for long-term care and home and community-based services, or contact the PA Independent Enrollment Broker to begin enrollment.",
+      "actionUrl": "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/independent-enrollment-broker",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/home-community-based-services-hcbs",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "DHS decides Medical Assistance financial eligibility.",
+        "A functional assessment must show nursing-facility level of care."
+      ],
+      "pathType": "direct",
+      "state": "PA",
+      "kind": "home_care",
+      "requiresMedicaid": true,
+      "phone": "1-866-550-4355"
+    },
+    {
+      "id": "pa_adult_day",
+      "name": "Adult Daily Living Services (Community HealthChoices)",
+      "title": "Daytime adult day program",
+      "needs": [
+        "daytime_support"
+      ],
+      "benefitDescription": "Community HealthChoices can cover adult daily living services, a supervised day program, for participants who qualify for long-term services and supports.",
+      "actionLabel": "Ask your CHC plan",
+      "actionText": "If you are in a Community HealthChoices plan, ask your service coordinator about adult daily living services; otherwise contact your local Area Agency on Aging.",
+      "actionUrl": "https://www.pa.gov/agencies/aging/local-resources/adult-day-centers-",
+      "sourceUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/healthchoices/hc-services/documents/chc-benefits-guide.pdf",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Must be nursing facility clinically eligible and receive Medicaid long-term services and supports.",
+        "Your CHC plan's service plan decides which services you get."
+      ],
+      "pathType": "plan_assessment",
+      "state": "PA",
+      "kind": "adult_day",
+      "requiresMedicaid": true
+    },
+    {
+      "id": "pa_care_coordination",
+      "name": "Service Coordination (Community HealthChoices)",
+      "title": "Care coordination",
+      "needs": [
+        "care_coordination"
+      ],
+      "benefitDescription": "Community HealthChoices participants who get long-term services and supports have a service coordinator who helps plan and arrange their care.",
+      "actionLabel": "Contact Community HealthChoices",
+      "actionText": "Call your CHC plan's participant services number, or the CHC Participant Call Center, and ask about service coordination.",
+      "actionUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "sourceUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/healthchoices/hc-services/documents/chc-benefits-guide.pdf",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Must be enrolled in a Community HealthChoices plan.",
+        "Service coordination is for participants receiving long-term services and supports."
+      ],
+      "pathType": "plan_assessment",
+      "state": "PA",
+      "kind": "care_coordination",
+      "requiresMedicaid": true,
+      "phone": "1-800-757-5042"
+    },
+    {
+      "id": "pa_rides",
+      "name": "Medical Assistance Transportation Program (MATP)",
+      "title": "Rides to medical appointments",
+      "needs": [
+        "medical_rides"
+      ],
+      "benefitDescription": "MATP provides transportation to medical appointments for Medical Assistance recipients who do not have transportation available, through each county's MATP provider.",
+      "actionLabel": "Find MATP on the DHS Medicaid page",
+      "actionText": "On the DHS Medicaid page, open \"Medical Assistance Transportation Program\" to find your county's MATP provider, then complete its one-time application and schedule rides.",
+      "actionUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "You must have Medical Assistance and no other transportation available.",
+        "Your county MATP decides the type of transportation."
+      ],
+      "pathType": "direct",
+      "state": "PA",
+      "kind": "rides",
+      "requiresMedicaid": true
+    },
+    {
+      "id": "pa_home_supports",
+      "name": "Home Adaptations (Community HealthChoices)",
+      "title": "Home changes for safety",
+      "needs": [
+        "housing_or_home_support"
+      ],
+      "benefitDescription": "Community HealthChoices can cover home adaptations for participants who qualify for long-term services and supports.",
+      "actionLabel": "Ask your CHC plan",
+      "actionText": "Ask your Community HealthChoices service coordinator whether home adaptations can be added to your service plan.",
+      "actionUrl": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc/chc-contact-information",
+      "sourceUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/healthchoices/hc-services/documents/chc-benefits-guide.pdf",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Must be nursing facility clinically eligible and receive Medicaid long-term services and supports.",
+        "Your CHC plan decides based on your service plan."
+      ],
+      "pathType": "plan_assessment",
+      "state": "PA",
+      "kind": "home_supports",
+      "requiresMedicaid": true
+    },
+    {
+      "id": "pa_food",
+      "name": "Supplemental Nutrition Assistance Program (SNAP)",
+      "title": "Help paying for groceries",
+      "needs": [
+        "food_cost"
+      ],
+      "benefitDescription": "SNAP gives monthly benefits on an EBT card to help buy groceries.",
+      "actionLabel": "Apply for SNAP",
+      "actionText": "Apply online through COMPASS, by mail, or at your County Assistance Office.",
+      "actionUrl": "https://www.pa.gov/services/dhs/apply-for-the-supplemental-nutrition-assistance-program-snap",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/snap",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "DHS decides eligibility based on household income and size.",
+        "Having a household member 60 or older or with a disability can affect eligibility."
+      ],
+      "pathType": "direct",
+      "state": "PA",
+      "kind": "food",
+      "requiresMedicaid": false,
+      "phone": "1-800-692-7462"
+    },
+    {
+      "id": "pa_medicare_savings",
+      "name": "Healthy Horizons / Medicare Savings Programs (QMB, SLMB, QI-1)",
+      "title": "Help paying Medicare costs",
+      "needs": [
+        "health_cost"
+      ],
+      "benefitDescription": "Medical Assistance programs that can pay some or all Medicare premiums, and for some people Medicare deductibles and coinsurance.",
+      "actionLabel": "Apply for benefits",
+      "actionText": "Apply online through COMPASS, by phone, or through your County Assistance Office.",
+      "actionUrl": "https://www.pa.gov/agencies/dhs/programs-services/apply-for-benefits",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/medicaid-older-people-and-people-with-disabilities",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "DHS decides eligibility using income and resource limits.",
+        "You must be eligible for Medicare."
+      ],
+      "pathType": "direct",
+      "state": "PA",
+      "kind": "medicare_savings",
+      "requiresMedicaid": false
     }
   ],
   "referrals": [
@@ -150,7 +756,7 @@
       "name": "Avenidas Social Work Services",
       "description": "Avenidas social workers can help older adults and families in the Santa Clara County area understand options and next steps. CareLift does not send your information; you contact them directly.",
       "url": "https://www.avenidas.org/programs/social-work-services/",
-      "scope": "santa_clara",
+      "scope": "ca_santa_clara",
       "verifiedOn": "2026-12-19"
     },
     {
@@ -158,7 +764,7 @@
       "name": "Avenidas Community-Based Case Management",
       "description": "General case management for adults 50 and older.",
       "url": "https://www.avenidas.org/services/community-based-case-management/",
-      "scope": "santa_clara",
+      "scope": "ca_santa_clara",
       "verifiedOn": "2026-12-19"
     },
     {
@@ -166,7 +772,7 @@
       "name": "Avenidas Medi-Cal Enhanced Care Management",
       "description": "An ECM provider for some SCFHP or HPSM members with complex needs. Confirm eligibility and service availability with the health plan.",
       "url": "https://www.avenidas.org/services/medi-cal-enhanced-care-management/",
-      "scope": "santa_clara",
+      "scope": "ca_santa_clara",
       "verifiedOn": "2026-12-19"
     },
     {
@@ -175,7 +781,7 @@
       "description": "Area Agencies on Aging coordinate local services for older adults, adults with disabilities and caregivers. Call 800-510-2020 or pick your county on the state's map.",
       "url": "https://aging.ca.gov/Find_Services_in_My_County/",
       "phone": "800-510-2020",
-      "scope": "california",
+      "scope": "CA",
       "verifiedOn": "2026-12-20"
     },
     {
@@ -186,6 +792,41 @@
       "phone": "1-800-677-1116",
       "scope": "national",
       "verifiedOn": "2026-12-20"
+    },
+    {
+      "id": "nv_aging",
+      "name": "Nevada Care Connection (Aging and Disability Resource Centers)",
+      "description": "Nevada Care Connection, part of the Aging and Disability Services Division, helps older adults, people with disabilities, and family caregivers explore care options and connect to services through local resource centers.",
+      "url": "https://www.nevadacareconnection.org/care-options/request-help/",
+      "scope": "NV",
+      "verifiedOn": "2026-12-22"
+    },
+    {
+      "id": "ia_aging",
+      "name": "Iowa Aging & Disability Resource Center (ADRC) Network / Iowa Compass",
+      "description": "Free statewide help connecting older adults, people with disabilities, and caregivers to local services through Area Agencies on Aging and Disability Access Points.",
+      "url": "https://hhs.iowa.gov/family-community/aging-disability-resource-center",
+      "scope": "IA",
+      "verifiedOn": "2026-12-22",
+      "phone": "1-800-779-2001"
+    },
+    {
+      "id": "ny_aging",
+      "name": "NY Connects",
+      "description": "Free statewide information and assistance on long term services and supports for older adults, people with disabilities, and caregivers, including personal care, transportation, and help applying for Medicaid.",
+      "url": "https://aging.ny.gov/new-york-connects-brochure",
+      "scope": "NY",
+      "verifiedOn": "2026-12-22",
+      "phone": "1-800-342-9871"
+    },
+    {
+      "id": "pa_aging",
+      "name": "PA Link to Aging and Disability Resources",
+      "description": "Free statewide helpline that connects older adults, people with disabilities, and families to local services and supports, and helps with applications.",
+      "url": "https://www.pa.gov/agencies/aging/local-resources/pa-link-to-aging-and-disability-resources",
+      "scope": "PA",
+      "verifiedOn": "2026-12-22",
+      "phone": "1-800-753-8827"
     }
   ],
   "stateResources": [
@@ -196,7 +837,8 @@
         "personal_care",
         "meal_prep"
       ],
-      "url": "https://www.cdss.ca.gov/in-home-supportive-services"
+      "url": "https://www.cdss.ca.gov/in-home-supportive-services",
+      "state": "CA"
     },
     {
       "id": "state_cbas",
@@ -204,7 +846,8 @@
       "needs": [
         "daytime_support"
       ],
-      "url": "https://www.dhcs.ca.gov/services/community-based-adult-services/"
+      "url": "https://www.dhcs.ca.gov/services/community-based-adult-services/",
+      "state": "CA"
     },
     {
       "id": "state_ecm_cs",
@@ -213,7 +856,8 @@
         "care_coordination",
         "housing_or_home_support"
       ],
-      "url": "https://www.dhcs.ca.gov/calaim-transforming-medi-cal/enhanced-care-management-and-community-supports/"
+      "url": "https://www.dhcs.ca.gov/calaim-transforming-medi-cal/enhanced-care-management-and-community-supports/",
+      "state": "CA"
     },
     {
       "id": "state_rides",
@@ -221,7 +865,8 @@
       "needs": [
         "medical_rides"
       ],
-      "url": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/"
+      "url": "https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/",
+      "state": "CA"
     },
     {
       "id": "state_msp",
@@ -229,7 +874,8 @@
       "needs": [
         "health_cost"
       ],
-      "url": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/"
+      "url": "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/",
+      "state": "CA"
     },
     {
       "id": "state_benefitscal",
@@ -244,7 +890,287 @@
         "health_cost",
         "housing_or_home_support"
       ],
-      "url": "https://benefitscal.com/"
+      "url": "https://benefitscal.com/",
+      "state": "CA"
+    },
+    {
+      "id": "nv_res_1",
+      "title": "Apply for Medicaid and SNAP on Access Nevada",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination",
+        "medical_rides",
+        "housing_or_home_support",
+        "food_cost",
+        "health_cost"
+      ],
+      "url": "https://accessnevada.nv.gov/public/landing-page",
+      "state": "NV"
+    },
+    {
+      "id": "nv_res_2",
+      "title": "Nevada Medicaid Long Term Services & Supports (home and community-based care)",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination"
+      ],
+      "url": "https://www.nevadamedicaid.nv.gov/programs/long-term-services-support/",
+      "state": "NV"
+    },
+    {
+      "id": "nv_res_3",
+      "title": "Nevada Medicaid transportation (NEMT)",
+      "needs": [
+        "medical_rides"
+      ],
+      "url": "https://www.nevadamedicaid.nv.gov/programs/transportation-services/",
+      "state": "NV"
+    },
+    {
+      "id": "nv_res_4",
+      "title": "SNAP food assistance (Division of Social Services)",
+      "needs": [
+        "food_cost"
+      ],
+      "url": "https://www.dss.nv.gov/programs/snap/",
+      "state": "NV"
+    },
+    {
+      "id": "nv_res_5",
+      "title": "Nevada Medicare Assistance Program (MAP)",
+      "needs": [
+        "health_cost"
+      ],
+      "url": "https://www.adsd.nv.gov/programs/aging-services-medicare-assistance-program/",
+      "state": "NV"
+    },
+    {
+      "id": "nv_res_6",
+      "title": "Nevada Care Connection - request help from a resource navigator",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination",
+        "housing_or_home_support"
+      ],
+      "url": "https://www.nevadacareconnection.org/care-options/request-help/",
+      "state": "NV"
+    },
+    {
+      "id": "ia_res_1",
+      "title": "Apply for Iowa Medicaid",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination",
+        "medical_rides",
+        "housing_or_home_support",
+        "food_cost",
+        "health_cost"
+      ],
+      "url": "https://hhs.iowa.gov/medicaid/apply-medicaid",
+      "state": "IA"
+    },
+    {
+      "id": "ia_res_2",
+      "title": "Home and Community-Based Services (HCBS) waivers",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "housing_or_home_support"
+      ],
+      "url": "https://hhs.iowa.gov/medicaid/services-care/home-and-community-based-services-hcbs",
+      "state": "IA"
+    },
+    {
+      "id": "ia_res_3",
+      "title": "Iowa Medicaid rides to medical appointments (NEMT)",
+      "needs": [
+        "medical_rides"
+      ],
+      "url": "https://hhs.iowa.gov/medicaid/services-care/medical-transportation",
+      "state": "IA"
+    },
+    {
+      "id": "ia_res_4",
+      "title": "How to apply for SNAP",
+      "needs": [
+        "food_cost"
+      ],
+      "url": "https://hhs.iowa.gov/assistance-programs/food-assistance/snap/apply-snap",
+      "state": "IA"
+    },
+    {
+      "id": "ia_res_5",
+      "title": "Medicare Savings Program",
+      "needs": [
+        "health_cost"
+      ],
+      "url": "https://hhs.iowa.gov/medicaid/plans-programs/fee-service/medicare-savings-program",
+      "state": "IA"
+    },
+    {
+      "id": "ia_res_6",
+      "title": "Aging & Disability Resource Center Network",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination",
+        "medical_rides",
+        "housing_or_home_support",
+        "food_cost",
+        "health_cost"
+      ],
+      "url": "https://hhs.iowa.gov/family-community/aging-disability-resource-center",
+      "state": "IA"
+    },
+    {
+      "id": "ny_res_1",
+      "title": "NY State of Health (apply for Medicaid, under 65 / MAGI)",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination",
+        "medical_rides",
+        "health_cost"
+      ],
+      "url": "https://nystateofhealth.ny.gov/",
+      "state": "NY"
+    },
+    {
+      "id": "ny_res_2",
+      "title": "ACCESS HRA (NYC Medicaid and SNAP applications)",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination",
+        "medical_rides",
+        "food_cost",
+        "health_cost"
+      ],
+      "url": "https://a069-access.nyc.gov/accesshra/",
+      "state": "NY"
+    },
+    {
+      "id": "ny_res_3",
+      "title": "Apply or Recertify for SNAP",
+      "needs": [
+        "food_cost"
+      ],
+      "url": "https://www.ny.gov/services/apply-snap",
+      "state": "NY"
+    },
+    {
+      "id": "ny_res_4",
+      "title": "Medicare Savings Program (NYS Office for the Aging)",
+      "needs": [
+        "health_cost"
+      ],
+      "url": "https://aging.ny.gov/medicare-savings-program",
+      "state": "NY"
+    },
+    {
+      "id": "ny_res_5",
+      "title": "Find your local Office for the Aging",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination",
+        "medical_rides",
+        "housing_or_home_support"
+      ],
+      "url": "https://aging.ny.gov/local-offices",
+      "state": "NY"
+    },
+    {
+      "id": "ny_res_6",
+      "title": "New York Independent Assessor (home care and MLTC assessments)",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination"
+      ],
+      "url": "https://nyindependentassessor.com/en/home",
+      "state": "NY"
+    },
+    {
+      "id": "pa_res_1",
+      "title": "Apply for Medical Assistance, SNAP, and long-term care (DHS)",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination",
+        "medical_rides",
+        "housing_or_home_support",
+        "food_cost",
+        "health_cost"
+      ],
+      "url": "https://www.pa.gov/agencies/dhs/programs-services/apply-for-benefits",
+      "state": "PA"
+    },
+    {
+      "id": "pa_res_2",
+      "title": "Community HealthChoices (CHC)",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "care_coordination",
+        "housing_or_home_support"
+      ],
+      "url": "https://www.pa.gov/agencies/dhs/resources/medicaid/chc",
+      "state": "PA"
+    },
+    {
+      "id": "pa_res_3",
+      "title": "Long-Term Care Services",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support"
+      ],
+      "url": "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/long-term-care-services",
+      "state": "PA"
+    },
+    {
+      "id": "pa_res_4",
+      "title": "Medicaid / Medical Assistance, including the Medical Assistance Transportation Program (Pennsylvania DHS)",
+      "needs": [
+        "medical_rides"
+      ],
+      "url": "https://www.pa.gov/agencies/dhs/resources/medicaid",
+      "state": "PA"
+    },
+    {
+      "id": "pa_res_5",
+      "title": "Apply for SNAP",
+      "needs": [
+        "food_cost"
+      ],
+      "url": "https://www.pa.gov/services/dhs/apply-for-the-supplemental-nutrition-assistance-program-snap",
+      "state": "PA"
+    },
+    {
+      "id": "pa_res_6",
+      "title": "Medicaid for Older People and People with Disabilities (incl. Medicare Savings Programs)",
+      "needs": [
+        "health_cost"
+      ],
+      "url": "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/medicaid-older-people-and-people-with-disabilities",
+      "state": "PA"
     }
   ]
 }

@@ -43,7 +43,7 @@ describe("buildPlanText", () => {
   });
 
   it("renders the out-of-scope notice", () => {
-    const p = { ...UNKNOWN_PROFILE, county: "other" as const, needs: ["food_cost" as const] };
+    const p = { ...UNKNOWN_PROFILE, state: "other", needs: ["food_cost" as const] };
     const t = buildPlanText(p, buildPlan(p, CATALOG), CATALOG, { date: new Date(), fictional: false, basis: "manual" });
     expect(t).toContain("This prototype covers California");
     expect(t).toContain("https://eldercare.acl.gov/home");

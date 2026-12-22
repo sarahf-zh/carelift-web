@@ -1,0 +1,672 @@
+{
+  "note": "Supported states and counties (10 most populous counties per state, 2020 Census). homeCareUrl is shown only when homeCareLinkStatus is 'verified'.",
+  "states": [
+    {
+      "id": "CA",
+      "name": "California",
+      "medicaidName": "Medi-Cal",
+      "homeCareName": "IHSS",
+      "applyName": "BenefitsCal",
+      "applyUrl": "https://benefitscal.com/",
+      "homeCareListUrl": "https://www.cdss.ca.gov/inforesources/county-ihss-offices",
+      "populationSource": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+      "checkedOn": "2026-12-20",
+      "counties": [
+        {
+          "id": "ca_los_angeles",
+          "name": "Los Angeles County",
+          "population": 9694934,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://dpss.lacounty.gov/en/senior-and-disabled.html"
+        },
+        {
+          "id": "ca_san_diego",
+          "name": "San Diego County",
+          "population": 3282248,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://www.sandiegocounty.gov/content/sdc/hhsa/programs/ais/Services/In-Home-Supportive-Services.html"
+        },
+        {
+          "id": "ca_orange",
+          "name": "Orange County",
+          "population": 3149507,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://ssa.ocgov.com/elderdisabled-home-services/home-supportive-services"
+        },
+        {
+          "id": "ca_riverside",
+          "name": "Riverside County",
+          "population": 2544916,
+          "homeCareLinkStatus": "needs_manual_check",
+          "homeCareListedUrl": "https://rivcodpss.org/dpss-office-locations-home-supportive-services"
+        },
+        {
+          "id": "ca_san_bernardino",
+          "name": "San Bernardino County",
+          "population": 2224091,
+          "homeCareLinkStatus": "broken",
+          "homeCareListedUrl": "http://hss.sbcounty.gov/daas/IHSS/default.aspx"
+        },
+        {
+          "id": "ca_santa_clara",
+          "name": "Santa Clara County",
+          "population": 1914391,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://pascc.org/services/ihss/"
+        },
+        {
+          "id": "ca_alameda",
+          "name": "Alameda County",
+          "population": 1636630,
+          "homeCareLinkStatus": "needs_manual_check",
+          "homeCareListedUrl": "https://socialservices.alamedacountyca.gov/index.page"
+        },
+        {
+          "id": "ca_sacramento",
+          "name": "Sacramento County",
+          "population": 1618460,
+          "homeCareLinkStatus": "needs_manual_check",
+          "homeCareListedUrl": "https://dcfas.saccounty.gov/"
+        },
+        {
+          "id": "ca_contra_costa",
+          "name": "Contra Costa County",
+          "population": 1170070,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://ehsd.org/aging-and-adult-services/in-home-supportive-services-ihss/"
+        },
+        {
+          "id": "ca_fresno",
+          "name": "Fresno County",
+          "population": 1035456,
+          "homeCareLinkStatus": "needs_manual_check",
+          "homeCareListedUrl": "https://www.co.fresno.ca.us/departments/social-services/adult-services/in-home-supportive-services"
+        },
+        {
+          "id": "ca_kern",
+          "name": "Kern County",
+          "population": 927068,
+          "homeCareLinkStatus": "needs_manual_check",
+          "homeCareListedUrl": "https://www.kerncounty.com/government/aging-adult-services/services/in-home-supportive-services"
+        },
+        {
+          "id": "ca_ventura",
+          "name": "Ventura County",
+          "population": 830851,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://www.ventura.org/human-services-agency/in-home-supportive-services-recipients/"
+        },
+        {
+          "id": "ca_san_francisco",
+          "name": "San Francisco County",
+          "population": 826079,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://www.sfhsa.org/services/disability-aging/home-care/home-supportive-services-ihss"
+        },
+        {
+          "id": "ca_san_joaquin",
+          "name": "San Joaquin County",
+          "population": 823815,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://www.sjchsa.org/Aging-Services"
+        },
+        {
+          "id": "ca_san_mateo",
+          "name": "San Mateo County",
+          "population": 743568,
+          "homeCareLinkStatus": "needs_manual_check",
+          "homeCareListedUrl": "https://www.smchealth.org/home-supportive-services"
+        },
+        {
+          "id": "ca_stanislaus",
+          "name": "Stanislaus County",
+          "population": 557719,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://www.csa-stanislaus.com/adult-services/index.html#_ihss"
+        },
+        {
+          "id": "ca_sonoma",
+          "name": "Sonoma County",
+          "population": 486444,
+          "homeCareLinkStatus": "needs_manual_check",
+          "homeCareListedUrl": "https://sonomacounty.gov/health-and-human-services/human-services-x117989"
+        },
+        {
+          "id": "ca_tulare",
+          "name": "Tulare County",
+          "population": 485146,
+          "homeCareLinkStatus": "needs_manual_check",
+          "homeCareListedUrl": "https://tchhsa.org/eng/human-services/in-home-supportive-services-ihss/"
+        },
+        {
+          "id": "ca_solano",
+          "name": "Solano County",
+          "population": 455376,
+          "homeCareLinkStatus": "verified",
+          "homeCareUrl": "https://www.solanocounty.gov/government/health-social-services-hss/older-disabled-adult-services/home-supportive-services"
+        },
+        {
+          "id": "ca_placer",
+          "name": "Placer County",
+          "population": 442081,
+          "homeCareLinkStatus": "needs_manual_check",
+          "homeCareListedUrl": "https://www.placer.ca.gov/2339/In-Home-Supportive-Services-IHSS"
+        }
+      ]
+    },
+    {
+      "id": "NV",
+      "name": "Nevada",
+      "medicaidName": "Nevada Medicaid",
+      "homeCareName": "Personal Care Services",
+      "applyName": "Access Nevada",
+      "applyUrl": "https://accessnevada.nv.gov/public/landing-page",
+      "homeCareListUrl": "https://www.nevadamedicaid.nv.gov/programs/long-term-services-support/personal-care-services/",
+      "populationSource": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+      "checkedOn": "2026-12-22",
+      "counties": [
+        {
+          "id": "nv_clark",
+          "name": "Clark County",
+          "population": 2407226,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_washoe",
+          "name": "Washoe County",
+          "population": 509386,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_lyon",
+          "name": "Lyon County",
+          "population": 65088,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_carson_city",
+          "name": "Carson City",
+          "population": 58571,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_nye",
+          "name": "Nye County",
+          "population": 57336,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_elko",
+          "name": "Elko County",
+          "population": 54815,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_douglas",
+          "name": "Douglas County",
+          "population": 50111,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_churchill",
+          "name": "Churchill County",
+          "population": 25851,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_humboldt",
+          "name": "Humboldt County",
+          "population": 17267,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_white_pine",
+          "name": "White Pine County",
+          "population": 8661,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_pershing",
+          "name": "Pershing County",
+          "population": 6421,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_lander",
+          "name": "Lander County",
+          "population": 5872,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_mineral",
+          "name": "Mineral County",
+          "population": 4407,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_lincoln",
+          "name": "Lincoln County",
+          "population": 4320,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_storey",
+          "name": "Storey County",
+          "population": 4260,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_eureka",
+          "name": "Eureka County",
+          "population": 1867,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "nv_esmeralda",
+          "name": "Esmeralda County",
+          "population": 729,
+          "homeCareLinkStatus": "none"
+        }
+      ]
+    },
+    {
+      "id": "IA",
+      "name": "Iowa",
+      "medicaidName": "Iowa Medicaid",
+      "homeCareName": "Elderly Waiver services",
+      "applyName": "the Iowa HHS Benefits Portal",
+      "applyUrl": "https://hhsservices.iowa.gov/apspssp/ssp.portal",
+      "homeCareListUrl": "https://hhs.iowa.gov/medicaid/services-care/home-and-community-based-services-hcbs",
+      "populationSource": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+      "checkedOn": "2026-12-22",
+      "counties": [
+        {
+          "id": "ia_polk",
+          "name": "Polk County",
+          "population": 516546,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_linn",
+          "name": "Linn County",
+          "population": 232028,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_scott",
+          "name": "Scott County",
+          "population": 175259,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_johnson",
+          "name": "Johnson County",
+          "population": 160044,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_black_hawk",
+          "name": "Black Hawk County",
+          "population": 131532,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_dallas",
+          "name": "Dallas County",
+          "population": 118457,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_woodbury",
+          "name": "Woodbury County",
+          "population": 106649,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_story",
+          "name": "Story County",
+          "population": 101291,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_dubuque",
+          "name": "Dubuque County",
+          "population": 99381,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_pottawattamie",
+          "name": "Pottawattamie County",
+          "population": 92996,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_warren",
+          "name": "Warren County",
+          "population": 57331,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_clinton",
+          "name": "Clinton County",
+          "population": 46002,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_cerro_gordo",
+          "name": "Cerro Gordo County",
+          "population": 42372,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_muscatine",
+          "name": "Muscatine County",
+          "population": 41853,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_marshall",
+          "name": "Marshall County",
+          "population": 39890,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_jasper",
+          "name": "Jasper County",
+          "population": 38153,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_des_moines",
+          "name": "Des Moines County",
+          "population": 38077,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_webster",
+          "name": "Webster County",
+          "population": 36838,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_sioux",
+          "name": "Sioux County",
+          "population": 36774,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ia_wapello",
+          "name": "Wapello County",
+          "population": 35210,
+          "homeCareLinkStatus": "none"
+        }
+      ]
+    },
+    {
+      "id": "NY",
+      "name": "New York",
+      "medicaidName": "New York State Medicaid",
+      "homeCareName": "Medicaid home care",
+      "applyName": "the state benefits site",
+      "applyUrl": "https://www.ny.gov/services/apply-snap",
+      "homeCareListUrl": "https://nyindependentassessor.com/en/home",
+      "populationSource": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+      "checkedOn": "2026-12-22",
+      "counties": [
+        {
+          "id": "ny_kings",
+          "name": "Kings County",
+          "population": 2617631,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_queens",
+          "name": "Queens County",
+          "population": 2316841,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_new_york",
+          "name": "New York County",
+          "population": 1660664,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_suffolk",
+          "name": "Suffolk County",
+          "population": 1535909,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_nassau",
+          "name": "Nassau County",
+          "population": 1392438,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_bronx",
+          "name": "Bronx County",
+          "population": 1384724,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_westchester",
+          "name": "Westchester County",
+          "population": 1006447,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_erie",
+          "name": "Erie County",
+          "population": 950602,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_monroe",
+          "name": "Monroe County",
+          "population": 752202,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_richmond",
+          "name": "Richmond County",
+          "population": 498212,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_onondaga",
+          "name": "Onondaga County",
+          "population": 466584,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_orange",
+          "name": "Orange County",
+          "population": 417669,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_rockland",
+          "name": "Rockland County",
+          "population": 357397,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_albany",
+          "name": "Albany County",
+          "population": 321225,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_dutchess",
+          "name": "Dutchess County",
+          "population": 300708,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_saratoga",
+          "name": "Saratoga County",
+          "population": 241343,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_oneida",
+          "name": "Oneida County",
+          "population": 226392,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_niagara",
+          "name": "Niagara County",
+          "population": 208912,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_broome",
+          "name": "Broome County",
+          "population": 195736,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "ny_ulster",
+          "name": "Ulster County",
+          "population": 183330,
+          "homeCareLinkStatus": "none"
+        }
+      ]
+    },
+    {
+      "id": "PA",
+      "name": "Pennsylvania",
+      "medicaidName": "Medical Assistance (Medicaid)",
+      "homeCareName": "Community HealthChoices",
+      "applyName": "DHS Apply for Benefits",
+      "applyUrl": "https://www.pa.gov/agencies/dhs/programs-services/apply-for-benefits",
+      "homeCareListUrl": "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/independent-enrollment-broker",
+      "populationSource": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+      "checkedOn": "2026-12-22",
+      "counties": [
+        {
+          "id": "pa_philadelphia",
+          "name": "Philadelphia County",
+          "population": 1574281,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_allegheny",
+          "name": "Allegheny County",
+          "population": 1225035,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_montgomery",
+          "name": "Montgomery County",
+          "population": 877643,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_bucks",
+          "name": "Bucks County",
+          "population": 647828,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_delaware",
+          "name": "Delaware County",
+          "population": 580937,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_lancaster",
+          "name": "Lancaster County",
+          "population": 563159,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_chester",
+          "name": "Chester County",
+          "population": 557116,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_york",
+          "name": "York County",
+          "population": 473197,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_berks",
+          "name": "Berks County",
+          "population": 440072,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_lehigh",
+          "name": "Lehigh County",
+          "population": 384383,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_westmoreland",
+          "name": "Westmoreland County",
+          "population": 349324,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_luzerne",
+          "name": "Luzerne County",
+          "population": 332126,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_northampton",
+          "name": "Northampton County",
+          "population": 324411,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_dauphin",
+          "name": "Dauphin County",
+          "population": 293351,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_cumberland",
+          "name": "Cumberland County",
+          "population": 277270,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_erie",
+          "name": "Erie County",
+          "population": 265832,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_lackawanna",
+          "name": "Lackawanna County",
+          "population": 216502,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_washington",
+          "name": "Washington County",
+          "population": 210802,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_butler",
+          "name": "Butler County",
+          "population": 200169,
+          "homeCareLinkStatus": "none"
+        },
+        {
+          "id": "pa_monroe",
+          "name": "Monroe County",
+          "population": 167179,
+          "homeCareLinkStatus": "none"
+        }
+      ]
+    }
+  ]
+}

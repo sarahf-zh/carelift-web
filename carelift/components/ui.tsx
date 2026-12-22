@@ -26,7 +26,7 @@ export function StepHeader({ step }: { step: 1 | 2 | 3 }) {
 export function FictionalBadge() {
   return (
     <p className="mb-4 inline-block rounded-lg border-2 border-dashed border-amber-600 bg-amber-50 px-3 py-1 text-sm font-bold text-amber-900">
-      Fictional example: not a real person and not live AI output
+      Fictional example: not a real person
     </p>
   );
 }
