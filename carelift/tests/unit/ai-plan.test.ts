@@ -108,6 +108,18 @@ describe("applyAiPlan", () => {
     expect(ihssAi.unknownFactors).toContain("A county IHSS assessment decides eligibility and any authorized services.");
   });
 
+  it("statusFromRules: keeps AI order and text, takes status and to-confirm from the rules", () => {
+    const p = { ...demo(), mediCal: "unknown" as const };
+    const items = validateAiPlan({ items: [item("cbas", { status: "more_info_needed", toConfirm: ["Whether she has Medi-Cal"] }), item("ihss", { status: "more_info_needed" })] }, planCandidates(p, CATALOG))!;
+    const after = { ...p, mediCal: "yes" as const, ongoingConditions: "yes" as const };
+    const out = applyAiPlan(buildPlan(after, CATALOG), items, CATALOG, after, { statusFromRules: true });
+    if (out.kind !== "results") throw new Error("expected results");
+    expect(out.matches.map((m) => m.programId)).toEqual(["cbas", "ihss"]);
+    expect(out.matches[0].status).toBe("assessment_required");
+    expect(out.matches[0].unknownFactors).not.toContain("Whether she has Medi-Cal");
+    expect(out.matches[0].why).toContain("may pay for a helper");
+  });
+
   it("plan cache key ignores the Medicaid plan choice only", () => {
     const p = demo();
     expect(planProfileKey({ ...p, plan: "scfhp" })).toBe(planProfileKey(p));

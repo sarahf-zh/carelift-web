@@ -231,8 +231,19 @@ export function guardStatus(proposed: MatchStatus, cand: PlanCandidate): MatchSt
   return proposed;
 }
 
-/** Replace the rule-ranked matches with the AI plan (links, phones and notes stay from the rule match). */
-export function applyAiPlan(plan: Plan, items: AiPlanItem[], catalog: Catalog, profile: Profile): Plan {
+/**
+ * Replace the rule-ranked matches with the AI plan (links, phones and notes stay from the rule match).
+ * With `statusFromRules` (facts changed after the AI call, e.g. a Medicaid plan was picked), the AI's
+ * order, explanation and tip are kept, but status and "still to confirm" come from the rules for the
+ * current facts, so no new AI call is needed.
+ */
+export function applyAiPlan(
+  plan: Plan,
+  items: AiPlanItem[],
+  catalog: Catalog,
+  profile: Profile,
+  opts: { statusFromRules?: boolean } = {},
+): Plan {
   if (plan.kind !== "results") return plan;
   const rules = new Map(
     planCandidates(profile, catalog).map((c) => [c.program.id, c] as const),
@@ -241,10 +252,10 @@ export function applyAiPlan(plan: Plan, items: AiPlanItem[], catalog: Catalog, p
   for (const it of items) {
     const c = rules.get(it.programId);
     if (!c) continue;
-    const toConfirm = [...it.toConfirm, ...c.program.remainingFactors];
+    const toConfirm = opts.statusFromRules ? c.rule.unknownFactors : [...it.toConfirm, ...c.program.remainingFactors];
     matches.push({
       ...c.rule,
-      status: guardStatus(it.status, c),
+      status: opts.statusFromRules ? c.rule.status : guardStatus(it.status, c),
       why: it.why,
       unknownFactors: Array.from(new Set(toConfirm)),
       tip: it.tip,

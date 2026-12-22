@@ -306,6 +306,42 @@ test("inline plan picker on the ECM card reveals the plan's Call button", async 
   await expect(card.getByRole("link", { name: /Call Santa Clara Family Health Plan member services/ })).toHaveAttribute("href", "tel:18002602055");
 });
 
+test("Medicaid 'Not sure' + picking a plan: Medi-Cal becomes yes, AI text kept, no new AI call", async ({ page }) => {
+  const profile = { ...DEMO_PROFILE, state: "unknown", county: "unknown", mediCal: "unknown", financialStrain: "unknown",
+    ongoingConditions: "yes", repeatedHospitalUse: "yes", needs: ["care_coordination", "medical_rides"] };
+  await page.route("**/api/extract", (r) => r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ profile }) }));
+  let planCalls = 0;
+  await page.route("**/api/plan", (r) => {
+    planCalls++;
+    return r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ items: [
+      { programId: "ecm", status: "more_info_needed", why: "Robert's many ER visits and his wife's struggle to coordinate care point to a care manager.", toConfirm: ["Whether he has Medi-Cal"] },
+      { programId: "rides", status: "more_info_needed", why: "Rides to his appointments could ease the load on his wife.", toConfirm: [] },
+    ] }) });
+  });
+  await page.goto("/");
+  await page.getByLabel("What help do you need?").fill("Robert is 76 with several chronic conditions and has visited the emergency room 5 times in 6 months.");
+  await page.getByLabel("I agree to send this description for AI processing.").check();
+  await page.getByRole("button", { name: "Find support" }).click();
+  await page.getByRole("group", { name: /Which state/ }).getByLabel("California", { exact: true }).check();
+  await page.getByLabel(/Which California county/).selectOption("ca_orange");
+  await page.getByRole("group", { name: /currently have Medi-Cal/ }).getByLabel("Not sure", { exact: true }).check();
+  await page.getByRole("button", { name: "See my care plan" }).click();
+  const card = page.locator('ol[aria-label="Recommended programs"] > li').first();
+  await expect(card).toContainText("Care coordination");
+  await expect(card).toContainText("More information needed");
+  await card.getByLabel(/Which Medi-Cal plan do they have/).selectOption("kaiser_permanente");
+  await expect(card).toContainText("Assessment required");
+  await expect(card).not.toContainText("More information needed");
+  await expect(card).not.toContainText("Whether he has Medi-Cal");
+  await expect(card).toContainText("Robert's many ER visits"); // AI explanation kept
+  await expect(card.getByRole("link", { name: /Call Kaiser Permanente member services/ })).toBeVisible();
+  expect(planCalls).toBe(1);
+  // Edit details now shows Medi-Cal = Yes.
+  await page.getByRole("button", { name: "Edit answers" }).click();
+  await page.getByText("Edit details").click();
+  await expect(page.getByLabel("Medi-Cal", { exact: true })).toHaveValue("yes");
+});
+
 // Fake Web Speech API so voice input can be tested without a microphone.
 const FAKE_SPEECH = `
   window.__speech = { started: 0 };

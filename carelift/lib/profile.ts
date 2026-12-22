@@ -100,6 +100,23 @@ export function applyFieldEdit(
   return { answers: a as FieldValues, overrides: o as FieldValues };
 }
 
+/**
+ * Picking a Medicaid health plan on a plan card. Choosing a plan means the person has
+ * Medicaid, so a "Not sure" Medicaid answer becomes "yes" (an explicit "no" is left alone).
+ */
+export function applyPlanPick(
+  answers: FieldValues,
+  overrides: FieldValues,
+  planId: string,
+  current: Profile,
+): { answers: FieldValues; overrides: FieldValues } {
+  let next = applyFieldEdit(answers, overrides, "plan", planId, "override", current);
+  if (current.mediCal === "unknown") {
+    next = applyFieldEdit(next.answers, next.overrides, "mediCal", "yes", "override", current);
+  }
+  return next;
+}
+
 /** Toggle a need as an explicit user correction. */
 export function toggleNeed(edits: NeedEdits, need: Need, on: boolean): NeedEdits {
   const added = edits.added.filter((n) => n !== need);

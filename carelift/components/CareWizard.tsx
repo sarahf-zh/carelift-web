@@ -5,8 +5,9 @@ import { CATALOG } from "@/lib/catalog";
 import { DEMO_CHIPS, DEMO_PROFILE, DEMO_STORY } from "@/lib/demo";
 import { applyAiPlan, planProfileKey, PlanResponseSchema, type AiPlanItem } from "@/lib/ai-plan";
 import { buildPlan } from "@/lib/match";
-import { applyFieldEdit, mergeProfile, toggleNeed, type FieldValues, type NeedEdits } from "@/lib/profile";
+import { applyFieldEdit, applyPlanPick, mergeProfile, toggleNeed, type FieldValues, type NeedEdits } from "@/lib/profile";
 import { getQuestions } from "@/lib/questions";
+import { medicaidName } from "@/lib/regions";
 import { containsLikelySSN, mentionsImmediateDanger } from "@/lib/safety";
 import {
   ExtractResponseSchema,
@@ -55,7 +56,7 @@ export default function CareWizard() {
   const [emergency, setEmergency] = useState(false);
   const [announce, setAnnounce] = useState("");
   /** Second AI call result, keyed to the profile it was computed for. */
-  const [aiPlan, setAiPlan] = useState<{ key: string; items: AiPlanItem[] } | null>(null);
+  const [aiPlan, setAiPlan] = useState<{ key: string; items: AiPlanItem[]; statusFromRules?: boolean } | null>(null);
   /** True when the AI planning step failed and the plan shows rule-engine ranking instead. */
   const [planFallback, setPlanFallback] = useState(false);
 
@@ -74,7 +75,7 @@ export default function CareWizard() {
   const plan = useMemo(
     () =>
       (mode === "ai" || mode === "demo") && aiPlan && aiPlan.key === planProfileKey(profile)
-        ? applyAiPlan(rulePlan, aiPlan.items, CATALOG, profile)
+        ? applyAiPlan(rulePlan, aiPlan.items, CATALOG, profile, { statusFromRules: aiPlan.statusFromRules })
         : rulePlan,
     [mode, aiPlan, profile, rulePlan],
   );
@@ -310,6 +311,24 @@ export default function CareWizard() {
     );
   };
 
+  /** Picking a Medicaid plan on a card: "Not sure" Medicaid becomes "yes"; no new AI call. */
+  const pickPlan = (planId: string) => {
+    const next = applyPlanPick(answers, overrides, planId, profile);
+    const nextProfile = mergeProfile({ aiProfile, chips, answers: next.answers, overrides: next.overrides, needEdits });
+    const prevKey = planProfileKey(profile);
+    const nextKey = planProfileKey(nextProfile);
+    // Keep the AI's order and explanation; status and "still to confirm" follow the updated facts.
+    setAiPlan((cur) =>
+      cur && cur.key === prevKey && nextKey !== prevKey ? { ...cur, key: nextKey, statusFromRules: true } : cur,
+    );
+    setAnswers(next.answers);
+    setOverrides(next.overrides);
+    if (nextProfile.mediCal !== profile.mediCal) {
+      const mn = medicaidName(nextProfile.state);
+      setAnnounce(`Plan updated: they have a ${mn} plan, so ${mn} is no longer listed as unknown.`);
+    }
+  };
+
   const setNeed = (need: Need, on: boolean) => {
     const nextEdits = toggleNeed(needEdits, need, on);
     setNeedEdits(nextEdits);
@@ -367,7 +386,7 @@ export default function CareWizard() {
           planFallback={mode !== "manual" && planFallback && plan.kind === "results" && plan.rankedBy !== "ai"}
           onEdit={() => setStage("review")}
           onReset={reset}
-          onPlanPick={(planId) => setField("plan", planId, "override")}
+          onPlanPick={pickPlan}
         />
       )}
     </>

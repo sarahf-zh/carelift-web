@@ -110,6 +110,28 @@ describe("getQuestions", () => {
   });
 });
 
+describe("picking a Medicaid plan on a card", async () => {
+  const { applyPlanPick } = await import("@/lib/profile");
+  const base = (mediCal: "yes" | "no" | "unknown"): Profile => ({ ...UNKNOWN_PROFILE, state: "CA", county: "ca_orange", mediCal, needs: ["care_coordination"] });
+  const merge = (ai: Profile, e: { answers: Record<string, string>; overrides: Record<string, string> }) =>
+    mergeProfile({ aiProfile: ai, chips: [], answers: e.answers, overrides: e.overrides, needEdits: NO_EDITS });
+
+  it("'Not sure' Medicaid becomes yes and the plan is set", () => {
+    const ai = base("unknown");
+    expect(merge(ai, applyPlanPick({ mediCal: "unknown" }, {}, "kaiser_permanente", ai))).toMatchObject({ mediCal: "yes", plan: "kaiser_permanente" });
+  });
+
+  it("an explicit 'no' is never changed", () => {
+    const ai = base("no");
+    expect(merge(ai, applyPlanPick({}, {}, "kaiser_permanente", ai)).mediCal).toBe("no");
+  });
+
+  it("'yes' stays yes", () => {
+    const ai = base("yes");
+    expect(merge(ai, applyPlanPick({}, {}, "caloptima", ai))).toMatchObject({ mediCal: "yes", plan: "caloptima" });
+  });
+});
+
 describe("state/county edits (most recent wins)", async () => {
   const { applyFieldEdit } = await import("@/lib/profile");
   const ai: Profile = { ...UNKNOWN_PROFILE, state: "CA", county: "ca_santa_clara", needs: ["personal_care"] };
