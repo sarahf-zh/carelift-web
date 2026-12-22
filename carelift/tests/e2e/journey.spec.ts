@@ -83,7 +83,10 @@ test("fictional demo: review, answer, plan, edit coverage, copy, reset", async (
   await page.getByText("Edit details").click();
   await page.getByLabel("Medi-Cal", { exact: true }).selectOption("no");
   await page.getByRole("button", { name: "See my care plan" }).click();
-  await expect(page.getByRole("heading", { name: "No current program match" })).toBeVisible();
+  // Medicaid "No": Medicaid programs move to "If things change"; applying is the first step.
+  await expect(page.getByRole("heading", { name: "No current program match" })).toHaveCount(0);
+  await expect(page.locator('ol[aria-label="Recommended programs"] > li').first()).toContainText("Apply for Medi-Cal");
+  await expect(page.getByRole("link", { name: /Apply on BenefitsCal/ }).first()).toHaveAttribute("href", "https://benefitscal.com/");
   await expect(page.getByRole("heading", { name: "If things change" })).toBeVisible();
 
   // Start over clears everything.
@@ -198,7 +201,10 @@ test("AI unavailable: readable fallback, preserved text, manual path", async ({ 
   await page.getByRole("group", { name: /currently have Medi-Cal/ }).getByLabel("No", { exact: true }).check();
   await page.getByRole("button", { name: "See my care plan" }).click();
   await expect(page.getByText("Based on your answers.")).toBeVisible();
-  await expect(page.getByRole("heading", { name: "No current program match" })).toBeVisible();
+  // Medicaid "No": Medicaid programs move to "If things change"; applying is the first step.
+  await expect(page.getByRole("heading", { name: "No current program match" })).toHaveCount(0);
+  await expect(page.locator('ol[aria-label="Recommended programs"] > li').first()).toContainText("Apply for Medi-Cal");
+  await expect(page.getByRole("link", { name: /Apply on BenefitsCal/ }).first()).toHaveAttribute("href", "https://benefitscal.com/");
   await expect(page.getByText(/If they enroll in Medi-Cal later/)).toBeVisible();
 });
 

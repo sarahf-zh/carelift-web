@@ -748,6 +748,141 @@
       "state": "PA",
       "kind": "medicare_savings",
       "requiresMedicaid": false
+    },
+    {
+      "id": "ca_medicaid_apply",
+      "name": "Medi-Cal application (BenefitsCal)",
+      "title": "Apply for Medi-Cal",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "medical_rides",
+        "care_coordination",
+        "housing_or_home_support"
+      ],
+      "benefitDescription": "Many of the services you need, like help at home, daytime health care and rides to appointments, are Medi-Cal benefits. Applying for Medi-Cal is the first step to them.",
+      "actionLabel": "Apply on BenefitsCal",
+      "actionText": "Apply for Medi-Cal on BenefitsCal or by calling your county social services office. Once enrolled, ask about the services listed under \"If things change\".",
+      "actionUrl": "https://benefitscal.com/",
+      "sourceUrl": "https://benefitscal.com/",
+      "verifiedOn": "2026-12-19",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Income, resources and other rules are checked by the county or state; this is not an eligibility decision."
+      ],
+      "pathType": "direct",
+      "state": "CA",
+      "kind": "medicaid_apply",
+      "requiresMedicaid": false
+    },
+    {
+      "id": "nv_medicaid_apply",
+      "name": "Nevada Medicaid application (Access Nevada)",
+      "title": "Apply for Nevada Medicaid",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "medical_rides",
+        "care_coordination",
+        "housing_or_home_support"
+      ],
+      "benefitDescription": "Many of the services you need, like help at home, daytime health care and rides to appointments, are Nevada Medicaid benefits. Applying for Medicaid is the first step to them.",
+      "actionLabel": "Apply on Access Nevada",
+      "actionText": "Apply for Nevada Medicaid on Access Nevada or by calling your local Division of Welfare and Supportive Services office. Once enrolled, ask about the services listed under \"If things change\".",
+      "actionUrl": "https://accessnevada.nv.gov/public/landing-page",
+      "sourceUrl": "https://accessnevada.nv.gov/public/landing-page",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Income, resources and other rules are checked by the county or state; this is not an eligibility decision."
+      ],
+      "pathType": "direct",
+      "state": "NV",
+      "kind": "medicaid_apply",
+      "requiresMedicaid": false
+    },
+    {
+      "id": "ia_medicaid_apply",
+      "name": "Iowa Medicaid application (Iowa HHS)",
+      "title": "Apply for Iowa Medicaid",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "medical_rides",
+        "care_coordination",
+        "housing_or_home_support"
+      ],
+      "benefitDescription": "Many of the services you need, like help at home, daytime health care and rides to appointments, are Iowa Medicaid benefits. Applying for Medicaid is the first step to them.",
+      "actionLabel": "How to apply for Iowa Medicaid",
+      "actionText": "Apply for Iowa Medicaid online through Iowa HHS or by calling your local Iowa HHS office. Once enrolled, ask about the services listed under \"If things change\".",
+      "actionUrl": "https://hhs.iowa.gov/medicaid/apply-medicaid",
+      "sourceUrl": "https://hhs.iowa.gov/medicaid/apply-medicaid",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Income, resources and other rules are checked by the county or state; this is not an eligibility decision."
+      ],
+      "pathType": "direct",
+      "state": "IA",
+      "kind": "medicaid_apply",
+      "requiresMedicaid": false
+    },
+    {
+      "id": "ny_medicaid_apply",
+      "name": "New York State Medicaid application",
+      "title": "Apply for New York State Medicaid",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "medical_rides",
+        "care_coordination",
+        "housing_or_home_support"
+      ],
+      "benefitDescription": "Many of the services you need, like help at home, daytime health care and rides to appointments, are New York State Medicaid benefits. Applying for Medicaid is the first step to them.",
+      "actionLabel": "NY State of Health (under 65)",
+      "actionText": "If they are 65 or older or have Medicare, apply through the local Department of Social Services (in New York City, HRA). If they are under 65, apply on NY State of Health. Once enrolled, ask about the services listed under \"If things change\".",
+      "actionUrl": "https://nystateofhealth.ny.gov/",
+      "sourceUrl": "https://nystateofhealth.ny.gov/",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Income, resources and other rules are checked by the county or state; this is not an eligibility decision."
+      ],
+      "pathType": "direct",
+      "state": "NY",
+      "kind": "medicaid_apply",
+      "requiresMedicaid": false
+    },
+    {
+      "id": "pa_medicaid_apply",
+      "name": "Medical Assistance (Medicaid) application",
+      "title": "Apply for Medical Assistance",
+      "needs": [
+        "personal_care",
+        "meal_prep",
+        "daytime_support",
+        "medical_rides",
+        "care_coordination",
+        "housing_or_home_support"
+      ],
+      "benefitDescription": "Many of the services you need, like help at home, daytime health care and rides to appointments, are Medical Assistance (Medicaid) benefits. Applying is the first step to them.",
+      "actionLabel": "Apply for benefits (PA DHS)",
+      "actionText": "Apply for Medical Assistance online through PA DHS or by calling your County Assistance Office. Once enrolled, ask about the services listed under \"If things change\".",
+      "actionUrl": "https://www.pa.gov/agencies/dhs/programs-services/apply-for-benefits",
+      "sourceUrl": "https://www.pa.gov/agencies/dhs/resources/aging-physical-disabilities/medicaid-older-people-and-people-with-disabilities",
+      "verifiedOn": "2026-12-22",
+      "reviewStatus": "verified",
+      "remainingFactors": [
+        "Income, resources and other rules are checked by the county or state; this is not an eligibility decision."
+      ],
+      "pathType": "direct",
+      "state": "PA",
+      "kind": "medicaid_apply",
+      "requiresMedicaid": false
     }
   ],
   "referrals": [

@@ -103,3 +103,33 @@ describe("home-care Call button always matches the next step", () => {
     expect(match(at("ia_polk", { state: "IA", needs: ["personal_care"], mediCal: "yes", living: "home" }), CATALOG)[0].action.phoneLabel).toMatch(/Polk/);
   });
 });
+
+describe("Medicaid 'No': apply for Medicaid as the first step", () => {
+  it.each([
+    ["ca_alameda", "CA", "ca_medicaid_apply", "888-999-4772"],
+    ["nv_clark", "NV", "nv_medicaid_apply", undefined],
+    ["ia_polk", "IA", "ia_medicaid_apply", undefined],
+    ["ny_kings", "NY", "ny_medicaid_apply", "1-888-692-6116"],
+    ["pa_allegheny", "PA", "pa_medicaid_apply", "412-565-2146"],
+  ])("%s: Start here = apply, with the county social services line", (county, state, id, phone) => {
+    const plan = buildPlan(at(county, { state, needs: ["personal_care", "medical_rides"], mediCal: "no", living: "home" }), CATALOG);
+    if (plan.kind !== "results") throw new Error("expected results");
+    expect(plan.matches[0].programId).toBe(id);
+    expect(plan.matches.every((m) => !CATALOG.programs.find((p) => p.id === m.programId)!.requiresMedicaid)).toBe(true);
+    if (phone) expect(plan.matches[0].action.phone).toBe(phone);
+    else expect(plan.matches[0].action.phoneLabel).toMatch(/Call /);
+    expect(plan.conditional.length).toBeGreaterThan(0);
+  });
+
+  it("is never shown when Medicaid is yes or not sure", () => {
+    for (const mediCal of ["yes", "unknown"] as const) {
+      const ids = match(at("ca_alameda", { state: "CA", needs: ["personal_care"], mediCal, living: "home" }), CATALOG).map((m) => m.programId);
+      expect(ids).not.toContain("ca_medicaid_apply");
+    }
+  });
+
+  it("food-only needs don't trigger it", () => {
+    const ids = match(at("ca_alameda", { state: "CA", needs: ["food_cost"], mediCal: "no" }), CATALOG).map((m) => m.programId);
+    expect(ids).toEqual(["calfresh"]);
+  });
+});

@@ -32,9 +32,9 @@ describe("planCandidates", () => {
     expect(planCandidates(demo(), CATALOG).map((c) => c.program.id)).toEqual(["ihss", "cbas"]);
   });
 
-  it("hard gates stay deterministic: known Medicaid 'no' removes Medicaid programs", () => {
+  it("hard gates stay deterministic: known Medicaid 'no' removes Medicaid programs (only 'apply' remains)", () => {
     const p = { ...demo(), mediCal: "no" as const };
-    expect(planCandidates(p, CATALOG)).toEqual([]);
+    expect(planCandidates(p, CATALOG).map((c) => c.program.id)).toEqual(["ca_medicaid_apply"]);
   });
 
   it("lists facts still unknown for a program", () => {

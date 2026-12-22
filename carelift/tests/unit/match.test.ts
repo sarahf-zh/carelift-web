@@ -56,9 +56,10 @@ describe("spec section 12 scenarios", () => {
     expect(avenidas(sc({ ...base, plan: "scfhp" }))).toHaveLength(1);
   });
 
-  it("medical rides, no Medi-Cal: no current match, conditional guidance", () => {
+  it("medical rides, no Medi-Cal: no ride match; apply for Medi-Cal first; conditional guidance", () => {
     const e = evaluate(sc({ needs: ["medical_rides"], mediCal: "no" }), CATALOG);
-    expect(e.matches).toHaveLength(0);
+    expect(e.matches.map((m) => m.programId)).toEqual(["ca_medicaid_apply"]);
+    expect(e.matches[0].status).toBe("more_info_needed");
     expect(e.conditional).toHaveLength(1);
     expect(e.conditional[0].text).toMatch(/If they enroll in Medi-Cal later/);
   });
@@ -132,7 +133,7 @@ describe("spec section 12 scenarios", () => {
     expect(match(p, CATALOG)[0].programId).toBe("ihss");
     const edited = { ...p, mediCal: "no" as const };
     const e = evaluate(edited, CATALOG);
-    expect(e.matches).toHaveLength(0);
+    expect(e.matches.map((m) => m.programId)).toEqual(["ca_medicaid_apply"]);
     expect(e.conditional.map((c) => c.programId).sort()).toEqual(["cbas", "ihss"]);
   });
 });

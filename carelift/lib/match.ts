@@ -285,6 +285,18 @@ function screen(program: Program, p: Profile, catalog: Catalog): Screen {
       };
     }
 
+    case "medicaid_apply": {
+      // Only when they don't have Medicaid today: applying is the first step to the Medicaid programs.
+      if (p.mediCal !== "no") return { kind: "suppressed" };
+      return {
+        kind: "candidate",
+        status: "more_info_needed",
+        support: 1,
+        unknown: [],
+        facts: [`doesn't have ${mn} right now`],
+      };
+    }
+
     case "medicare_savings": {
       if (p.medicare === "no") return { kind: "suppressed" };
       if (p.medicare === "unknown") {
@@ -311,7 +323,9 @@ function capitalize(s: string): string {
 function actionFor(program: Program, p: Profile): MatchAction {
   if (program.kind === "home_care") return homeCareAction(p, program);
   if (program.pathType === "plan_assessment") return planAction(program, p);
-  if (program.kind === "food" || program.kind === "medicare_savings") return countyOfficeAction(program, p);
+  if (program.kind === "food" || program.kind === "medicare_savings" || program.kind === "medicaid_apply") {
+    return countyOfficeAction(program, p);
+  }
   return { label: program.actionLabel, url: program.actionUrl, phone: program.phone };
 }
 

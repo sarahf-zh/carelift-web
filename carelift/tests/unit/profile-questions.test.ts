@@ -27,7 +27,7 @@ describe("ProfileSchema", () => {
 describe("catalog", () => {
   it("keeps California's seven programs and gives every program official https URLs", () => {
     expect(CATALOG.programs.filter((p) => p.state === "CA").map((p) => p.id).sort()).toEqual(
-      ["calfresh", "cbas", "ecm", "ihss", "msp", "rides", "supports"],
+      ["ca_medicaid_apply", "calfresh", "cbas", "ecm", "ihss", "msp", "rides", "supports"],
     );
     for (const p of CATALOG.programs) {
       expect(p.actionUrl).toMatch(/^https:\/\//);

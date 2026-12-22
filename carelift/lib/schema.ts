@@ -109,7 +109,17 @@ export const ProgramSchema = z.strictObject({
   /** State the program belongs to (e.g. "CA"). */
   state: z.string().regex(/^[A-Z]{2}$/),
   /** Screening rule family shared across states. */
-  kind: z.enum(["home_care", "adult_day", "care_coordination", "rides", "home_supports", "food", "medicare_savings"]),
+  kind: z.enum([
+    "home_care",
+    "adult_day",
+    "care_coordination",
+    "rides",
+    "home_supports",
+    "food",
+    "medicare_savings",
+    /** Shown only when Medicaid is a known "no": the first step to the Medicaid programs. */
+    "medicaid_apply",
+  ]),
   requiresMedicaid: z.boolean(),
   benefitDescription: z.string().min(1),
   actionLabel: z.string().min(1),
