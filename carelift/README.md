@@ -28,9 +28,6 @@ up to three programs from candidates that a **deterministic rule engine** select
 catalog of official programs. The AI never adds programs, links, phone numbers or eligibility
 promises, and if it isn't available the rule engine ranks the plan on its own.
 
-<div align="center">
-  <img src="images/Main_UI1.png" alt="CareLift AI Main UI" width="280">
-</div>
 
 ### 💡 The Inspiration & The Problem
 Families caring for an aging parent often don't know which public programs exist, which ones
@@ -102,9 +99,6 @@ county means adding verified data (programs, county contacts, Medicaid plans), n
    guardrails (hard eligibility gates, phone and link lookup by id, rule fallback).
 
 ### ⚙️ Technical Challenges & Architecture
-<div align="center">
-  <img src="images/TechStack.png" alt="CareLift AI architecture diagram" width="420">
-</div>
 
 #### The Challenge: Using AI Without Letting It Make Things Up
 Benefits guidance has to be trustworthy. A chatbot that invents a program, a phone number, or an
