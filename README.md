@@ -15,15 +15,18 @@
 
 ### 📖 Overview
 **CareLift AI** is a mobile-first web app that helps unpaid family caregivers (and older adults
-navigating their own care) find affordable care programs in **California**. A caregiver describes
+navigating their own care) find affordable care programs in **5 states: California, Nevada, Iowa,
+New York and Pennsylvania** (the 20 most populous counties in each; all 17 in Nevada). A caregiver describes
 the situation in plain language, answers **at most three** targeted questions, and gets **up to
 three** relevant programs, each with a plain-language reason, the factors still to confirm, and
 one verified next step. The plan can be copied or printed for a social worker. No account is
 needed and nothing is saved.
 
-The app uses **Google's Gemini API** only to *read* the description into a strict, validated
-profile. Every recommendation comes from a **deterministic rule engine** over a curated catalog
-of official programs, so the AI never invents programs, links, or eligibility promises.
+The app uses AI in two guarded steps: first to *read* the description into a
+strict, validated profile, then, after the family confirms the facts, to *choose, order and explain*
+up to three programs from candidates that a **deterministic rule engine** selects from a curated
+catalog of official programs. The AI never adds programs, links, phone numbers or eligibility
+promises, and if it isn't available the rule engine ranks the plan on its own.
 
 <div align="center">
   <img src="carelift/images/Main_UI1.png" alt="CareLift AI Main UI" width="280">
@@ -60,10 +63,13 @@ Up to three program cards, with the first marked **"Start here"**.
 * **Human help:** local referrals (e.g. Area Agency on Aging; Avenidas in Santa Clara County).
 * **Share safely:** "Copy care plan" and "Print / save PDF" leave out the original story.
 
-#### 4. Statewide Coverage (All 58 California Counties)
-Seven statewide programs: IHSS, CBAS, Medi-Cal ECM, Medi-Cal transportation, Community Supports,
-CalFresh, and Medicare Savings Programs. County-specific IHSS links come from the official CDSS
-county list. Users outside California get a clear notice plus the national Eldercare Locator.
+#### 4. Five States, 97 Counties
+A state picker and a county list cover the 20 most populous counties in **California, Nevada, Iowa,
+New York and Pennsylvania** (all 17 in Nevada). Each state has its own official programs (32 in total: in-home care, adult day
+health, care coordination, Medicaid rides, food assistance, Medicare Savings Programs, and more),
+its own Medicaid name, county social services and aging-office phone numbers, and its Medicaid
+health plans with member services numbers. Users elsewhere get a clear notice plus the national
+Eldercare Locator.
 
 #### 5. Safety & Accessibility
 * **Not an emergency service:** explicit danger keywords interrupt the flow with a "call 911" notice.
@@ -80,17 +86,17 @@ eligibility promise could do real harm. The AI also has to cope with messy, emot
 real-world descriptions.
 
 #### The Solution: Narrow AI + Deterministic Rules
-1. **Extraction only:** Gemini returns a strict JSON profile (age group, county, coverage, needs, …) using **structured output** with a JSON schema generated from shared **Zod** schemas. Missing facts stay `unknown`; the story is treated as untrusted data (prompt-injection resistant).
+1. **Extraction only:** AI returns a strict JSON profile (age group, county, coverage, needs, …) using **structured output** with a JSON schema generated from shared **Zod** schemas. Missing facts stay `unknown`; the story is treated as untrusted data (prompt-injection resistant).
 2. **Server-side validation:** a single Next.js route enforces consent, JSON-only input, an 8 KB body limit, origin checks, SSN rejection, and `no-store`. It then re-validates the model output, and anything invalid becomes a friendly fallback.
 3. **Explainable rule engine:** matching, screening gates, and ranking run in the browser as pure TypeScript (`Score = 0.5·Needs + 0.3·Support + 0.2·Action`, never shown to users). Text comes from fixed templates and catalog strings only.
 
 #### Tech Stack
 * **Frontend:** **Next.js 16 (App Router)**, **React 19**, and **TypeScript**.
 * **Styling:** **Tailwind CSS 4** with **Lucide** icons.
-* **AI Core:** **Google Gemini API** via `@google/genai` (structured JSON output, `v1beta`).
+* **AI Core:** **An LLM with RAG** connected to specially curated datasets.
 * **Validation:** **Zod** schemas shared by browser and server.
-* **Data:** versioned JSON catalogs (`data/programs.json`, `data/counties.json`, `data/plans.json`).
-* **Testing:** **Vitest** (92 unit tests) and **Playwright** (13 end-to-end journeys).
+* **Data:** versioned JSON catalogs (`data/regions.json`, `data/programs.json`, `data/plans.json`, `data/contacts.json`).
+* **Testing:** **Vitest** (126 unit tests) and **Playwright** (20 end-to-end journeys).
 
 ### 📺 Demo
 A video walkthrough link will go here. Meanwhile, try it locally with **"Try a fictional

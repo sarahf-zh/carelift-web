@@ -3,7 +3,7 @@
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CareLift AI turns a family caregiver's everyday words into a clear, personalized plan for affordable care in California.">
+    <meta name="description" content="CareLift AI turns a family caregiver's everyday words into a clear, personalized plan for affordable care in California, Nevada, Iowa, New York and Pennsylvania.">
     <meta name="google-site-verification" content="GytDPfbsCzCpL17lw1U30fGpdQcAy_m0-UdVGUIb__E" />
     <title>Welcome To CareLift AI!</title>
 
@@ -186,7 +186,7 @@
         .flex-col-img { flex: 1; text-align: center; }
 
         .tech-stack-img {
-            max-width: 70%;
+            max-width: 55%;
             height: auto;
             margin-top: 30px;
             border-radius: 12px;
@@ -210,6 +210,11 @@
             border: 4px solid var(--border-light);
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
         }
+
+        /* --- COVERAGE TABLE --- */
+        .coverage-table { width: 100%; border-collapse: collapse; margin: 10px 0 20px; color: var(--text-gray); }
+        .coverage-table th, .coverage-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border-light); }
+        .coverage-table th { color: var(--text-dark); background: #eef4f3; }
 
         /* --- AT-A-GLANCE BOXES --- */
         .stat-box {
@@ -331,13 +336,13 @@
 
         <section id="welcome" class="card">
             <h2>Welcome to CareLift AI!</h2>
-            <p><b>Affordable care exists. CareLift lifts the barrier to reach it.</b> CareLift AI is a mobile-first web app that helps unpaid family caregivers, and older adults navigating their own care, find affordable care programs in <b>California</b>. A caregiver describes the situation in plain language, answers <b>at most three</b> targeted questions, and gets <b>up to three</b> relevant programs. Each comes with a plain-language reason, the factors still to confirm, and one verified next step. The plan can be copied or printed for a social worker. No account is needed and nothing is saved.</p>
+            <p><b>Affordable care exists. CareLift lifts the barrier to reach it.</b> CareLift AI is a mobile-first web app that helps unpaid family caregivers, and older adults navigating their own care, find affordable care programs in <b>5 states: California, Nevada, Iowa, New York and Pennsylvania</b>. A caregiver describes the situation in plain language, answers <b>at most three</b> targeted questions, and gets <b>up to three</b> relevant programs. Each comes with a plain-language reason, the factors still to confirm, and one verified next step. The plan can be copied or printed for a social worker. No account is needed and nothing is saved.</p>
         </section>
 
         <section id="about" class="card" style="border-left: 5px solid var(--accent-blue);">
             <div class="flex-row flex-start">
                 <div>
-                    <img src="https://raw.githubusercontent.com/sarahf-zh/carelift-web/main/carelift/images/SarahZhou_profile.jpg" alt="Sarah Zhou" class="profile-pic">
+                    <img src="https://raw.githubusercontent.com/sarahf-zh/ct-webapp/main/carelift/images/SarahZhou_profile.jpg" alt="Sarah Zhou" class="profile-pic">
                 </div>
                 <div class="flex-col-text">
                     <h3>About the Author</h3>
@@ -365,7 +370,7 @@
             <h2>The Solution</h2>
             <div class="flex-row flex-start">
                 <div class="flex-col-text">
-                    <p>CareLift uses <b>Google's Gemini API</b> only to <i>read</i> the caregiver's description into a strict, validated profile. Every recommendation then comes from a <b>deterministic rule engine</b> over a curated catalog of official programs, so the AI never invents programs, links, or eligibility promises.</p>
+                    <p>CareLift uses <b>AI</b> in two guarded steps: it <i>reads</i> the caregiver's description into a strict, validated profile, then, after the family confirms the facts, it <i>chooses and explains</i> up to three programs from candidates picked by a <b>deterministic rule engine</b> from a curated catalog of official programs. The AI never adds programs, links, phone numbers, or eligibility promises.</p>
                     <p>Three short screens are designed to reach a useful plan in under two minutes: <b>Tell us</b> → <b>Confirm</b> → <b>Your care plan</b>.</p>
                 </div>
                 <div class="flex-col-img">
@@ -376,12 +381,12 @@
             <h3>At a Glance</h3>
             <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 10px;" class="stats-container">
                 <div class="stat-box">
-                    <span class="stat-number">58</span>
-                    <span class="stat-label"><b>California counties covered</b></span>
+                    <span class="stat-number">5</span>
+                    <span class="stat-label"><b>States, 97 counties covered</b></span>
                 </div>
                 <div class="stat-box">
-                    <span class="stat-number">7</span>
-                    <span class="stat-label"><b>Statewide care programs</b></span>
+                    <span class="stat-number">32</span>
+                    <span class="stat-label"><b>Official care programs</b></span>
                 </div>
                 <div class="stat-box">
                     <span class="stat-number">≤ 3</span>
@@ -419,9 +424,9 @@
                 <div class="feature-item" style="border-left: 4px solid var(--color-state-purple);">
                     <h4>
                         <span class="icon-box bg-purple">🗺️</span>
-                        Statewide Coverage
+                        Five States, 97 Counties
                     </h4>
-                    <p>Seven statewide programs: IHSS, CBAS, Medi-Cal ECM, Medi-Cal transportation, Community Supports, CalFresh, and Medicare Savings Programs. County IHSS links come from the official CDSS county list; users outside California get the national <b>Eldercare Locator</b>.</p>
+                    <p>A state picker and county list cover the 20 most populous counties in <b>California, Nevada, Iowa, New York and Pennsylvania</b> (all 17 in Nevada), each with its own official programs, Medicaid plans, and county phone numbers. Everyone else gets the national <b>Eldercare Locator</b>.</p>
                 </div>
             </div>
 
@@ -440,7 +445,7 @@
                         <span class="icon-box bg-pink">📞</span>
                         One-Tap Calls &amp; Local Help
                     </h4>
-                    <p>Picking a Medi-Cal plan adds a <b>Call member services</b> button with the number listed by the state. Every California county also gets the Area Agency on Aging line (800-510-2020), with Avenidas in Santa Clara County.</p>
+                    <p>Picking a Medicaid plan adds a <b>Call member services</b> button with the number listed by the state. Every covered county also gets its local aging office or social services line, from official state lists.</p>
                 </div>
                 <div class="feature-item" style="border-left: 4px solid var(--color-safety-red);">
                     <h4>
@@ -459,22 +464,40 @@
             </div>
         </section>
 
+        <section id="coverage" class="card">
+            <h2>Coverage &amp; Path to Expansion</h2>
+            <p>CareLift covers <b>5 states and 97 counties</b>, the 20 most populous counties in each state (all 17 in Nevada), ranked by U.S. Census 2025 population estimates.</p>
+            <table class="coverage-table">
+                <thead><tr><th>State</th><th>Counties</th><th>Medicaid program</th></tr></thead>
+                <tbody>
+                    <tr><td>California</td><td>20</td><td>Medi-Cal</td></tr>
+                    <tr><td>Nevada</td><td>17 (all)</td><td>Nevada Medicaid</td></tr>
+                    <tr><td>Iowa</td><td>20</td><td>Iowa Medicaid</td></tr>
+                    <tr><td>New York</td><td>20</td><td>New York State Medicaid</td></tr>
+                    <tr><td>Pennsylvania</td><td>20</td><td>Medical Assistance (Medicaid)</td></tr>
+                </tbody>
+            </table>
+            <p><b>How expansion works today:</b> the matching engine is data-driven. Rules are written per <i>program kind</i> (home care, adult day, rides, food help, …), not per state, so adding a state or county means adding verified data, not new code.</p>
+            <p> Our retrieval (RAG) index over approved program information. AI proposes candidates only from verified records in the person's region, while the matching engine keeps its guardrails.</p>
+        </section>
+
         <section id="technology" class="card">
             <h2>Technical Architecture</h2>
-            <p>CareLift is a single Next.js app. Gemini is used only to <i>read</i> the description; everything the user sees comes from fixed rules and a reviewed catalog.</p>
+            <p>CareLift is a single Next.js app with two AI calls. Programs, links, and phone numbers always come from a reviewed catalog; the AI only reads the story and explains the choices.</p>
             <ol>
-                <li><b>Extraction:</b> one server route (<code>POST /api/extract</code>) sends the story, with consent, to <b>Gemini</b>, which returns a strict JSON profile (structured output from shared <b>Zod</b> schemas). The route validates input and output; anything invalid becomes a friendly fallback.</li>
-                <li><b>Matching:</b> a deterministic rule engine in the browser screens and ranks programs from versioned JSON catalogs, so no program, link, or phone number is ever invented by AI.</li>
-                <li><b>Plan:</b> results render from fixed templates with official links; nothing is stored.</li>
+                <li><b>Extraction:</b> one AI call (<code>POST /api/extract</code>) sends the story, with consent, to <b>AI</b>, which returns a strict JSON profile (structured output from shared <b>Zod</b> schemas). The route validates input and output; anything invalid becomes a friendly fallback.</li>
+                <li><b>Candidates:</b> a deterministic rule engine picks programs for the person's state and county from versioned JSON catalogs and removes ones a known "no" rules out.</li>
+                <li><b>AI planning:</b> a second AI call (<code>POST /api/plan</code>) chooses up to three candidates, order them, and write a personal explanation. The server rejects anything outside the candidates, links, phone numbers, or eligibility promises; if the step fails, the rule engine ranks the plan.</li>
+                <li><b>Plan:</b> cards show the AI explanation with official links and phone numbers from the data files; nothing is stored.</li>
             </ol>
 
             <h3 id="tech-stack">Tech Stack</h3>
             <ul>
                 <li><b>Frontend:</b> <b>Next.js 16 (App Router)</b>, <b>React 19</b>, and <b>TypeScript</b>.</li>
                 <li><b>Styling:</b> <b>Tailwind CSS 4</b> with <b>Lucide</b> icons.</li>
-                <li><b>AI Core:</b> <b>Google Gemini API</b> via <code>@google/genai</code>.</li>
+                <li><b>AI Core:</b> <b>LLM with RAG</b> connected to specially curated datasets.</li>
                 <li><b>Validation:</b> <b>Zod</b> schemas shared by browser and server.</li>
-                <li><b>Data:</b> versioned JSON catalogs (programs, 58 counties, Medi-Cal plans).</li>
+                <li><b>Data:</b> versioned JSON catalogs (5 states, 97 counties, programs, Medicaid plans, county contacts).</li>
                 <li><b>Testing:</b> <b>Vitest</b> and <b>Playwright</b>.</li>
             </ul>
 
