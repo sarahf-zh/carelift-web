@@ -387,7 +387,7 @@
                     <span class="stat-label"><b>States, 97 counties covered</b></span>
                 </div>
                 <div class="stat-box">
-                    <span class="stat-number">32</span>
+                    <span class="stat-number">37</span>
                     <span class="stat-label"><b>Official care programs</b></span>
                 </div>
                 <div class="stat-box">
@@ -480,16 +480,16 @@
                 </tbody>
             </table>
             <p><b>How expansion works today:</b> the matching engine is data-driven. Rules are written per <i>program kind</i> (home care, adult day, rides, food help, …), not per state, so adding a state or county means adding verified data, not new code.</p>
-            <p> Our retrieval (RAG) index over approved program information. AI proposes candidates only from verified records in the person's region, while the matching engine keeps its guardrails.</p>
+            <p> Our retrieval (RAG) index was built over approved program information. This ensures the AI proposes candidates only from verified records in a user's region, and the matching engine will still enforce the safety guardrails.</p>
         </section>
 
         <section id="technology" class="card">
             <h2>Technical Architecture</h2>
             <p>CareLift is a single Next.js app with two AI calls. Programs, links, and phone numbers always come from a reviewed catalog; the AI only reads the story and explains the choices.</p>
             <ol>
-                <li><b>Extraction:</b> one AI call (<code>POST /api/extract</code>) sends the story, with consent, to <b>AI</b>, which returns a strict JSON profile (structured output from shared <b>Zod</b> schemas). The route validates input and output; anything invalid becomes a friendly fallback.</li>
+                <li><b>Extraction:</b> one AI call (<code>POST /api/extract</code>) sends the story with consent to an <b>AI model</b>, which returns a strict JSON profile (structured output from shared <b>Zod</b> schemas). The route validates input and output; anything invalid becomes a friendly fallback.</li>
                 <li><b>Candidates:</b> a deterministic rule engine picks programs for the person's state and county from versioned JSON catalogs and removes ones a known "no" rules out.</li>
-                <li><b>AI planning:</b> a second AI call (<code>POST /api/plan</code>) chooses up to three candidates, order them, and write a personal explanation. The server rejects anything outside the candidates, links, phone numbers, or eligibility promises; if the step fails, the rule engine ranks the plan.</li>
+                <li><b>AI planning:</b> a second AI call (<code>POST /api/plan</code>) chooses up to three candidates, orders them, and writes a personal explanation. The server rejects anything outside the candidates, links, phone numbers, or eligibility promises; if the step fails, the rule engine ranks the plan.</li>
                 <li><b>Plan:</b> cards show the AI explanation with official links and phone numbers from the data files; nothing is stored.</li>
             </ol>
 
@@ -497,7 +497,7 @@
             <ul>
                 <li><b>Frontend:</b> <b>Next.js 16 (App Router)</b>, <b>React 19</b>, and <b>TypeScript</b>.</li>
                 <li><b>Styling:</b> <b>Tailwind CSS 4</b> with <b>Lucide</b> icons.</li>
-                <li><b>AI Core:</b> <b>LLM with RAG</b> connected to specially curated datasets.</li>
+                <li><b>AI Core:</b> <b>LLM with RAG</b> connected to specially curated and verified program catalogs.</li>
                 <li><b>Validation:</b> <b>Zod</b> schemas shared by browser and server.</li>
                 <li><b>Data:</b> versioned JSON catalogs (5 states, 97 counties, programs, Medicaid plans, county contacts).</li>
                 <li><b>Testing:</b> <b>Vitest</b> and <b>Playwright</b>.</li>

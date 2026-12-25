@@ -14,7 +14,7 @@
 ---
 
 ### 📖 Overview
-**CareLift AI** iis a mobile-first web app that helps family caregivers and older adults managing their own care, especially those who can't afford support, find care programs they can afford and build a plan to reach them. It currently supports**5 states: California, Nevada, Iowa, New York and Pennsylvania** (the 20 most populous counties in each; all 17 in Nevada), and is built to expand nationwide. 
+**CareLift AI** is a mobile-first web app that helps family caregivers and older adults managing their own care, especially those who can't afford support, find care programs they can afford and build a plan to reach them. It currently supports **5 states: California, Nevada, Iowa, New York and Pennsylvania** (the 20 most populous counties in each; all 17 in Nevada), and is built to expand nationwide. 
 
 A caregiver describes
 the situation in plain language, answers **at most three** targeted questions, and gets **up to
@@ -65,7 +65,7 @@ Up to three program cards, with the first marked **"Start here"**.
 
 #### 4. Five States, 97 Counties
 A state picker and a county list cover the 20 most populous counties in **California, Nevada, Iowa,
-New York and Pennsylvania** (all 17 in Nevada). Each state has its own official programs (32 in total: in-home care, adult day
+New York and Pennsylvania** (all 17 in Nevada). Each state has its own official programs (37 in total: in-home care, adult day
 health, care coordination, Medicaid rides, food assistance, Medicare Savings Programs, and more),
 its own Medicaid name, county social services and aging-office phone numbers, and its Medicaid
 health plans with member services numbers. Users elsewhere get a clear notice plus the national
@@ -93,7 +93,7 @@ real-world descriptions.
 #### Tech Stack
 * **Frontend:** **Next.js 16 (App Router)**, **React 19**, and **TypeScript**.
 * **Styling:** **Tailwind CSS 4** with **Lucide** icons.
-* **AI Core:** **An LLM with RAG** connected to specially curated datasets.
+* **AI Core:** **An LLM with RAG** connected to specially curated and verified program catalogs.
 * **Validation:** **Zod** schemas shared by browser and server.
 * **Data:** versioned JSON catalogs (`data/regions.json`, `data/programs.json`, `data/plans.json`, `data/contacts.json`).
 * **Testing:** **Vitest** (126 unit tests) and **Playwright** (20 end-to-end journeys).
