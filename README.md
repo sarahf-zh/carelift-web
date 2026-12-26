@@ -98,6 +98,7 @@ real-world descriptions.
 * **Data:** versioned JSON catalogs (`data/regions.json`, `data/programs.json`, `data/plans.json`, `data/contacts.json`).
 * **Testing:** **Vitest** (126 unit tests) and **Playwright** (20 end-to-end journeys).
 
+
 ### 📺 Demo
-A video walkthrough link will go here. Meanwhile, try it locally with **"Try a fictional
-example"**, which needs no API key.
+▶ **[Watch the demo on YouTube](https://youtu.be/9dxRaTzuEAk)**. You can also try it locally with
+**"Try a fictional example"**, which needs no API key.
