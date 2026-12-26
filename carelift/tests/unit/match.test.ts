@@ -23,7 +23,7 @@ describe("spec section 12 scenarios", () => {
     expect(m[1].status).toBe("more_info_needed");
     expect(m.some((x) => x.programId === "ecm")).toBe(false);
     expect(m[0].unknownFactors.join(" ")).toMatch(/county IHSS assessment/i);
-    expect(m[0].why).toMatch(/^You mentioned help with personal care like bathing and help preparing meals\./);
+    expect(m[0].why).toMatch(/^You mentioned help with personal care like bathing and help with meals or groceries\./);
     expect(m[0].why).toMatch(/has Medi-Cal/);
   });
 

@@ -168,7 +168,7 @@ export type Catalog = z.infer<typeof CatalogSchema>;
 /** Human-readable labels (fixed strings, never model output). */
 export const NEED_LABELS: Record<Need, string> = {
   personal_care: "help with personal care like bathing",
-  meal_prep: "help preparing meals",
+  meal_prep: "help with meals or groceries",
   daytime_support: "daytime care or supervision",
   medical_rides: "rides to medical appointments",
   food_cost: "help with food costs",
@@ -180,7 +180,7 @@ export const NEED_LABELS: Record<Need, string> = {
 /** Short labels used for chips and the review panel. */
 export const NEED_SHORT_LABELS: Record<Need, string> = {
   personal_care: "Personal care",
-  meal_prep: "Meal preparation",
+  meal_prep: "Meals & groceries",
   daytime_support: "Daytime care",
   medical_rides: "Medical rides",
   food_cost: "Food costs",

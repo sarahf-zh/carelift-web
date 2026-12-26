@@ -22,7 +22,7 @@ describe("buildPlanText", () => {
     expect(text).toMatch(/^CareLift AI - Care plan/);
     expect(text).toContain("December 20, 2026");
     expect(text).toContain("FICTIONAL EXAMPLE");
-    expect(text).toContain("Selected needs: Personal care, Meal preparation, Daytime care");
+    expect(text).toContain("Selected needs: Personal care, Meals & groceries, Daytime care");
     expect(text).toContain("[Start here] In-home caregiving");
     expect(text).toContain("Status: Assessment required");
     expect(text).toContain("https://www.cdss.ca.gov/in-home-supportive-services");

@@ -22,3 +22,13 @@ describe("Gemini structured-output schema", () => {
     if (GEMINI_MODEL !== undefined) process.env.GEMINI_MODEL = GEMINI_MODEL;
   });
 });
+
+describe("extraction prompt", () => {
+  it("only infers medical rides from medical trips, not groceries or errands", async () => {
+    const { SYSTEM_PROMPT } = await import("@/lib/ai");
+    expect(SYSTEM_PROMPT).toContain("Add medical_rides only if the story mentions a medical appointment");
+    expect(SYSTEM_PROMPT).toContain("trips to a store, friends or errands alone are not enough");
+    // Grocery help still maps to a need (home-care programs cover shopping and errands).
+    expect(SYSTEM_PROMPT).toContain("Help with grocery shopping, getting food or errands (including not being able to drive to the store) -> meal_prep");
+  });
+});
