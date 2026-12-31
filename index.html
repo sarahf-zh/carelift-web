@@ -295,6 +295,23 @@
             font-size: 0.95em;
         }
 
+        /* --- DEMO VIDEO --- */
+        .video-wrap {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .video-wrap iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
         /* --- RESPONSIVE --- */
         @media (max-width: 768px) {
             .flex-row { flex-direction: column; }
@@ -510,7 +527,14 @@
 
         <section id="demo" class="card">
             <h2>Demo</h2>
-            <p class="note">A video walkthrough link will go here. Meanwhile, try it locally with <b>"Try a fictional example"</b>, which needs no API key.</p>
+            <div class="video-wrap">
+                <iframe src="https://www.youtube-nocookie.com/embed/9dxRaTzuEAk"
+                        title="CareLift AI demo video"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+            </div>
+            <p style="margin-top: 15px;">Can't see the video? <a href="https://youtu.be/9dxRaTzuEAk" target="_blank" rel="noopener">Watch it on YouTube</a>.</p>
         </section>
 
     </main>
